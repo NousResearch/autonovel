@@ -68,7 +68,9 @@ Des bouches qui criaient des mots qu'il ne pouvait pas entendre.
 
 Mais il savait ce qu'ils disaient.
 
-Il s'assit par terre, le dos contre le mur. Le matelas sentait le plastique. Il posa ses mains sur ses genoux. L'écran restait noir.
+Il s'assit par terre, le dos contre le mur. Le matelas sentait le plastique. Un rai de lumière traversait le carreau, allumant une ligne de poussière en suspension.
+
+Il posa ses mains sur ses genoux. L'écran restait noir.
 
 *Sept jours*, pensa-t-il. *Il reste cinq jours et demi.*
 
@@ -84,9 +86,13 @@ Kenza entra dans la cellule. La porte se referma. Ils restèrent debout, face à
 
 — Ils m'ont relâchée.
 
-Elle hocha la tête. Ses yeux étaient rouges. Fatigués. Mais elle souriait.
+Elle leva les mains. Des marques rouges aux poignets, là où les menottes avaient serré.
 
-— Le système s'est effondré. Ils ont dû revoir tous les cas de détention préventive. Ils ne savaient plus qui était dangereux. Alors ils ont relâché ceux qui n'avaient pas de dossier solide.
+— Le système s'est effondré, dit-elle. Ils ont dû revoir tous les cas de détention.
+
+Sa voix s'arrêta. Elle baissa les yeux.
+
+— Ils ne savaient plus qui était dangereux. Alors ils ont laissé partir ceux qui n'avaient pas de dossier solide.
 
 — Et toi ?
 
@@ -121,6 +127,12 @@ Elle posa sa main sur la sienne. Ses doigts étaient chauds.
 — Tu crois vraiment que ça peut changer quelque chose ? demanda-t-il.
 
 — Je crois que ça a déjà changé.
+
+— Pour combien de temps ?
+
+Elle ne répondit pas tout de suite. La ventilation bourdonnait dans le silence.
+
+— Je ne sais pas, dit-elle. C'est la première réponse honnête qu'elle lui avait donnée depuis qu'elle était entrée.
 
 Elle se leva. Elle fit le tour de la cellule. Ses doigts effleurèrent le mur, le lavabo, l'écran.
 
@@ -190,33 +202,15 @@ Il entendit sa propre voix, dans sa tête, qui lisait le texte.
 
 Il ouvrit les yeux.
 
-L'écran montrait la place de la République. La foule était plus grande maintenant. Des milliers de personnes. Des visages levés vers le ciel. Des voix qui chantaient.
+L'écran montrait la place de la République. La foule était plus grande maintenant. Des milliers de personnes. Des visages levés vers le ciel. Des pancartes qui dansaient. Il ne pouvait pas entendre les mots, mais il les connaissait : *Nous sommes les gardiens.*
 
-Il ne pouvait pas entendre ce qu'elles chantaient.
+Puis il entendit autre chose. Un bruit qui n'était ni le bourdonnement des néons ni le souffle de la ventilation.
 
-Mais il le savait.
+Des voix. Lointaines. Qui chantaient.
 
-Puis il entendit autre chose.
+Il se leva. Il s'approcha de la fenêtre. Le verre était épais. Le ciel gris. Et en dessous, la rue. Des gens, des pancartes, une mer de visages qui chantaient les mots qu'il connaissait : *Nous sommes les gardiens.*
 
-Un bruit qui venait de l'extérieur.
-
-Un bruit qui n'était pas le bourdonnement des néons.
-
-Un bruit qui n'était pas le souffle de la ventilation.
-
-Des voix.
-
-Des voix qui chantaient.
-
-Il se leva. Il s'approcha de la fenêtre. Le verre était épais. Le ciel gris. Et en dessous, la rue. Des gens. Des centaines de personnes. Qui tenaient des pancartes. Qui chantaient.
-
-Il ne pouvait pas entendre les mots.
-
-Mais il les connaissait.
-
-*Nous sommes les gardiens.*
-
-Il lâcha le rebord de la fenêtre. Il s'assit sur le lit. Il posa ses mains sur ses genoux. Il regarda l'écran.
+Il lâcha le rebord de la fenêtre et s'assit sur le lit. Il posa ses mains sur ses genoux, regarda l'écran.
 
 *Ils sont là*, pensa-t-il. *Et ils n'oublieront pas.*
 
@@ -229,5 +223,17 @@ Lointaines.
 Mais réelles.
 
 *Nous sommes les gardiens*, pensa-t-il.
+
+Il se leva. Il s'approcha de la fenêtre une dernière fois.
+
+Il n'y avait pas de barreaux. Juste le verre, épais.
+
+Il regarda ses mains. Les jointures blanches.
+
+Il se dit qu'il écrirait. Qu'il noterait tout. Les noms. Les dates. Les visages.
+
+Pour que ça ne disparaisse pas, quand le système reviendrait.
+
+Il s'assit sur le lit. Il ferma les yeux.
 
 Il écouta la foule.
