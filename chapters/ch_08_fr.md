@@ -326,7 +326,7 @@ Mais il ne pouvait pas.
 
 Le visage de Marianne blêmit.
 
-— Alors quoi ? dit-elle. Qu'est-ce qui est le but ?
+— Alors quoi ? dit-elle. Quel est le but, alors ?
 
 Gabriel ne répondit pas.
 
@@ -382,7 +382,7 @@ Il le prit. Le retourna dans ses mains. Les touches en caoutchouc. L'écran fiss
 
 Il pensa à sa mère. À ce qu'elle dirait si elle savait. À ce qu'elle verrait si elle le voyait maintenant.
 
-Il pensa à la question de Marianne. *Qu'est-ce qui est le but ?*
+Il pensa à la question de Marianne. *Quel était le but, maintenant ?*
 
 Il pensa à la machine. Au bouton. Aux neuf secondes.
 

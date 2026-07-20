@@ -78,7 +78,7 @@ Leurs voix montaient, se croisaient, se heurtaient.
 
 — Tu proposes quoi, toi ? Attendre qu'ils rappliquent ?
 
-— Frapper. Pendant qu'ils sucent Malik.
+— Frapper. Pendant qu'ils sont occupés avec leurs propres affaires.
 
 — Avec quoi ? Tes poings ?
 
@@ -88,7 +88,7 @@ Leurs voix montaient, se croisaient, se heurtaient.
 
 — On peut pas décider maintenant, dit-il enfin. Pas à jeun. Il faut manger. Dormir. Ensuite, on décide.
 
-Il se leva. Il sortit. La porte tomba derrière lui.
+Il se leva. Il sortit. La porte claqua dans son dos.
 
 Solène et Zara se disputaient encore. Gabriel regardait la poussière danser dans les rayons de lumière. Le souvenir de la tour lui serra la gorge. Malik qui était resté. Sa voix résonnait encore : *Vous partez. Je reste.*
 
@@ -124,7 +124,7 @@ Il se leva. Il regarda Gabriel.
 
 — Tu comptes encore, dit Étienne. Mais seulement si tu arrêtes de penser comme un candidat.
 
-Il rentra dans la ferme. La porte tomba derrière lui.
+Il rentra dans la ferme. La porte se referma lourdement derrière lui.
 
 Gabriel resta assis sur le muret. Il voulut le rappeler, lui demander ce que ça voulait dire — arrêter de penser comme un candidat. Mais les mots restèrent bloqués dans sa gorge. Le ciel prit une couleur cuivrée, puis noire. Il regarda les étoiles. Il n'avait pas vu les étoiles depuis longtemps. À Paris, elles étaient noyées dans la pollution lumineuse. Ici, elles étaient partout. Des milliers.
 

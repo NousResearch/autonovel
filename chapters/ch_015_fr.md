@@ -136,7 +136,7 @@ Qui ne savait pas où était son fils.
 
 Les larmes tombaient sur la lettre. Le papier se gondolait. L'encre bavait.
 
-Il pensa à Kenza. À ce qu'elle avait dit dans la voiture. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
+Il pensa à Kenza. À ce qu'elle avait dit, à la prison. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
 ---
 

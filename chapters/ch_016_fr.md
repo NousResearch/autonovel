@@ -10,7 +10,7 @@ Gabriel vit l'écran bleu dans l'obscurité. Un message court. Pas de signature.
 
 *« J'ai entendu votre voix. Je sais ce que vous cherchez. Bibliothèque universitaire de Clermont-Ferrand. Salle des livres rares. Demain, 14h. Demandez le professeur Fontaine. »*
 
-Il laissa le téléphone sur la table de nuit, resta allongé dans le noir à écouter les tuyaux tictaquer dans les murs.
+Il laissa le téléphone sur la table de nuit, resta allongé dans le noir à écouter l'eau goutter dans la tuyauterie.
 
 ---
 

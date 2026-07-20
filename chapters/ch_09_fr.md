@@ -135,6 +135,6 @@ S'il n'y avait pas de règles, alors tout était permis.
 
 Il regarda le téléphone.
 
-Il ne pressa pas le bouton.
+Il sortit le boîtier de sa poche. Le boîtier était fendu — une fissure fine sur le côté, là où le bouton s'était brisé sous son pouce, des jours plus tôt. Il le tourna dans ses mains. Le canal était mort. Les deux bouts.
 
 Mais il le garda dans sa main, sentant le plastique chauffer contre sa paume, sentant le poids de la décision qu'il n'avait pas encore prise, sentant la ligne qu'il n'avait pas encore franchie.

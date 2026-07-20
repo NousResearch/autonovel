@@ -156,7 +156,7 @@ Gabriel prit la tablette.
 
 Un message s'affichait.
 
-*Merci d'avoir rendu visite à votre amie. Nous espérons qu'elle est confortable. — H.R.*
+*Merci d'avoir rendu visite à votre amie. Nous espérons qu'elle est confortablement installée. — H.R.*
 
 Hélène Roussel. Sémaphore.
 

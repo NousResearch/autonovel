@@ -32,7 +32,9 @@ Dans l'entrée d'un immeuble, il glissa la carte SIM, referma le téléphone. Un
 
 Le numéro n'existait pas. Il venait de l'activer. Personne ne pouvait le connaître.
 
----
+Il sortit de l'immeuble. La place Bellecour était déserte à cette heure. Il traversa, les mains dans les poches, le téléphone brûleur pesant contre sa cuisse. Les réverbères jetaient des ombres longues sur les pavés. Rue de la République. C'était à quinze minutes à pied. Il marcha vite, sans regarder derrière lui. Les vitrines étaient éteintes. Un chat traversa, s'arrêta, le regarda, continua.
+
+La brasserie était fermée depuis des mois. La devanture sale, les vitres couvertes d'un film de poussière. Il fit le tour par l'arrière.
 
 Gabriel contourna la poubelle, trouva la porte de service. Il poussa. Elle s'ouvrit.
 

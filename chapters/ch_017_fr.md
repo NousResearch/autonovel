@@ -48,11 +48,11 @@ Une femme sortit de derrière le pilier où Gabriel s'était adossé. Elle étai
 
 — Bonsoir, Monsieur Moreau.
 
-Sa voix était basse. Elle portait l'accent de Paris, celui des bureaux climatisés et des réunions qui durent jusqu'à minuit.
+Sa voix était basse. Elle portait l'accent des gens qui ont passé leur vie dans les salles de réunion — précis, sans aspérité, chaque mot pesé.
 
 Gabriel la regarda.
 
-Il l'avait vue en photo. Dans les dossiers qu'Amélie lui avait montrés. Mais la photo ne rendait pas compte de cette façon qu'elle avait de remplir l'espace sans bouger.
+Il l'avait vue en photo. Dans le livre qu'Amélie lui avait donné — un essai sur les mouvements de résistance, avec des photos glissées entre les pages. Mais la photo ne rendait pas compte de cette façon qu'elle avait de remplir l'espace sans bouger.
 
 — Hélène Roussel, dit-il.
 
@@ -90,7 +90,7 @@ Le fouilleur le sortit, le tourna entre ses mains.
 
 — Ellul, dit-il.
 
-Hélène sourit—un sourire qui ne touchait pas ses yeux.
+Les commissures de ses lèvres bougèrent à peine. Ce n'était pas un sourire — c'était l'économie de mouvement de quelqu'un qui n'a pas besoin d'en faire pour intimider.
 
 — Vous préparez vos rendez-vous secrets comme vos examens, Monsieur Moreau ?
 
