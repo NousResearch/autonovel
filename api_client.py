@@ -51,7 +51,8 @@ SYSTEM_PROMPTS = {
         "You write in third-person limited past tense, locked to one POV character. "
         "You follow the voice definition exactly. You hit every beat in the outline. "
         "You never use words from the banned list. You show, never tell emotions. "
-        "Your prose is specific, sensory, grounded. You write the FULL chapter."
+        "Your prose is specific, sensory, grounded. You write the FULL chapter. "
+        "You ALWAYS write in FRENCH. The novel is in French. Write the full chapter in French."
     ),
     "judge": (
         "You are an expert literary critic evaluating a chapter of fiction. "

@@ -27,6 +27,7 @@ BASE_DIR = Path(__file__).parent
 
 # Load .env file if present
 from dotenv import load_dotenv
+from api_client import call_model, get_api_key_var
 load_dotenv(BASE_DIR / ".env")
 
 # Judge uses Opus 4.6 (harsh, critical). Writer uses Sonnet 4.6 (fast, long context).
@@ -272,38 +273,6 @@ def load_all_chapters():
     return chapters
 
 
-def call_judge(prompt, max_tokens=2000):
-    """Call the Anthropic judge LLM and return its response text."""
-    import httpx
-
-    headers = {
-        "x-api-key": ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
-        "anthropic-beta": ANTHROPIC_BETA,
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": JUDGE_MODEL,
-        "max_tokens": max_tokens,
-        "temperature": 0.3,
-        "system": "You are a literary critic and novel editor. "
-                  "You evaluate fiction with precision. Always respond with valid JSON. "
-                  "No markdown fences, no preamble -- just the JSON object.",
-        "messages": [
-            {"role": "user", "content": prompt},
-        ],
-    }
-
-    resp = httpx.post(
-        f"{API_BASE_URL}/v1/messages",
-        headers=headers,
-        json=payload,
-        timeout=180,
-    )
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
-
-
 def parse_json_response(text):
     """Extract JSON from a response that might have markdown fences or trailing text."""
     text = text.strip()
@@ -518,7 +487,7 @@ invent something during drafting, your score is too high. Revise down.
 def evaluate_foundation():
     layers = load_layer_files()
     prompt = FOUNDATION_PROMPT.format(**layers)
-    raw = call_judge(prompt, max_tokens=16000)
+    raw = call_model(prompt, role="judge", max_tokens=16000)
     return parse_json_response(raw)
 
 
@@ -696,7 +665,7 @@ def evaluate_chapter(chapter_num):
         prev_chapter_tail=prev_tail,
         chapter_text=chapter_text,
     )
-    raw = call_judge(prompt, max_tokens=8000)
+    raw = call_model(prompt, role="judge", max_tokens=8000)
     result = parse_json_response(raw)
 
     # Mechanical slop check -- adjusts score independently of judge
@@ -783,7 +752,7 @@ def evaluate_full():
         outline=layers["outline"],
         chapter_summaries="\n".join(summaries),
     )
-    raw = call_judge(prompt)
+    raw = call_model(prompt, role="judge")
     return parse_json_response(raw)
 
 

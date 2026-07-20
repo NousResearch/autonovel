@@ -18,43 +18,23 @@ Gabriel la serra. La peau était calleuse, les doigts épais.
 
 « Fatima. »
 
-La femme qui parlait était assise dans un coin, sur un tabouret pliant. Elle avait un visage carré, des cheveux gris coupés court, et des yeux qui ne cillaient pas. Elle portait l'uniforme bleu foncé des agents de sécurité VIVRE — ou ce qui en restait. Le badge était retiré. Une tache plus claire sur le tissu marquait l'emplacement.
+La femme qui parlait était assise dans un coin, sur un tabouret pliant. Elle s'assit à une table en bois, les paumes à plat, les doigts écartés. L'uniforme bleu foncé des agents de sécurité VIVRE pendait sur ses épaules — le badge retiré, une tache plus claire sur le tissu.
 
 « Elias. »
 
-Le garçon était assis par terre, entouré de câbles et d'écrans. Il avait peut-être quinze ans. Peut-être seize. Impossible de savoir. Il leva la tête une seconde, hocha la direction de Gabriel, puis replongea dans ses écrans.
+Le garçon était assis par terre, entouré de câbles et d'écrans. Il avait peut-être quinze ans. Peut-être seize. Il leva la tête une seconde, hocha la direction de Gabriel, puis replongea dans ses écrans.
 
 « Il travaille toujours comme ça », dit Yannick. « Si tu veux son attention, il faut lui poser une question sur le protocole IP. »
 
 Gabriel regarda le garçon. Les doigts bougeaient sur le clavier, rapides, précis, comme ceux d'un pianiste.
 
-« Il est bon ? »
-
-« Le meilleur que j'aie jamais vu », dit Yannick. « Et j'ai formé des ingénieurs réseau pendant vingt ans. »
-
 Zara ferma la porte derrière Gabriel. Le verrou claqua. Le bruit résonna dans la pièce, se répercuta sur les murs de parpaing.
 
-« On n'a pas beaucoup de temps », dit-elle.
+« On n'a pas beaucoup de temps », dit-elle. « Explique-leur ce que tu as vu. »
 
-Elle s'assit à une table en bois, posa ses mains à plat sur la surface. Gabriel remarqua qu'elle avait les jointures blanches.
+Gabriel parla. Les mots sortaient comme de l'eau d'un robinet qu'on ouvre brusquement. Il parla de la clé USB, de Solène, du message. Des noms. Des dates. Des prédictions.
 
-« Explique-leur ce que tu as vu. »
-
-Gabriel parla.
-
-Il parla de la clé USB. De Solène. Du message. Des noms. Des dates. Des prédictions.
-
-Il parla de sa mère.
-
-Il parla de la tour, debout dans la lumière du matin, avec son logo qui brillait comme un œil.
-
-Quand il eut fini, personne ne parla pendant un long moment.
-
-Yannick enleva ses lunettes, les essuya sur son sweat-shirt.
-
-« Merde », dit-il.
-
-Fatima ne dit rien. Elle regardait Gabriel avec ses yeux qui ne cillaient pas.
+Fatima ne dit rien. Elle regardait Gabriel avec ses yeux fixes.
 
 Elias leva la tête.
 
@@ -98,10 +78,6 @@ Il compta sur ses doigts.
 
 « La sécurité est réduite le dimanche. Les gardes sont moins nombreux. Les rotations sont plus longues. »
 
-« Pourquoi ? »
-
-« Parce que VIVRE croit que Dieu se repose le dimanche. »
-
 Fatima parla pour la première fois depuis que Gabriel était entré.
 
 « Le système biométrique, dit-elle. Je peux le contourner. »
@@ -117,8 +93,6 @@ Zara plissa les yeux.
 « Deux ans. »
 
 « Et ils n'ont pas désactivé tes identifiants ? »
-
-Fatima sourit. C'était un sourire qui ne touchait pas ses yeux.
 
 « VIVRE ne désactive jamais les anciens employés. Trop de paperasse. Trop de procédures. Trop de coûts. »
 
@@ -158,14 +132,6 @@ Gabriel comprit.
 
 « Oui. »
 
-« Et si ça ne marche pas ? »
-
-Yannick regarda Zara.
-
-Zara regarda Gabriel.
-
-« Alors tu seras seul », dit-elle.
-
 ---
 
 Les heures passèrent.
@@ -174,27 +140,7 @@ Gabriel s'assit sur un lit de camp, dans un coin de la cave. Il regardait les au
 
 Zara parlait au téléphone, la voix basse, les mots rapides.
 
-Gabriel écoutait.
-
-Il écoutait les bruits de la cave.
-
-La ventilation qui ronronnait.
-
-Les gouttes d'eau qui tombaient quelque part, régulières, comme un métronome.
-
-Le souffle des autres.
-
-Il pensa à sa mère.
-
-Il pensa à la dernière fois qu'il l'avait vue, debout sur le seuil de la porte, les mains croisées sur son ventre, les doigts serrés sur le tissu de sa robe.
-
-Il pensa à ce qu'il allait faire.
-
-Il pensa à ce qu'il allait perdre.
-
-Il pensa à ce qu'il allait gagner, peut-être.
-
-Il ne savait pas si c'était la peur ou autre chose.
+Il écoutait les bruits de la cave. La ventilation qui ronronnait. Les gouttes d'eau qui tombaient quelque part, régulières, comme un métronome.
 
 Yannick vint s'asseoir à côté de lui. Il tendit une tasse de café.
 
@@ -278,15 +224,9 @@ Gabriel regarda la photo. Il avait l'air plus jeune sur l'image. Plus propre. Pl
 
 « Ça va marcher ? »
 
-Fatima le regarda avec ses yeux qui ne cillaient pas.
+Fatima le regarda.
 
 « Le système biométrique, oui. Le système comportemental, peut-être. Le système cryptographique, on verra. »
-
-« Et si ça ne marche pas ? »
-
-« Alors tu seras seul. »
-
-C'était la même phrase que Zara avait dite.
 
 Gabriel serra le badge dans sa main.
 
@@ -332,8 +272,6 @@ Elias le regarda.
 
 « Peut-être que quelqu'un a laissé une porte ouverte. Pour lui-même. Pour pouvoir entrer quand il veut. »
 
-Gabriel sentit un frisson lui parcourir le dos.
-
 « Qui ? »
 
 Elias haussa les épaules.
@@ -348,42 +286,6 @@ Gabriel recula.
 
 Il s'assit sur le lit de camp.
 
-Il regarda le badge dans sa main.
-
-Il regarda les autres.
-
-Yannick qui soudait.
-
-Fatima qui étudiait les plans.
-
-Elias qui tapait.
-
-Zara qui parlait au téléphone.
-
-Ils étaient cinq.
-
-Cinq contre une tour.
-
-Cinq contre un système qui pouvait prédire l'avenir.
-
-Cinq contre un algorithme qui savait ce qu'ils allaient faire avant même qu'ils le fassent.
-
-Il pensa à Solène.
-
-Il pensa à ce qu'elle avait fait.
-
-Il pensa à ce qu'elle avait sacrifié.
-
-Il pensa à ce qu'elle lui avait demandé de faire.
-
-Il ne savait pas si c'était possible.
-
-Il ne savait pas si c'était juste.
-
-Mais il savait une chose.
-
-Il allait essayer.
-
 ---
 
 La nuit tomba.
@@ -392,13 +294,7 @@ Zara éteignit la lumière principale. Une seule ampoule resta allumée, dans un
 
 Gabriel s'allongea sur le lit de camp. Le matelas était fin, la toile tendue sur un cadre métallique. Il sentait les ressorts sous son dos.
 
-Il écouta les bruits de la cave.
-
-La ventilation.
-
-Les gouttes d'eau.
-
-La respiration des autres.
+Il écouta les bruits de la cave. La ventilation. Les gouttes d'eau. La respiration des autres.
 
 Yannick ronflait doucement, un bruit régulier, comme une machine qui tournait au ralenti.
 
@@ -407,38 +303,6 @@ Fatima ne faisait aucun bruit. Elle était allongée sur un autre lit de camp, l
 Elias dormait par terre, enroulé dans une couverture, son ordinateur à côté de lui.
 
 Zara était assise dans un coin, le dos contre le mur, les yeux fermés.
-
-Gabriel pensa à sa mère.
-
-Il pensa à la maison.
-
-Il pensa à la chaleur du four, à l'odeur du pain.
-
-Il pensa à la façon dont elle le regardait, le matin, quand il partait.
-
-Il pensa à ses mains.
-
-Il pensa au croissant qu'il avait mangé dans cette ville, assis sur un banc, le soleil sur son visage.
-
-Il pensa à la jeune femme qui lisait Orwell.
-
-Il pensa à ce qu'elle lisait.
-
-Il pensa à ce que ça voulait dire.
-
-Il pensa à ce qu'il allait faire.
-
-La peur était là, dans sa poitrine, comme un poids.
-
-Mais il n'était pas incertain.
-
-Il savait ce qu'il devait faire.
-
-Il savait pourquoi il le faisait.
-
-Il ne savait pas si ça marcherait.
-
-Mais il savait qu'il allait essayer.
 
 « Gabriel. »
 
@@ -494,27 +358,13 @@ Elle rit doucement, un bruit sec, sans joie.
 
 Silence.
 
-« Parce que j'ai vu ce que VIVRE fait aux gens. »
-
-« Tu l'as déjà dit. »
-
-« Oui. »
-
-« Et ? »
-
 Elle se tourna vers lui. Dans l'obscurité, il voyait juste la forme de son visage, la ligne de son épaule.
 
-« Parce que j'ai vu ce que ça fait à une personne de savoir que son avenir est déjà écrit. »
+« Parce que j'ai vu ce que VIVRE fait aux gens. »
 
 « Tu l'as déjà dit aussi. »
 
-« Oui. »
-
-« Alors pourquoi tu le répètes ? »
-
-Elle resta silencieuse un moment.
-
-« Parce que je ne sais pas comment le dire autrement. »
+« Oui. Et je le répète parce que je ne sais pas le dire autrement. »
 
 Gabriel regarda le plafond.
 
@@ -535,8 +385,6 @@ Silence.
 « Oui. »
 
 « Pourquoi ? »
-
-Elle se leva. Il entendit ses pas sur le ciment. Elle s'approcha de son lit de camp.
 
 « Parce que si on ne continue pas, alors ils ont gagné. »
 
@@ -568,25 +416,13 @@ Gabriel sentit quelque chose se serrer dans sa poitrine.
 
 « Pourquoi ? »
 
-« Parce que tu es important. »
-
-« Pourquoi ? »
-
-Zara soupira.
-
 « Parce que tu es le seul qui peut entrer. »
-
-Gabriel la regarda.
 
 « Pourquoi moi ? »
 
 « Parce que tu n'as rien à perdre. »
 
-Il pensa à sa mère.
-
-Il pensa à la maison.
-
-Il pensa à tout ce qu'il avait déjà perdu.
+Il pensa à sa mère. À la maison. À l'imprimerie. Au bruit des presses. À l'odeur de l'encre. Il sentait encore le poids des lettres en plomb dans sa main.
 
 « Ce n'est pas vrai », dit-il.
 
@@ -594,15 +430,9 @@ Il pensa à tout ce qu'il avait déjà perdu.
 
 « J'ai des choses à perdre. »
 
-« Quoi ? »
+Zara resta silencieuse un moment.
 
-Il réfléchit.
-
-« Je ne sais pas. »
-
-Elle posa sa main sur son bras.
-
-« Alors trouve-le. Parce que c'est la seule chose qui te permettra de continuer. »
+« Alors trouve pourquoi tu le fais. Parce que c'est la seule chose qui te permettra de continuer. »
 
 Elle se leva.
 
@@ -612,27 +442,9 @@ Elle retourna dans son coin.
 
 Gabriel resta allongé, les yeux ouverts, à regarder le plafond.
 
-Il pensa à Solène.
+Il sentait le battement de son cœur contre ses côtes. Ses mains étaient calmes.
 
-Il pensa à sa mère.
-
-Il pensa à ce qu'il avait à perdre.
-
-Il pensa à ce qu'il avait à gagner.
-
-Il ne savait pas si c'était la peur ou autre chose.
-
-Mais il savait une chose.
-
-Demain, il allait entrer dans la tour.
-
-Demain, il allait essayer.
-
-Et peut-être que ça suffirait.
-
-Peut-être que ça ne suffirait pas.
-
-Mais il allait essayer quand même.
+Il savait une chose : demain, il entrerait dans la tour.
 
 La cave était silencieuse.
 

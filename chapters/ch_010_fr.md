@@ -2,11 +2,9 @@
 
 La tour radio se dressait au sommet d'une colline que personne ne cultivait plus. Les ronces avaient mangé le chemin d'accès. Les poteaux électriques penchaient comme des ivrognes. Gabriel avait dû se garer à cinq cents mètres et marcher dans l'herbe mouillée, ses chaussures de ville s'enfonçant dans la terre rouge.
 
-Le bâtiment était un cube de béton gris, sans fenêtres, avec une antenne qui montait vers le ciel comme un doigt accusateur. La porte métallique était fermée par un cadenas qui avait l'air neuf.
+La porte métallique était fermée par un cadenas neuf.
 
-Gabriel frappa. Trois coups. Pause. Deux coups.
-
-La porte s'ouvrit sur un couloir sombre. Zara se tenait dans l'embrasure, un pistolet à la main qu'elle rangea dans sa ceinture en le voyant.
+Elle s'ouvrit sur un couloir sombre. Zara se tenait dans l'embrasure, un pistolet à la main qu'elle rangea dans sa ceinture en le voyant.
 
 — Tu es seul ?
 
@@ -16,13 +14,13 @@ Elle le fit entrer. Le couloir sentait la poussière et le métal chauffé. Des 
 
 Étienne était assis devant l'écran central. Il ne se retourna pas quand Gabriel entra.
 
-— Assieds-toi, dit-il. Tu as l'air d'un homme qui a marché trop longtemps.
+— Assieds-toi. Tu as l'air d'un homme qui a marché trop longtemps.
 
-Gabriel s'assit sur une chaise en plastique. Ses jambes tremblaient. Il ne savait pas si c'était la marche ou autre chose.
+Gabriel s'assit sur une chaise en plastique. Le dossier lui rentrait dans les omoplates.
 
-— Lucien est mort, dit-il.
+— Lucien est mort.
 
-Étienne tourna la tête. Lentement. Ses yeux étaient gris, fatigués, comme de l'eau après la pluie.
+Étienne tourna la tête. Lentement.
 
 — Nous nous y attendions.
 
@@ -30,29 +28,27 @@ Gabriel s'assit sur une chaise en plastique. Ses jambes tremblaient. Il ne savai
 
 — Le système a plus d'yeux que nous ne pouvons en compter. La question n'est pas de savoir s'ils te trouveront. La question est ce que tu fais quand ils te trouvent.
 
-Gabriel regarda ses mains. Elles tremblaient aussi.
-
 — Il a laissé un message. Il a dit que le jeu n'existait plus.
 
 Étienne hocha la tête. Un mouvement lent, presque imperceptible.
 
-— Lucien voyait les choses plus clairement que la plupart d'entre nous. Il a compris avant nous que la démocratie était devenue une interface. Une jolie page d'accueil avec des boutons qui ne marchent pas.
+— Lucien voyait les choses plus clairement que la plupart d'entre nous. Il a compris avant nous que la démocratie était devenue une belle promesse qu'on ne peut pas tenir, comme une interface qui tourne en rond.
 
 Zara s'approcha. Elle posa une tasse en métal sur la table devant Gabriel. Thé. Chaud. L'odeur de menthe monta.
 
-— Bois, dit-elle. On a du travail.
+— Bois. On a du travail.
 
-Gabriel prit la tasse. Ses doigts tremblaient encore. Le métal était chaud contre sa paume.
+Gabriel prit la tasse. Le métal était chaud contre sa paume.
 
 — Quel genre de travail ?
 
-Zara échangea un regard avec Étienne. Puis elle ouvrit un ordinateur portable et tourna l'écran vers Gabriel.
+Zara et Étienne échangèrent un regard bref, sans surprise. Puis elle ouvrit un ordinateur portable et tourna l'écran vers Gabriel.
 
 — Ça.
 
 L'écran montrait une photo satellite. Un bâtiment blanc, rectangulaire, entouré d'un parking et de grillages. Des caméras aux angles. Une route unique qui menait à un poste de garde.
 
-— Centre de données de Massy, dit Zara. Il héberge les modèles de profilage cognitif pour toute l'Île-de-France. C'est là que VIVRE entraîne ses algorithmes de notation citoyenne.
+— Centre de données de Massy. Il héberge les modèles de profilage cognitif pour toute l'Île-de-France. C'est là que VIVRE entraîne ses algorithmes de notation citoyenne.
 
 Gabriel regarda l'image. Le bâtiment ressemblait à une boîte à chaussures posée sur du bitume.
 
@@ -60,13 +56,13 @@ Gabriel regarda l'image. Le bâtiment ressemblait à une boîte à chaussures po
 
 — On va injecter un ver dans leur pipeline d'entraînement.
 
-Zara parla vite, comme si elle récitait un texte appris par cœur. Ses doigts dansaient sur le clavier.
+Zara parlait vite, ses doigts dansant sur le clavier.
 
 — Le ver va créer un biais systématique dans le modèle. Il va commencer à signaler les loyalistes comme des dissidents potentiels, et les dissidents comme des loyalistes. Ils passeront des semaines à essayer de comprendre ce qui ne va pas. Pendant ce temps-là, le profilage est inutile.
 
-Gabriel regarda l'écran. Il ne comprenait pas la moitié des mots que Zara venait de dire.
+Gabriel regardait l'écran. Les mots se chevauchaient dans sa tête.
 
-— Je ne sais pas coder, dit-il.
+— Je ne sais pas coder.
 
 — Je sais.
 
@@ -82,7 +78,7 @@ Gabriel déplia la feuille. C'était un script. Des phrases écrites à la main,
 
 *Bonjour, je suis Thomas Mercier, ingénieur infrastructure chez VIVRE. Je suis sur un incident critique, j'ai besoin d'un accès distant au gestionnaire de charge du bâtiment B.*
 
-— Tu vas appeler l'assistance IT du centre de données, dit Zara. Tu vas leur lire ce script. Tu vas leur faire croire que tu es un ingénieur VIVRE qui a besoin d'un accès urgent.
+— Tu vas appeler l'assistance IT du centre de données. Tu vas leur lire ce script. Tu vas leur faire croire que tu es un ingénieur VIVRE qui a besoin d'un accès urgent.
 
 Gabriel regarda la feuille. Les mots dansaient devant ses yeux.
 
@@ -104,9 +100,7 @@ Gabriel regarda le téléphone. Le plastique était froid sous ses doigts.
 
 Zara ne répondit pas. Elle regarda Étienne. Étienne regarda l'écran.
 
-— Si ça ne marche pas, dit Étienne, on essaie autre chose.
-
-Gabriel prit le téléphone. Il le tourna dans ses mains. Le poids était différent de celui du clapet. Plus léger. Plus fragile.
+— Si ça ne marche pas, on essaie autre chose.
 
 — Combien de temps j'ai ?
 
@@ -116,17 +110,13 @@ Gabriel se leva. Il fit trois pas vers le mur. Il se retourna.
 
 — D'accord.
 
-— Assieds-toi, dit Zara. Tu vas le faire depuis ici.
-
-— Je peux le faire debout.
-
 — Assieds-toi. Ta voix sera plus stable.
 
 Il s'assit. Il posa le téléphone sur la table. Il relut le script une fois, deux fois, trois fois. Les mots s'imprimaient dans sa mémoire.
 
 *Bonjour, je suis Thomas Mercier, ingénieur infrastructure chez VIVRE.*
 
-— Maintenant, dit Zara.
+— Maintenant.
 
 Gabriel composa le numéro. Ses doigts tremblaient. Il appuya sur la touche d'appel.
 
@@ -139,8 +129,6 @@ Une voix féminine. Jeune. Professionnelle. Pas fatiguée. Pas stressée.
 Gabriel inspira. Il expira. Il parla.
 
 — Bonjour, je suis Thomas Mercier, ingénieur infrastructure chez VIVRE. Je suis sur un incident critique. J'ai besoin d'un accès distant au gestionnaire de charge du bâtiment B.
-
-Sa voix était plate. Neutre. Il ne reconnaissait pas cette voix.
 
 — Pouvez-vous me donner votre identifiant VIVRE ?
 
@@ -160,11 +148,7 @@ Gabriel regarda la feuille. Il n'y avait pas de numéro d'incident.
 
 — Je vois. Pouvez-vous me donner plus de détails sur le problème ?
 
-Gabriel sentit son estomac se serrer. Il n'avait pas prévu cette question. Le script ne couvrait pas cette question.
-
 — Le gestionnaire de charge du bâtiment B affiche des anomalies de température sur les racks 12 à 18. On a une alerte de surchauffe. Si on ne réduit pas la charge dans les dix minutes, on risque une panne en cascade.
-
-Il inventait. Les mots sortaient tout seuls. Il ne savait pas d'où ils venaient.
 
 — Compris. Je vais vous ouvrir un accès. Code de validation : Tango-7-4-1. Vous avez six minutes.
 
@@ -172,11 +156,11 @@ Il inventait. Les mots sortaient tout seuls. Il ne savait pas d'où ils venaient
 
 La connexion s'établit. L'écran de Zara s'alluma. Des lignes de code défilaient.
 
-— C'est bon, dit Zara. On est dedans.
+— C'est bon. On est dedans.
 
 Gabriel raccrocha. Ses mains tremblaient. Il posa le téléphone sur la table.
 
-— Tu as menti, dit Étienne. Tu as dit qu'ils n'allaient pas vérifier.
+— Tu as dit qu'ils n'allaient pas vérifier.
 
 — Ils n'ont pas vérifié.
 
@@ -190,9 +174,7 @@ Gabriel regarda l'écran. Les lignes de code défilaient de plus en plus vite. Z
 
 — Une minute quarante pour l'injection. Après ça, on efface.
 
-Gabriel compta les secondes dans sa tête. Soixante. Quatre-vingts. Cent.
-
-— Injection terminée, dit Zara. Je lance l'effacement des logs.
+— Injection terminée. Je lance l'effacement des logs.
 
 — Attends.
 
@@ -268,9 +250,9 @@ Gabriel ferma les yeux. Il vit le bureau. Les néons. Les chaises en plastique. 
 
 Il raccrocha. Il regarda l'écran. Les points rouges clignotaient.
 
-— Ils vont remonter jusqu'à la tour, dit Zara. Dans combien de temps ?
+— Ils vont remonter jusqu'à la tour. Dans combien de temps ?
 
-— Moins d'une heure, dit Étienne. Peut-être moins.
+— Moins d'une heure. Peut-être moins.
 
 Zara se leva. Elle commença à débrancher les câbles, à ranger les ordinateurs dans des sacs.
 
@@ -278,7 +260,7 @@ Zara se leva. Elle commença à débrancher les câbles, à ranger les ordinateu
 
 Gabriel resta assis. Il regardait le téléphone dans sa main. Le poids. Le plastique froid.
 
-— Gabriel, dit Étienne. Lève-toi.
+— Gabriel. Lève-toi.
 
 — Où est-ce qu'on va ?
 
@@ -296,19 +278,13 @@ Gabriel resta assis. Il regardait le téléphone dans sa main. Le poids. Le plas
 
 — Parce que c'est mon quartier général. Parce qu'ils sont en train de tout fouiller.
 
-Étienne regarda Zara. Zara regarda Étienne. Le silence dura trois secondes.
-
-— Malik est un nom de code, dit Étienne. Personne ne sait qui c'est vraiment. Il va s'en sortir.
+— Malik est un nom de code. Personne ne sait qui c'est vraiment. Il va s'en sortir.
 
 — Et s'il parle ?
 
-— Il ne parlera pas.
+Étienne se tourna vers l'écran. Il tapa quelque chose. Les lignes de code disparurent. L'écran devint noir.
 
-— Comment tu peux en être sûr ?
-
-Étienne ne répondit pas. Il se tourna vers l'écran. Il tapa quelque chose. Les lignes de code disparurent. L'écran devint noir.
-
-— Je ne peux pas en être sûr, dit-il. Mais je sais que Malik sait ce qui arrive à ceux qui parlent.
+— Il connaît le prix du silence.
 
 Zara jeta un sac sur son épaule. Elle tendit la main à Gabriel.
 
@@ -324,23 +300,15 @@ Gabriel prit sa main. Il se leva. Ses jambes tremblaient.
 
 — Garde-le. Mais ne l'utilise pas. Pas avant qu'on t'ait donné le feu vert.
 
-Gabriel sortit le clapet de sa poche. Il le regarda. Le plastique fissuré. Les touches usées. Le poids.
-
-— Et si j'ai besoin de l'utiliser ?
-
-— Alors tu seras mort. Et on le sera aussi.
-
 Gabriel glissa le clapet dans sa poche intérieure. Il suivit Zara vers la porte.
 
-Dehors, la nuit était tombée. Le ciel était noir, sans étoiles. Le vent soufflait sur la colline, faisant plier les herbes sèches.
-
-Gabriel descendit vers la rivière. Il sortit son téléphone de sa poche. Il le regarda une dernière fois. L'écran était froid. La batterie était presque vide.
+Dehors, la nuit avait effacé la colline. Le vent faisait grincer l'antenne, un gémissement métallique qui traversait l'herbe. Gabriel descendit vers la rivière. Il sortit son téléphone de sa poche. Il le regarda une dernière fois. L'écran était froid. La batterie était presque vide.
 
 Il le jeta dans l'eau. Le plouf fut bref. L'eau se referma. Le téléphone disparut.
 
 Il remonta vers la voiture. Zara était au volant. Le moteur tournait. Les phares étaient éteints.
 
-— Monte, dit-elle.
+— Monte.
 
 Gabriel monta. La portière claqua. Zara démarra sans allumer les phares.
 
@@ -348,7 +316,7 @@ Ils roulèrent dans le noir. La route était étroite, bordée d'arbres. Les bra
 
 Gabriel regarda par la fenêtre. Il ne voyait rien. Juste le noir. Juste les arbres qui défilaient.
 
-— Qu'est-ce qui arrive maintenant ? demanda-t-il.
+— Qu'est-ce qui arrive maintenant ?
 
 — Maintenant, on trouve un endroit où dormir. Et demain, on recommence.
 
@@ -356,22 +324,10 @@ Gabriel regarda par la fenêtre. Il ne voyait rien. Juste le noir. Juste les arb
 
 Zara ne répondit pas. Elle tourna à droite, sur un chemin de terre. La voiture cahota. Les phares s'allumèrent une seconde, éclairant un mur de pierre, puis s'éteignirent.
 
-— On recommence, dit-elle. Parce que c'est tout ce qu'il reste à faire.
+— On recommence. Parce que c'est tout ce qu'il reste à faire.
 
-Gabriel s'enfonça dans son siège. La fatigue lui tombait dessus comme un mur. Il ferma les yeux.
-
-Il pensa à Marianne. Au bureau. Aux policiers. Au ver qui tournait maintenant dans les profondeurs du centre de données de Massy, en train de déformer les modèles, de créer des failles, de semer le chaos.
+Gabriel s'enfonça dans son siège. La fatigue lui ferma les paupières comme une main.
 
 Il pensa à Lucien. À ce qu'il avait dit. *Le jeu n'existe plus.*
 
-Il pensa au clapet dans sa poche. Au bouton rouge. Aux neuf secondes.
-
 La voiture continua de rouler dans le noir.
-
-Le vent soufflait.
-
-Quelque part, dans une salle de serveurs climatisée, un algorithme commençait à faire des erreurs. Des erreurs qui allaient se propager, se multiplier, devenir impossibles à ignorer.
-
-Gabriel ne le savait pas encore.
-
-Mais ça avait déjà commencé.

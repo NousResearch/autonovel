@@ -15,6 +15,8 @@ import sys
 from pathlib import Path
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
@@ -22,38 +24,6 @@ WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6-20250
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 API_BASE_URL = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
 ANTHROPIC_BETA = "context-1m-2025-08-07"
-
-
-def call_writer(prompt, max_tokens=4000):
-    import httpx
-    headers = {
-        "x-api-key": ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
-        "anthropic-beta": ANTHROPIC_BETA,
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": WRITER_MODEL,
-        "max_tokens": max_tokens,
-        "temperature": 1.0,  # high temp for creative diversity
-        "system": (
-            "You are a fantasy novelist with deep knowledge of the genre's "
-            "best works -- Tolkien, Le Guin, Rothfuss, Wolfe, Jemisin, Peake, "
-            "Susanna Clarke, Andrew Peterson, Sofia Samatar. You generate "
-            "novel concepts that are SPECIFIC, SURPRISING, and STRUCTURALLY "
-            "SOUND. You never propose generic medieval Europe + elves. Each "
-            "concept should make a reader think 'I've never seen THAT before.'"
-        ),
-        "messages": [{"role": "user", "content": prompt}],
-    }
-    resp = httpx.post(
-        f"{API_BASE_URL}/v1/messages",
-        headers=headers,
-        json=payload,
-        timeout=120,
-    )
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
 
 
 GENERATE_PROMPT = """Generate {count} fantasy novel seed concepts. Each should be
@@ -123,7 +93,8 @@ def main():
                         help="Riff on an existing idea")
     args = parser.parse_args()
 
-    if not ANTHROPIC_API_KEY:
+    api_key = os.environ.get(get_api_key_var(), "")
+    if not api_key:
         print("ERROR: Set ANTHROPIC_API_KEY in .env first")
         sys.exit(1)
 
@@ -134,7 +105,7 @@ def main():
         print(f"Generating {args.count} seed concepts...\n")
         prompt = GENERATE_PROMPT.format(count=args.count)
 
-    result = call_writer(prompt, max_tokens=8000)
+    result = call_model(prompt, role="writer", max_tokens=8000)
     print(result)
     print("\n" + "=" * 60)
     print("To pick a seed, copy the concept you like into seed.txt:")

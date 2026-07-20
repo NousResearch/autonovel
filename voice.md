@@ -155,3 +155,15 @@ passages, and calibrates against them throughout drafting.
 <!-- 3-5 paragraphs showing what this voice is NOT.
      Not the generic anti-slop stuff above -- specific to this novel.
      "This is too flowery for our tone." "This is too modern." -->
+
+## Règles d'écriture
+
+### Émotions
+Toujours décrire les sensations physiques des personnages : le nœud dans la gorge, la chaleur dans la nuque, les mains qui tremblent, le vide dans la poitrine. Ne jamais laisser une émotion sans ancrage corporel.
+
+### Notes de l'auteur
+Utiliser des notes en exergue (bloc de citation sous le titre) pour :
+- Expliquer un concept théorique (Lacan, Asma Mhalla, etc.)
+- Donner une référence bibliographique
+- Ajouter une couche de sens sans alourdir la narration
+- Format : > **Note de l'auteur.** Texte explicatif.

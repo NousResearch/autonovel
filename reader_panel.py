@@ -14,6 +14,8 @@ from pathlib import Path
 from datetime import datetime
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
@@ -110,48 +112,6 @@ Respond with JSON:
 }}
 """
 
-def call_reader(reader_key, arc_summary):
-    import httpx
-    reader = READERS[reader_key]
-    headers = {
-        "x-api-key": API_KEY,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": JUDGE_MODEL,
-        "max_tokens": 4000,
-        "temperature": 0.7,  # Higher temp for personality
-        "system": reader["system"],
-        "messages": [{"role": "user", "content": READER_PROMPT.format(arc_summary=arc_summary)}],
-    }
-    resp = httpx.post(f"{API_BASE}/v1/messages", headers=headers, json=payload, timeout=300)
-    resp.raise_for_status()
-    raw = resp.json()["content"][0]["text"]
-    
-    # Parse JSON
-    raw = raw.strip()
-    if raw.startswith("```"):
-        raw = re.sub(r'^```\w*\n?', '', raw)
-        raw = re.sub(r'\n?```$', '', raw)
-    start = raw.find('{')
-    if start >= 0:
-        depth = 0
-        in_string = False
-        escape = False
-        for i in range(start, len(raw)):
-            c = raw[i]
-            if escape: escape = False; continue
-            if c == '\\' and in_string: escape = True; continue
-            if c == '"' and not escape: in_string = not in_string; continue
-            if in_string: continue
-            if c == '{': depth += 1
-            elif c == '}':
-                depth -= 1
-                if depth == 0:
-                    return json.loads(raw[start:i+1], strict=False)
-    return json.loads(raw, strict=False)
-
 def find_disagreements(results):
     """Find where readers disagree -- that's where the editorial decisions live."""
     disagreements = []
@@ -193,13 +153,21 @@ def main():
         print(f"{'='*50}")
         
         try:
-            result = call_reader(reader_key, arc_summary)
+            raw = call_model(f"=== READER: {reader_key} ===\n\n{arc_summary}", role="judge")
+            # Parse JSON from response
+            import json, re
+            text = raw.strip()
+            if text.startswith("```"):
+                text = re.sub(r'^```\w*\n?', '', text)
+                text = re.sub(r'\n?```$', '', text)
+            start = text.find('{')
+            result = json.loads(text[start:], strict=False) if start >= 0 else {"error": "no JSON found"}
             results[reader_key] = result
             
             # Print highlights
-            print(f"  Momentum loss: {result.get('momentum_loss', '')[:150]}...")
-            print(f"  Best scene: {result.get('best_scene', '')[:150]}...")
-            print(f"  Would recommend: {result.get('would_recommend', '')[:150]}...")
+            print(f"  Momentum loss: {result.get('momentum_loss', 'N/A')[:150]}...")
+            print(f"  Best scene: {result.get('best_scene', 'N/A')[:150]}...")
+            print(f"  Would recommend: {result.get('would_recommend', 'N/A')[:150]}...")
         except Exception as e:
             print(f"  ERROR: {e}")
     

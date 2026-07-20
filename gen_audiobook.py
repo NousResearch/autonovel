@@ -19,6 +19,8 @@ import argparse
 from pathlib import Path
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env", override=True)
 

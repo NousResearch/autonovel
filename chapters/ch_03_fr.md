@@ -1,18 +1,12 @@
 # Chapitre 3 : La Cathédrale de Verre
 
-Gabriel avait téléphoné le matin, depuis la cabine du tabac rue de Rennes — un geste vieux de vingt ans, le combiné collé à l'oreille, la pièce qui glissait dans la fente. Il avait demandé à parler à la Division des Affaires Publiques de VIVRE. Il avait dit s'appeler Gabriel Moreau, conseiller municipal, intéressé par un partenariat public-privé pour l'infrastructure numérique du 14e arrondissement.
-
-On lui avait donné un rendez-vous pour seize heures.
-
 Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le métal chaud et le passage des corps. Il monta l'escalier mécanique, cligna des yeux dans la lumière du jour, et la tour était là — quarante étages de verre miroir, si propre qu'elle semblait absorber le ciel plutôt que le refléter.
-
-Il avait mis un costume qu'il ne portait plus depuis la campagne. Gris foncé. La chemise blanche repassée deux fois. La cravate qu'il détestait.
 
 La porte vitrée s'ouvrit sans qu'il la touche.
 
-L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les murs étaient des écrans — des publicités pour VivreSanté, VivreFinance, VivreConnect. Une femme souriait, les mains ouvertes, pendant qu'un texte défilait sous elle : *VIVRE vous accompagne dans chaque instant de votre vie.*
+L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les murs étaient des écrans — des publicités pour VivreSanté, VivreFinance, VivreConnect. Une femme souriait, les mains ouvertes, un texte défilait sous elle.
 
-Gabriel s'approcha de la réception. La femme derrière le comptoir avait les cheveux tirés en arrière, un badge électronique qui clignotait doucement.
+La femme derrière le comptoir portait un badge électronique qui clignotait doucement.
 
 — Monsieur Moreau ?
 
@@ -22,27 +16,17 @@ Gabriel s'approcha de la réception. La femme derrière le comptoir avait les ch
 
 Il posa la main. La machine émit un son bref.
 
-— Vous êtes attendu au vingt-troisième étage. Prenez les ascenseurs à droite. Monsieur Delaunay viendra vous chercher.
+— Vous êtes attendu au vingt-troisième étage. Monsieur Delaunay viendra vous chercher.
 
-Le hall d'attente était un cercle de fauteuils blancs, disposés autour d'une table basse en verre. Pas d'horloges. Rien qui indiquait l'heure. Les écrans muraux diffusaient en boucle les mêmes publicités — un homme qui courait dans un parc, une femme qui consultait son compte bancaire sur son téléphone, une famille qui riait autour d'une table, la lumière dorée, les dents parfaites.
+Le hall d'attente était un cercle de fauteuils blancs disposés autour d'une table basse en verre. Pas d'horloges. Rien qui indiquait l'heure. Les écrans muraux diffusaient en boucle les mêmes publicités — lisses, parfaites, répétitives.
 
-Gabriel compta les secondes entre chaque répétition.
-
-Trente-sept.
-
-Un temps calculé. Pas assez long pour qu'on s'ennuie, pas assez court pour qu'on remarque la répétition.
-
-Il attendit six minutes.
-
-Un homme sortit de l'ascenseur. Trente-cinq ans environ. Costume bleu marine, sans cravate. Un sourire qui semblait vissé sur son visage.
+Un homme sortit de l'ascenseur. Costume bleu marine, sans cravate. Un sourire vissé sur son visage.
 
 — Monsieur Moreau ? Marc Delaunay. Directeur des Relations avec les Parties Prenantes.
 
-Il tendit la main. Gabriel la serra. La paume était sèche, la pression mesurée.
+— Merci de me recevoir.
 
-— Merci de me recevoir, dit Gabriel.
-
-— Tout le plaisir est pour moi. Nous sommes toujours heureux d'échanger avec les élus locaux. Par ici, je vous prie.
+— Tout le plaisir est pour moi. Par ici.
 
 L'ascenseur monta sans bruit. Les chiffres défilaient sur un écran lumineux. Delaunay regardait droit devant lui, les mains croisées dans le dos.
 
@@ -54,41 +38,29 @@ L'ascenseur monta sans bruit. Les chiffres défilaient sur un écran lumineux. D
 
 — C'est un bon quartier.
 
-— Vous travaillez sur quoi, en ce moment ?
-
-Gabriel avait préparé la réponse. La fibre optique. La couverture numérique des zones mal desservies. Les subventions pour les petites entreprises. Des mots vrais, vidés de leur substance.
-
-Delaunay hochait la tête, les yeux fixés sur les chiffres qui montaient.
+Gabriel parla de la fibre optique, de la couverture numérique des zones mal desservies, des subventions pour les petites entreprises. Il utilisa les mots appris dans les réunions municipales — *synergie*, *feuille de route*, *livrables*. Delaunay hochait la tête, les yeux fixés sur les chiffres qui montaient.
 
 — Passionnant.
 
-L'ascenseur s'arrêta. Les portes s'ouvrirent sur un couloir de verre et d'acier. Les murs étaient transparents — on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des jeunes hommes en chemise blanche. Des femmes en tailleur. Des badges qui brillaient.
+L'ascenseur s'arrêta. Les portes s'ouvrirent sur un couloir de verre et d'acier. Les murs étaient transparents — on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des badges qui brillaient.
 
-Delaunay le guida vers une salle de réunion. Une table ovale. Huit chaises. Un carafe d'eau sur un plateau d'argent.
+Delaunay le guida vers une salle de réunion. Une table ovale. Huit chaises. Une carafe d'eau sur un plateau d'argent.
 
-— Asseyez-vous, je vous en prie.
+— Asseyez-vous.
 
 Gabriel s'assit. Delaunay prit la chaise en face de lui, ouvrit un dossier vide, sortit un stylo.
 
 — Alors, parlez-moi de votre projet.
 
-Gabriel parla. Il décrivit des besoins, des budgets, des échéances. Il utilisa les mots qu'il avait appris dans les réunions municipales — *synergie*, *feuille de route*, *livrables*. Des mots qui ne voulaient rien dire et qui voulaient tout dire à la fois.
-
-Delaunay écoutait. Il prenait des notes que Gabriel ne pouvait pas lire. Il hochait la tête aux moments appropriés.
-
-— C'est très intéressant, dit-il quand Gabriel eut fini. Vraiment. Nous avons justement une offre qui pourrait correspondre à vos besoins.
-
-Il ouvrit un tiroir sous la table, sortit une tablette, la fit glisser vers Gabriel.
+Gabriel parla. Delaunay écoutait, prenait des notes que Gabriel ne pouvait pas lire, hochait la tête aux moments appropriés. Il ouvrit un tiroir sous la table, sortit une tablette, la fit glisser vers Gabriel.
 
 L'écran montrait une présentation. Des graphiques. Des chiffres. Des promesses.
 
-Gabriel regarda les images défiler. Il hochait la tête. Il posait des questions. Il faisait son travail.
-
-Et puis, au milieu d'une phrase sur la *souveraineté numérique*, il dit :
+Gabriel regarda les images défiler. Il hochait la tête. Il posait des questions. Et puis, au milieu d'une phrase sur la *souveraineté numérique*, il dit :
 
 — Je me demandais aussi. Est-ce que vous connaissez une société qui s'appelle Sémaphore ?
 
-Le sourire de Delaunay ne bougea pas. Pas une hésitation. Pas un tic.
+Le sourire de Delaunay ne bougea pas.
 
 — Je ne connais pas cette entreprise, Monsieur Moreau. De quoi s'agit-il ?
 
@@ -96,39 +68,29 @@ Le sourire de Delaunay ne bougea pas. Pas une hésitation. Pas un tic.
 
 — Je vois. Non, je ne vois pas. Nous collaborons avec beaucoup de partenaires, mais ce nom ne me dit rien.
 
-Il parlait comme s'il lisait un script. Les mots venaient trop facilement. La surprise aurait dû ralentir une phrase, faire hésiter un regard. Rien.
+— Vous êtes sûr ?
 
-— Vous êtes sûr ? dit Gabriel.
-
-— Tout à fait sûr. Mais je peux me renseigner auprès de nos équipes, si vous voulez.
+— Tout à fait sûr. Mais je peux me renseigner auprès de nos équipes.
 
 — Ce n'est pas grave.
 
-— Je note quand même. On ne sait jamais.
+— Je note quand même.
 
-Il écrivit quelque chose dans son dossier. Le stylo bougeait avec précision. Gabriel regarda ses mains — pas de tremblement, pas de sueur.
-
-La conversation continua. Delaunay parla de *partenariats public-privé*, de *numérique responsable*, de *confiance des citoyens*. Les mots étaient lisses, polis, sans aspérités. On aurait dit un discours écrit par un comité, révisé par un avocat, approuvé par un directeur de la communication.
-
-Gabriel écoutait en hochant la tête. Il regardait la carafe d'eau. Il regardait les murs en verre. Il regardait les gens qui passaient dans le couloir, leurs silhouettes floues à travers la transparence.
-
-Il pensait à ce que Kenza avait dit. *Ils ne font pas de fautes.*
-
-Delaunay parlait encore. Sa bouche bougeait. Les mots sortaient. Gabriel les voyait comme des objets — des petites boules de verre qui roulaient sur la table, sans rien toucher, sans rien changer.
+Delaunay écrivit quelque chose dans son dossier. Le stylo bougeait avec précision. La conversation continua. Delaunay parla de *partenariats public-privé*, de *numérique responsable*, de *confiance des citoyens*.
 
 — ...et c'est pour cela que nous sommes convaincus que notre solution peut vous aider.
 
-— Merci, dit Gabriel.
+— Merci.
 
-Il se leva. Delaunay se leva aussi.
+Gabriel se leva. Delaunay se leva aussi.
 
 — Je vous raccompagne.
 
-— Ce n'est pas la peine, je connais le chemin.
+— Ce n'est pas la peine.
 
-— Je préfère. On ne sait jamais, avec les open-spaces. On se perd facilement.
+— Je préfère. On se perd facilement.
 
-Gabriel suivit Delaunay dans le couloir. Les murs de verre. Les bureaux. Les écrans. Les têtes baissées.
+Gabriel suivit Delaunay dans le couloir. Les murs de verre. Les bureaux. Les écrans. Les têtes baissées. Gabriel écoutait en hochant la tête. Il regardait la carafe d'eau, les murs en verre, les silhouettes floues qui passaient dans le couloir.
 
 Au bout du couloir, Delaunay s'arrêta.
 
@@ -138,43 +100,21 @@ Au bout du couloir, Delaunay s'arrêta.
 
 — Bonne continuation, Monsieur Moreau.
 
-Il tendit la main. Gabriel la serra. La même paume sèche. La même pression mesurée.
-
-— Au revoir, Monsieur Delaunay.
-
-Delaunay sourit une dernière fois, puis tourna les talons et disparut dans un bureau.
+Ils se serrèrent la main. La paume était sèche, la pression mesurée. Delaunay sourit une dernière fois, puis tourna les talons et disparut dans un bureau.
 
 Gabriel resta seul dans le couloir.
 
-Il regarda à gauche. Les ascenseurs.
+À gauche, les ascenseurs. À droite, un autre couloir, d'autres bureaux, une porte ouverte. Il prit à droite.
 
-Il regarda à droite. Un autre couloir. D'autres bureaux. Une porte ouverte.
-
-Il prit à droite.
-
-Le couloir était identique au précédent — verre, lumière, silence. Les mêmes bureaux, les mêmes écrans, les mêmes têtes penchées. Personne ne le regarda. Personne ne lui parla.
-
-Il tourna à gauche. Puis à droite. Il passa devant une machine à café. Devant une plante verte dans un pot blanc. Devant une porte fermée avec un badge électronique.
-
-Il ne savait pas où il allait. Il ne savait pas ce qu'il cherchait.
-
-Il tourna encore.
-
-Et il vit quelque chose de différent.
-
-Les écrans, dans ce couloir, ne montraient pas de publicités.
-
-Ils montraient des données.
+Le couloir était identique — verre, lumière, silence. Les mêmes têtes penchées. Personne ne le regarda. Il tourna à gauche, puis à droite. Il passa devant une machine à café, une plante verte dans un pot blanc, une porte fermée avec un badge électronique. Et il vit quelque chose de différent. Les écrans, dans ce couloir, ne montraient pas de publicités. Ils montraient des données.
 
 Des chiffres. Des colonnes. Des cartes géographiques avec des points qui clignotaient. Des courbes qui montaient et descendaient. Des noms.
 
 Gabriel s'approcha.
 
-Une jeune femme était assise devant un terminal, le dos tourné. Elle tapait rapidement sur un clavier. Ses doigts bougeaient comme des insectes.
+Une jeune femme était assise devant un terminal, le dos tourné. Elle tapait rapidement sur un clavier.
 
 Sur l'écran, une liste de noms.
-
-Gabriel lut les premiers.
 
 *DUBOIS, Marie — 42 ans — Paris 11 — Score: 0.73*
 
@@ -184,9 +124,7 @@ Gabriel lut les premiers.
 
 Il arrêta de respirer.
 
-Le temps se cassa en deux. Avant la phrase. Après la phrase. Il y avait un monde où il ne savait pas, et un monde où il savait. Entre les deux, rien.
-
-Son nom. Sur un écran. Dans un immeuble où il n'aurait pas dû être.
+Le temps se cassa en deux. Avant la phrase. Après la phrase. Il y avait un monde où il ne savait pas, et un monde où il savait.
 
 Il regarda l'en-tête de la colonne.
 
@@ -194,17 +132,9 @@ Il regarda l'en-tête de la colonne.
 
 0.92.
 
-Il ne savait pas ce que ça voulait dire. Il ne savait pas comment on calculait ce chiffre. Mais il savait que c'était haut. Il savait que c'était dangereux.
-
-Il voulut lire plus. Il voulut voir les autres colonnes. Il voulut comprendre.
-
 La jeune femme se retourna.
 
-Elle le regarda. Ses yeux s'écarquillèrent.
-
 — Vous êtes qui ?
-
-Gabriel ouvrit la bouche pour répondre.
 
 — Monsieur ?
 
@@ -214,23 +144,19 @@ Il se retourna. Un homme en costume noir, le badge électronique qui clignotait 
 
 — Vous n'êtes pas autorisé à être ici.
 
-— Je me suis perdu, dit Gabriel. Je cherchais les ascenseurs.
+— Je me suis perdu. Je cherchais les ascenseurs.
 
 — Le couloir est interdit au public.
 
-— Je suis désolé. Je suis avec Monsieur Delaunay. Je suis—
+— Je suis désolé. Je suis avec Monsieur Delaunay—
 
-— Je sais qui vous êtes, Monsieur Moreau. Suivez-moi, je vous prie.
+— Je sais qui vous êtes, Monsieur Moreau. Suivez-moi.
 
-Le ton ne laissait pas de place à la discussion.
-
-Gabriel suivit l'homme dans le couloir. Ils tournèrent à droite. Puis à gauche. Puis encore à droite.
-
-Personne ne parlait. Les chaussures de l'homme claquaient sur le sol. Les écrans défilaient. Les publicités recommençaient.
+Gabriel suivit l'homme dans le couloir. Ils tournèrent à droite. Puis à gauche. Puis encore à droite. Personne ne parlait. Les chaussures de l'homme claquaient sur le sol. Les écrans défilaient. Les publicités recommençaient.
 
 Ils arrivèrent devant les ascenseurs. L'homme appuya sur le bouton. La porte s'ouvrit immédiatement.
 
-— Veuillez descendre au rez-de-chaussée, Monsieur Moreau.
+— Veuillez descendre au rez-de-chaussée.
 
 — Mon badge—
 
@@ -240,19 +166,13 @@ L'homme tenait déjà le badge dans sa main.
 
 Gabriel entra dans l'ascenseur. La porte se ferma. La cabine descendit.
 
-Il regarda son reflet dans la porte en acier. Le même visage que le matin. Les mêmes yeux. Le même costume gris.
-
-Mais il avait vu quelque chose.
-
 *0.92.*
 
 Les portes s'ouvrirent sur l'atrium. Les publicités tournaient en boucle. La femme souriait toujours.
 
 Gabriel traversa le hall. La porte vitrée s'ouvrit. Il sortit dans la lumière du jour.
 
-Il marcha jusqu'à la station de métro. Il descendit les escaliers. Il sortit son téléphone, l'approcha de la borne — le lecteur NFC cligna vert, le portillon s'ouvrit. Il monta sur le quai.
-
-Le métro arriva. Il monta. Il s'assit. Les gens autour de lui regardaient leurs téléphones. Personne ne le regardait.
+Il marcha jusqu'à la station de métro. Il descendit les escaliers, passa le portillon d'un geste machinal. Il monta sur le quai. Le métro arriva. Il monta. Il s'assit. Les gens autour de lui regardaient leurs téléphones.
 
 Il sortit son téléphone.
 
@@ -264,88 +184,38 @@ Une notification.
 
 *Vous avez visité le siège de VIVRE aujourd'hui. Souhaitez-vous partager votre expérience ? [1-5 étoiles]*
 
-Il regarda la notification. Un froid lui monta du ventre, le long de la colonne, jusqu'à la nuque.
+Il n'avait pas d'application VIVRE sur son téléphone. Il n'avait jamais téléchargé d'application VIVRE. Il n'avait jamais autorisé une application à connaître sa position.
 
-Il n'avait pas d'application VIVRE sur son téléphone.
+La notification était là. Sur son écran.
 
-Il n'avait jamais téléchargé d'application VIVRE.
-
-Il n'avait jamais autorisé une application à connaître sa position.
-
-La notification était là. Sur son écran. Comme si elle avait toujours été là.
-
-Il leva la tête. Les gens autour de lui regardaient leurs téléphones. Une femme souriait à quelque chose sur son écran. Un homme tapait un message. Une adolescente faisait défiler des photos.
-
-Ils ne regardaient pas Gabriel. Ils ne regardaient personne.
-
-Ils regardaient leurs écrans.
-
-Et les écrans les regardaient.
-
-Le métro entra dans un tunnel. Les lumières du wagon vacillèrent. Le reflet de Gabriel dans la vitre devint flou, puis clair, puis flou.
-
-*0.92.*
-
-Il ne savait pas ce que ça voulait dire. Mais il savait ce que ça sentait.
-
-Ça sentait le piège.
-
-Ça sentait la fin de quelque chose qu'il n'avait jamais eu.
-
-Le métro ralentit. La station approchait. Les gens se levèrent, rangèrent leurs téléphones, se dirigèrent vers les portes.
-
-Gabriel resta assis.
-
-Il regarda son téléphone. La notification était toujours là.
-
-*[1-5 étoiles]*
-
-Il éteignit l'écran.
+Sa main se figea.
 
 Il rangea le téléphone dans sa poche.
 
-Il resta assis, les mains sur les genoux, à écouter le bruit du métro, à sentir le mouvement du wagon, à regarder les lumières qui défilaient dans le tunnel.
-
-Il pensa à ce qu'il avait vu. Les chiffres. Les cartes. Les noms.
-
-Son nom.
+Le métro entra dans un tunnel. Les lumières du wagon vacillèrent. Gabriel regarda son reflet dans la vitre — le même visage que le matin, les mêmes yeux, le même costume gris.
 
 *0.92.*
 
-Il pensa à ce que ça voulait dire. *Probabilité de radicalisation.* Le mot était technique, clinique, mais il sentait la peur en dessous — la peur de ceux qui avaient inventé ce système, la peur de ceux qui l'avaient construit, la peur de ceux qui l'utilisaient.
-
 Ils avaient peur de lui.
 
-Il ne savait pas pourquoi. Il ne savait pas ce qu'il avait fait pour mériter ce score. Il ne savait pas qui l'avait mis sur cette liste.
+Dans l'appartement vide, il s'assit sur le canapé, les mains sur les genoux, à regarder le mur blanc. Il ne sortit pas son téléphone.
 
-Mais il savait une chose.
+La fenêtre était ouverte. Un bruit de circulation montait de la rue. Des voix. Un rire.
 
-Ils savaient qui il était.
+Gabriel ne bougeait pas.
 
-Ils savaient où il était.
+Il pensa à l'homme qui avait désactivé son badge. À la rapidité avec laquelle il était apparu. À la façon dont il avait dit *Je sais qui vous êtes* avant même que Gabriel ait fini sa phrase.
 
-Et ils l'attendaient.
+Il pensa au chiffre.
 
-Le métro s'arrêta. Les portes s'ouvrirent. Une voix enregistrée annonça le nom de la station.
+*0.92.*
 
-Gabriel se leva.
+Il regarda ses mains. Elles tremblaient légèrement. Il les posa sur ses genoux, paumes vers le bas.
 
-Il sortit du wagon.
+Dehors, la nuit tombait. Les lampadaires s'allumèrent un par un, comme une vague de lumière qui traversait la rue.
 
-Il monta les escaliers.
+Gabriel resta assis.
 
-Il marcha dans la rue.
+Quelque part, dans un bâtiment de verre et d'acier, son nom était sur un écran.
 
-Il rentra chez lui.
-
-Dans l'appartement vide, il s'assit sur le canapé, les mains sur les genoux, à regarder le mur blanc.
-
-Il ne sortit pas son téléphone.
-
-Il ne l'ouvrit pas.
-
-Il resta assis, à écouter le silence, à sentir le poids de tout ce qui allait venir.
-
-Dehors, la nuit tombait.
-
-Et quelque part, dans un immeuble de verre, une machine tournait.
+Et quelqu'un le regardait.
