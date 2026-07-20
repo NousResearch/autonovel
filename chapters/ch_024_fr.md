@@ -17,7 +17,7 @@ Le huitième jour, on vint le chercher.
 
 Elle était assise derrière la table. Des cernes sous les yeux, une ride entre les sourcils. Elle souriait.
 
-— Je suis venue vous dire merci. Pour la semaine.
+— Je suis venue vous dire merci.
 
 Gabriel la regarda.
 
@@ -27,7 +27,9 @@ Gabriel la regarda.
 
 — Combien de temps ?
 
-— Assez pour que les graines prennent racine.
+Elle passa une main sur son front. Le geste d'une femme épuisée.
+
+— Je ne sais pas. Mais ils vous ont pas oublié.
 
 Elle poussa un cahier vers lui. Couverture bleue. Pages blanches.
 
@@ -35,7 +37,7 @@ Elle poussa un cahier vers lui. Couverture bleue. Pages blanches.
 
 Elle se leva.
 
-— Écrivez.
+— Tout ce dont vous vous souvenez. Tout ce que vous avez appris. Avant qu'ils réparent le système et que ça redevienne comme avant.
 
 Elle sortit.
 
@@ -45,21 +47,19 @@ Il resta seul avec le cahier.
 
 Il caressa la couverture. Le carton était rugueux, la reliure craquait.
 
----
+Il l'ouvrit. La première page était blanche, si blanche qu'elle faisait mal aux yeux.
 
-Il écrivit la nuit entière.
+Il prit le stylo. Il le tint au-dessus du papier. Une goutte de sueur au bout du doigt.
 
 *Solène.*
 
-Le nom sur la première page. Rien d'autre. Juste le nom.
+Le nom sur la première page. Rien d'autre. Juste le nom. Il regarda les lettres. L'encre bleue. L'écriture penchée. La sienne.
 
-Il écrivit tout. Leur rencontre. Son rire. La manière dont elle plissait les yeux quand elle réfléchissait. La salle des serveurs. Le bruit. Le souffle dans le casque. Le virus. Les sept jours.
+Puis il écrivit leur rencontre. Son rire. La manière dont elle plissait les yeux. La salle des serveurs, le bruit, le souffle dans le casque. Le virus. Les sept jours.
 
-Il écrivit la liberté.
+Le stylo fatiguait sa main. La lumière baissait. Il continua.
 
----
-
-Les semaines passèrent. Gabriel n'écoutait plus les nouvelles. Il écrivait.
+Les semaines passèrent. Gabriel n'écoutait plus les nouvelles. Il remplissait les pages, une à une, jour après jour. La lumière changeait sur le mur, de l'aube au crépuscule. Ses doigts avaient appris le rythme.
 
 Le trente-deuxième jour, il termina la première page de la dernière section. Il relut. Il referma le cahier.
 
@@ -67,15 +67,15 @@ L'écran s'alluma.
 
 *« Le président Vernet a annoncé ce matin les grandes lignes de son programme pour les cent premiers jours. »*
 
-Gabriel ne tourna pas la tête. Il ouvrit le cahier. Il reprit le stylo.
+Gabriel ne tourna pas la tête. Son regard resta fixé sur la couverture bleue.
 
-Il écrivit jusqu'à la nuit.
+Il posa le stylo. Le cahier était plein. Toujours l'écran allumé : Vernet avait gagné, soixante-deux pour cent. Gabriel ne regarda pas.
 
-Il posa le stylo. Le cahier était plein. L'écran montrait les résultats : Vernet avait gagné, soixante-deux pour cent. Gabriel ne regarda pas.
-
-Il tint le cahier contre sa poitrine. Il sentit les pages sous ses doigts. L'encre séchée.
+Il tint le cahier contre sa poitrine. Il sentit les pages sous ses doigts — le relief de l'encre séchée, la chaleur de tout ce temps passé à écrire.
 
 Le gardien ouvrit le judas.
+
+Il regarda le cahier, puis regarda Gabriel. Quelque chose dans ses yeux hésita — une fraction de seconde, un battement de cil.
 
 — Vous avez fini ?
 
@@ -83,12 +83,22 @@ Le gardien ouvrit le judas.
 
 — Qu'est-ce que vous allez en faire ?
 
-Gabriel réfléchit.
+Gabriel sentit le poids du cahier dans ses mains. Le gardien n'avait pas refermé le judas.
 
-— Le garder.
+— Le garder, dit Gabriel.
 
-Le gardien hocha la tête. Il referma le judas.
+Le gardien hocha la tête. Il attendit. Puis il referma.
 
-Gabriel ferma les yeux. Il sourit.
+Gabriel resta seul. Il sentait encore le regard du gardien à travers le métal.
 
-Les graines poussaient.
+Il ferma les yeux. Il sentit le cahier contre sa poitrine. Le poids. Les pages.
+
+Quelque part, dans un immeuble de verre à La Défense, des serveurs tournaient. Des algorithmes reconstruisaient les profils. Des gardiens veillaient.
+
+Mais ici, dans cette cellule, il y avait un cahier bleu.
+
+Et dedans, des mots.
+
+Il rouvrit les yeux. Regarda la fenêtre. Le ciel était gris. La même lumière qu'au premier jour.
+
+Il sourit.
