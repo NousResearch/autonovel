@@ -6,7 +6,7 @@ L'avocate poussa une feuille vers lui. Gabriel signa.
 
 Les gardiens le conduisirent dans un couloir blanc. Ses pas résonnaient sur le sol ciré. Une porte métallique s'ouvrit sans bruit.
 
-Kenza était déjà assise. Elle avait maigri. Ses pommettes saillaient. Ses cheveux étaient plus courts, coupés net sous les oreilles. Elle posa ses mains à plat sur la table, doigts écartés.
+Kenza était déjà assise. Elle avait maigri — ses pommettes saillaient, ses cheveux étaient plus courts, coupés net sous les oreilles. Le col de sa veste était défait, le fil d'une couture déchiré pendait. Elle posa ses mains à plat sur la table, doigts écartés. Les jointures étaient rouges, à vif.
 
 Gabriel s'assit en face d'elle.
 
@@ -18,7 +18,7 @@ Elle se pencha en avant. Ses doigts tracèrent un cercle sur la table.
 
 — « Opération Crépuscule. »
 
-Le mot resta suspendu entre eux.
+Kenza traça un cercle sur la table. Son doigt laissa une traînée sur la surface.
 
 — C'est quoi ?
 
@@ -26,7 +26,7 @@ Le mot resta suspendu entre eux.
 
 Kenza baissa la voix. Elle parlait vite maintenant, comme si chaque mot lui coûtait.
 
-— Le fichier décrit deux scénarios. Si Vernet gagne — et il va gagner — ils accélèrent. Police. Tribunaux. Écoles. En six mois, la République n'existe plus.
+— Le fichier décrit deux scénarios. Si Vernet gagne — et il va gagner — ils accélèrent. La police, les tribunaux, les écoles : en six mois, la République n'existe plus.
 
 — Et si je gagne ?
 
@@ -42,19 +42,27 @@ Gabriel sentit le vide dans sa poitrine. Pas la peur. Quelque chose de plus froi
 
 Elle se pencha encore plus, ses coudes sur la table.
 
-— Tu arrêtes de parler. Tu commences à documenter. Le fichier. Les noms. Les dates. Les procédures. Tu crées un enregistrement qu'ils ne peuvent pas effacer.
+— Écoute-moi. Tu arrêtes les discours. Tu arrêtes de croire que parler suffit. Tu documentes. Le fichier. Les noms. Les dates. Les procédures. Chaque pièce. Tu crées un enregistrement — quelque chose qui tient même quand tout s'effondre.
 
-— Comment ?
+Gabriel la regarda. Ses doigts s'enfoncèrent dans la paume de sa main. Un stylo contre un système. Des mots contre un réseau.
 
-— J'ai caché un portable avant qu'ils m'arrêtent. Je te dirai où quand tu en auras besoin.
+— Et ça sert à quoi si personne peut le lire ?
 
-— Pourquoi pas maintenant ?
+Kenza eut un sourire sans joie.
 
-— Parce que si tu sais, et qu'ils te prennent, ils sauront aussi. Et le fichier disparaît.
+— Tu trouves d'abord. Tu t'inquiètes du lecteur après.
 
 Gabriel ouvrit la bouche, puis la referma.
 
 — D'accord.
+
+— J'ai caché un portable. Avant qu'ils m'embarquent. Tu l'auras quand tu en auras besoin.
+
+— Pourquoi pas maintenant ?
+
+— Si tu sais où il est, et qu'ils te serrent, ils sauront aussi. Et tout disparaît.
+
+Gabriel hocha la tête.
 
 Kenza regarda le plafond. Les coins de la pièce.
 
@@ -66,13 +74,15 @@ Kenza regarda le plafond. Les coins de la pièce.
 
 — Quoi ?
 
-— Hélène Roussel est venue me voir. Il y a trois jours. Elle s'est assise là où tu es assis.
+— Hélène Roussel est venue me voir. Il y a trois jours. Elle s'est assise là où tu es.
 
-Le nom frappa comme une décharge. Gabriel sentit ses doigts se crisper sur la table.
+Le nom de Roussel frappa Gabriel comme un coup dans l'estomac. Ses doigts se crispèrent sur la table.
 
-— Elle a dit : « Dites-lui que je le regarde. Dites-lui que je l'ai toujours regardé. Depuis le début. »
+— Elle m'a dit : « Dites-lui que je le regarde. Depuis le début. »
 
 — Pourquoi ?
+
+Kenza haussa les épaules.
 
 — Parce que tu es une menace. Parce que tu as parlé.
 
@@ -84,7 +94,7 @@ Le nom frappa comme une décharge. Gabriel sentit ses doigts se crisper sur la t
 
 — Oui. Un paranoïaque. Un type qui raconte des histoires de complot. La machine te discrédite toute seule.
 
-Gabriel regarda le plafond. Il chercha les caméras. Il les trouva. Petites. Blanches. Dans les coins.
+Gabriel regarda le plafond. Il chercha les caméras. Il les trouva — petites, blanches, dans les coins. Le logo VIVRE était imprimé sur le boîtier : un cercle brisé.
 
 — Alors qu'est-ce que je fais ?
 
@@ -118,7 +128,7 @@ Gabriel se leva. Il regarda Kenza.
 
 Kenza se leva. Elle le regarda une dernière fois.
 
-— Fais ce que tu as à faire. Et n'oublie pas : la seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.
+— Fais ce que t'as à faire. Et souviens-toi : la seule chose qu'ils contrôlent pas, c'est ce que les gens retiennent.
 
 Elle tourna le dos.
 
@@ -130,13 +140,13 @@ La porte se referma.
 
 ---
 
-Gabriel resta seul. La pièce était blanche. La lumière froide. Le silence.
+Gabriel resta seul dans la pièce blanche, sous la lumière froide, dans le silence.
 
 Il regarda la chaise vide. La table vide.
 
 Il sortit.
 
-Le couloir était vide. Les gardiens l'attendaient au bout. Ils le reconduisirent sans parler. Les pas. Le sol ciré. Les murs blancs.
+Le couloir était vide. Les gardiens l'attendaient au bout. Ils le reconduisirent sans parler — pas sur le sol ciré, murs blancs, silence.
 
 Au poste de contrôle, un gardien lui tendit une tablette.
 
@@ -160,7 +170,7 @@ Il sortit.
 
 Le parking était désert. Gabriel s'arrêta au milieu, la tête levée. La pluie fine imprégnait ses vêtements. Il ne bougea pas.
 
-Il pensa à Kenza. À ses mains. À ses mots.
+Kenza. Ses mains sur la table, les jointures blanches. Ses mots résonnaient encore.
 
 *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
@@ -212,20 +222,12 @@ Silence.
 
 — Si. La mémoire.
 
-Le silence. Gabriel entendait la pluie. Le moteur qui refroidissait. Son propre souffle.
+Le silence. Gabriel entendait la pluie sur le toit, le moteur qui refroidissait, son propre souffle.
 
 — Marianne ?
 
 Il raccrocha.
 
-Il resta dans la voiture. La pluie tombait toujours. Il regarda le paysage à travers le pare-brise. Les champs. Les arbres. Les collines.
+Il resta dans la voiture. La pluie tombait toujours. Il regarda le paysage à travers le pare-brise — les champs, les arbres, les collines. Puis il tourna la clé. La route était longue, la nuit, les virages, les phares qui trouaient le brouillard.
 
-*La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
-
-Il répéta les mots dans sa tête.
-
-Puis il démarra.
-
-La route était longue.
-
-Il continua.
+Il continua. Mais il savait ce qu'il ferait au matin.
