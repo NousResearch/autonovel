@@ -12,13 +12,13 @@ Malik tourna son écran. L'écran montrait une carte de la France. Des points lu
 
 — Le Diléviathan, dit Malik.
 
-Il zooma sur Lyon. Des points rouges, bleus, verts.
+Il zooma sur Lyon. Des points rouges et bleus, serrés comme des synapses.
 
-— Le rouge, la santé. Le bleu, les transports. Le vert, les communications.
+— Rouge, la santé. Bleu, les transports.
 
-Il cliqua sur un point rouge. Une fenêtre s'ouvrit. Des lignes de code, des adresses IP, des horodatages.
+Il cliqua sur un point rouge. Une fenêtre s'ouvrit, des lignes de code défilèrent.
 
-— L'hôpital de la Croix-Rousse. Chaque entrée transmet l'identité, le diagnostic, le traitement, l'adresse, le numéro de téléphone à six agences.
+— L'hôpital de la Croix-Rousse. Chaque dossier patient transmet l'identité, le diagnostic, le traitement à six agences. CPAM, pharmacie, mutuelle, transport sanitaire. Tout est connecté.
 
 ---
 
@@ -60,15 +60,19 @@ Elle se leva aussi.
 
 Gabriel se rassit lentement.
 
-— Frigo connecté. Montre connectée. Voiture connectée. Chaque appareil est une porte d'entrée.
+— Frigo connecté. Montre connectée. Voiture connectée.
 
-Elle marqua une pause.
+Elle marqua une pause. Ses doigts pianotaient sur la table, une nervosité qu'elle ne montrait pas dans sa voix.
 
-— Et personne n'a besoin de décider. Le système décide tout seul. Il optimise. Il prédit. Il oriente.
+— Le système décide tout seul. Il optimise. Il prédit. Personne n'a besoin de décider.
 
 Malik se leva, vint se placer devant l'écran.
 
-— Imaginez un drone de livraison. Il a une destination. Il s'adapte. Il évite les obstacles. Le Diléviathan fait la même chose avec les gens. Il vous pilote. Pas en vous forçant. En orientant votre attention.
+— C'est comme un drone de livraison, dit-il. En fait... c'est pas exactement ça. Le drone il a une destination. Nous, on nous donne une direction sans nous dire où on va. Le Diléviathan nous pilote. Pas en nous forçant. En orientant.
+
+Il chercha ses mots, les mains ouvertes devant l'écran.
+
+— C'est juste une pente douce. On glisse sans s'en rendre compte.
 
 Gabriel pensa à ses parents. À ses amis. À ses collègues. À la campagne. Aux meetings. Aux discours.
 
@@ -86,7 +90,7 @@ Elle montra l'écran.
 
 — Le Parlement des Fantômes.
 
-L'écran montrait une interface. Des profils. Des photos. Des noms. Des biographies. Des centaines. Des milliers.
+L'écran montrait une interface. Des profils défilaient, chacun avec une photo, un nom, une biographie — des centaines, des milliers de visages inventés.
 
 — Des faux profils. Créés par un code. Chacun a une histoire. Une famille. Un travail. Des opinions politiques.
 
@@ -105,6 +109,16 @@ Il pensa à son grand-père. À la photographie. À la presse qui disait la vér
 — C'est une guérilla, dit-il.
 
 — Oui, dit Solène. On ne peut pas gagner. Mais on peut tenir.
+
+— Et vous êtes différents d'eux ?
+
+La question tomba dans le silence. Solène le regarda, les lèvres serrées.
+
+— Nous, on sait qu'on crée des mensonges, dit-elle enfin. Eux, ils croient que leurs mensonges sont la vérité.
+
+— Ça change quoi, pour ceux qui les reçoivent ?
+
+Solène ne répondit pas. Sur le bord de la table, une tasse de café refroidissait, le liquide noir figé, une pellicule à la surface.
 
 Une porte s'ouvrit dans le fond de la pièce. Étienne entra. Il avait les mêmes mains calleuses, le même regard fatigué. Il s'assit sur une caisse retournée, les coudes sur les genoux.
 
@@ -125,3 +139,11 @@ Gabriel le regarda.
 Gabriel regarda les fantômes argumenter.
 
 Et il resta là, longtemps, sans dire un mot.
+
+Puis il dit :
+
+— Je le ferai.
+
+Étienne hocha la tête. Il ne sourit pas. Il posa juste sa main sur l'épaule de Gabriel, une fois, et quitta la pièce.
+
+Dehors, les lampadaires brûlaient encore.
