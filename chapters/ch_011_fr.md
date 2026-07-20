@@ -4,7 +4,7 @@
 
 ---
 
-La voiture s'arrêta devant un mur de pierre. Zara coupa le moteur. Le silence tomba comme une chape.
+La voiture s'arrêta devant un mur de pierre. Zara coupa le moteur. Le silence envahit l'habitacle, épais, comme si l'air lui-même s'était figé.
 
 — On marche à partir d'ici, dit-elle.
 
@@ -24,7 +24,7 @@ Elle posa la bougie sur la table, sortit une carte papier pliée, les bords usé
 
 — Parce que Malik connaît tous nos points de chute.
 
-Le nom tomba entre eux comme une pierre.
+Le nom resta suspendu. Malik.
 
 ---
 
@@ -64,25 +64,25 @@ Gabriel attendit. Personne ne parla.
 
 — Avec quoi ? demanda Solène. On a trois ordinateurs. Deux voitures. Et des gens qui dorment par terre dans une ferme abandonnée.
 
-Elle désigna la pièce d'un geste. La poussière. Les planches. Le bébé qui pleurait.
+Elle désigna la pièce d'un geste. La poussière, les planches gondolées, et le bébé qui pleurait.
 
 Leurs voix montaient, se croisaient, se heurtaient.
 
-— Il faut qu'on parte en Suisse, disait Zara. On a des contacts à Turin.
+— On se replie sur Turin, dit Zara. J'ai un contact qui livre les papiers.
 
-— Un type qui promet des faux papiers depuis six mois, répondait Solène. On lui donne de l'argent, on reçoit rien.
+— Le même qui promet depuis six mois ? répondit Solène. On le paie, on reçoit du vent.
 
-— C'est mieux que rien.
+— Mieux que rien.
 
-— C'est une perte de temps.
+— C'est brasser de l'air.
 
-— Et toi, tu proposes quoi ? Attendre qu'ils viennent nous chercher ?
+— Tu proposes quoi, toi ? Attendre qu'ils rappliquent ?
 
-— Frapper. Maintenant. Pendant qu'ils sont occupés à interroger Malik.
+— Frapper. Pendant qu'ils sucent Malik.
 
-— Avec quoi ? Avec tes mains ?
+— Avec quoi ? Tes poings ?
 
-— On lance tout. Tous les vers. Toutes les portes dérobées. On fait sauter ce qu'on peut.
+— On lâche tout. Les vers, les portes dérobées, tout ce qu'on a. On fout le feu à ce qu'on peut.
 
 Étienne n'intervenait pas. Il regardait le talkie-walkie mort. Il le tournait entre ses doigts.
 
@@ -90,13 +90,9 @@ Leurs voix montaient, se croisaient, se heurtaient.
 
 Il se leva. Il sortit. La porte tomba derrière lui.
 
-Solène et Zara se disputaient encore. Gabriel regardait la poussière danser dans les rayons de lumière. Il pensa à la tour. À Malik qui était resté. À ce qu'il avait dit : *Vous partez. Je reste.*
+Solène et Zara se disputaient encore. Gabriel regardait la poussière danser dans les rayons de lumière. Le souvenir de la tour lui serra la gorge. Malik qui était resté. Sa voix résonnait encore : *Vous partez. Je reste.*
 
-Il pensa à son nom. À sa campagne. Aux meetings. Aux interviews. Aux affiches avec son sourire confiant. Il avait cru que ça comptait. Maintenant il était assis par terre dans une ferme abandonnée, à écouter des gens se disputer.
-
-Il avait apporté quoi, lui ?
-
-Rien.
+Son nom lui revint comme un goût amer. Sa campagne, les meetings, les interviews, les affiches — son sourire confiant lui sembla soudain un masque. Il avait cru que ça comptait. Maintenant le froid du sol traversait son pantalon, dans une ferme abandonnée, à écouter des gens se disputer.
 
 Il avait pris leur couverture. Il avait attiré l'attention. Et pendant ce temps, les caméras l'avaient filmé, les algorithmes l'avaient tracé, les agents l'avaient suivi.
 
@@ -130,9 +126,11 @@ Il se leva. Il regarda Gabriel.
 
 Il rentra dans la ferme. La porte tomba derrière lui.
 
-Gabriel resta assis sur le muret. Le ciel prit une couleur cuivrée, puis violette, puis noire. Il regarda les étoiles. Il n'avait pas vu les étoiles depuis longtemps. À Paris, elles étaient noyées dans la pollution lumineuse. Ici, elles étaient partout. Des milliers.
+Gabriel resta assis sur le muret. Il voulut le rappeler, lui demander ce que ça voulait dire — arrêter de penser comme un candidat. Mais les mots restèrent bloqués dans sa gorge. Le ciel prit une couleur cuivrée, puis noire. Il regarda les étoiles. Il n'avait pas vu les étoiles depuis longtemps. À Paris, elles étaient noyées dans la pollution lumineuse. Ici, elles étaient partout. Des milliers.
 
-Il pensa à Lucien. *Le jeu n'existe plus.* Malik était captif. Le réseau était compromis. Et lui, Gabriel, assis sur une pierre. *Qu'est-ce que tu fais là ?* Il n'avait pas de réponse.
+Son grand-père avait une presse à imprimer dans son garage. Une vieille Presse à plat, un monstre de fer et d'huile. Gabriel se souvenait de ses mains — larges, les ongles noircis d'encre — qui guidaient les siennes, petites, sur les caractères de plomb. « Doucement, lui disait son grand-père. Chaque lettre a sa place. Si tu te trompes, le mot change de sens. » Il passait des heures à composer, un caractère après l'autre, dans le composteur. « Ce qui est imprimé, disait-il en appuyant sur le levier, personne ne peut l'effacer. » La presse claquait, un bruit sec et définitif. Gabriel avait neuf ans, il ne comprenait pas pourquoi son grand-père parlait d'effacer. Maintenant il comprenait. Rien de ce qu'il avait dit, de ce qu'il avait écrit, de ce qu'il avait été — rien ne s'effaçait. Et tout se retournait contre lui.
+
+Les mots de Lucien lui traversèrent l'esprit : *Le jeu n'existe plus.* Malik était captif. Le réseau était compromis. Et lui, Gabriel, sentait la pierre sous ses fesses — froide, dure, réelle. *Qu'est-ce que tu fais là ?* Il n'avait pas de réponse.
 
 Quelque chose bougea dans l'obscurité. Des pas sur les pierres. Zara s'approcha. Elle s'assit à côté de lui, sans parler.
 
@@ -158,7 +156,7 @@ Zara le regarda.
 
 Elle souffla la bougie. L'obscurité tomba.
 
-Gabriel resta assis. La barre dans sa main. Le froid qui montait des pierres à travers son pantalon. Il pensa aux algorithmes, à ses données, à Malik dans sa cellule. Les algorithmes tournaient, et personne ne pouvait les arrêter.
+Gabriel resta assis. La barre dans sa main. Le froid qui montait des pierres à travers son pantalon. Les algorithmes pesaient dans sa poitrine — une pression sourde, ses données, Malik dans sa cellule. Les algorithmes tournaient, et personne ne pouvait les arrêter.
 
 Il ouvrit la barre. Il mordit dedans. C'était sec, sucré, sans goût.
 
@@ -170,8 +168,8 @@ Zara était assise près de la fenêtre. Elle ne dormait pas. Elle regardait le 
 
 Gabriel s'assit en face d'elle. Il posa ses mains sur la table. La flamme de la bougie — Zara l'avait rallumée — dansait entre eux, jetait son ombre sur le mur.
 
-Il pensa à ce qu'Étienne avait dit. *Tu comptes encore.*
+Les mots d'Étienne lui chauffaient encore la poitrine. *Tu comptes encore.*
 
-Il ne savait pas si c'était vrai. Mais il était là. Assis dans le noir. Les mains à plat sur la table. Le froid qui montait des pierres.
+Il ne savait pas si c'était vrai. Mais il était là. Assis dans le noir, les mains à plat sur la table — le froid des pierres lui montait dans les os.
 
-Il resta.
+Il resta. Ses doigts trouvèrent le stylo dans sa poche. Il commencerait par écrire.
