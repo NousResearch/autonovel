@@ -38,7 +38,7 @@ def main():
     old_path = BASE_DIR / "chapters" / f"ch_{ch_num:02d}.md"
     old_text = old_path.read_text() if old_path.exists() else "(no existing draft)"
     
-    prompt = f"""Rewrite Chapter {ch_num} of "Le Diléviathan."
+    prompt = f"""Rewrite Chapter {ch_num} of "0.92" ("Le Diléviathan").
 
 REVISION BRIEF (follow this exactly):
 {brief}

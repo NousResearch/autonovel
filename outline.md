@@ -1,4 +1,4 @@
-# Complete Chapter Outline: THE SIMULACRE CAMPAIGN
+# 0.92 — Complete Chapter Outline
 
 ---
 
