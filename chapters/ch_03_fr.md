@@ -4,7 +4,7 @@ Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le m
 
 La porte vitrée s'ouvrit sans qu'il la touche.
 
-L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les murs étaient des écrans — des publicités pour VivreSanté, VivreFinance, VivreConnect. Une femme souriait, les mains ouvertes, un texte défilait sous elle.
+L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les écrans muraux diffusaient des publicités — VivreSanté, VivreFinance. Leurs couleurs saturées dansaient sur le marbre. Une femme souriait, les mains ouvertes, un texte défilait sous elle.
 
 La femme derrière le comptoir portait un badge électronique qui clignotait doucement.
 
@@ -20,7 +20,7 @@ Il posa la main. La machine émit un son bref.
 
 Le hall d'attente était un cercle de fauteuils blancs disposés autour d'une table basse en verre. Pas d'horloges. Rien qui indiquait l'heure. Les écrans muraux diffusaient en boucle les mêmes publicités — lisses, parfaites, répétitives.
 
-Un homme sortit de l'ascenseur. Costume bleu marine, sans cravate. Un sourire vissé sur son visage.
+Un homme sortit de l'ascenseur. Costume bleu marine, sans cravate. Un sourire vissé sur son visage — mais quelque chose dans le mouvement de sa mâchoire évoquait un automate.
 
 — Monsieur Moreau ? Marc Delaunay. Directeur des Relations avec les Parties Prenantes.
 
@@ -204,18 +204,20 @@ La fenêtre était ouverte. Un bruit de circulation montait de la rue. Des voix.
 
 Gabriel ne bougeait pas.
 
-Il pensa à l'homme qui avait désactivé son badge. À la rapidité avec laquelle il était apparu. À la façon dont il avait dit *Je sais qui vous êtes* avant même que Gabriel ait fini sa phrase.
+L'homme qui avait désactivé son badge. La rapidité. La phrase — *Je sais qui vous êtes* — avant même qu'il ait fini la sienne. Ce n'était pas de l'efficacité. C'était de l'attente. Ils savaient qu'il viendrait.
 
-Il pensa au chiffre.
+Ses mains tremblaient légèrement. Il les posa sur ses genoux, paumes vers le bas.
 
-*0.92.*
-
-Il regarda ses mains. Elles tremblaient légèrement. Il les posa sur ses genoux, paumes vers le bas.
-
-Dehors, la nuit tombait. Les lampadaires s'allumèrent un par un, comme une vague de lumière qui traversait la rue.
+Dehors, la nuit tombait. Les lampadaires s'allumèrent un par un.
 
 Gabriel resta assis.
 
-Quelque part, dans un bâtiment de verre et d'acier, son nom était sur un écran.
+Puis il se leva. Il alla dans la cuisine. Il but un verre d'eau. Le robinet gouttait. Il le serra plus fort. Le bruit cessa.
 
-Et quelqu'un le regardait.
+Il retourna dans le salon, s'assit. Il sortit son téléphone. Il regarda l'icône de l'application VIVRE — apparue sans qu'il l'installe. Son pouce plana au-dessus. Il ne la supprima pas.
+
+Il le posa sur la table, écran contre le bois.
+
+Quelque part, dans un bâtiment de verre et d'acier, son nom était sur un écran. Et quelqu'un le regardait.
+
+Mais ici, dans l'appartement, il y avait le silence. Le robinet qui ne gouttait plus. Et la décision, prise sans être dite, de ne pas effacer l'icône.
