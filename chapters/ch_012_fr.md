@@ -34,17 +34,29 @@ Sa voix était plate.
 
 Elle se tourna vers lui. Dans la pénombre, son visage était difficile à lire.
 
-— Les assurances. Les algorithmes qu'on avait construits pour prédire les comportements — ils étaient utilisés pour détecter les crises de santé mentale. Avant que les personnes elles-mêmes le sachent. Les patterns de navigation. Les mots utilisés dans les messages privés. Le temps passé sur certaines pages la nuit.
+— Les assurances. Les algorithmes qu'on avait construits pour prédire les comportements — ils étaient utilisés pour détecter les crises de santé mentale. Avant que les personnes elles-mêmes le sachent. Les patterns de navigation, les mots dans les messages privés, le temps passé sur certaines pages la nuit.
 
-— Et ces prédictions étaient vendues aux assureurs. Qui augmentaient les primes. Qui refusaient les couvertures. Qui savaient, avant le patient, qu'il allait craquer.
+— Et ces prédictions étaient vendues aux assureurs. Qui augmentaient les primes. Qui refusaient les couvertures. Qui savaient, avant le patient, qu'il allait craquer. C'était une des premières briques du Diléviathan. Sans que personne le sache.
 
 — Comment tu l'as su ?
 
-— J'ai vu un rapport. Un collègue me l'a montré par erreur. Il était fier.
+— J'ai vu un rapport. Un collègue me l'a montré par erreur.
 
-Gabriel sentit le froid de la pierre monter à travers ses cuisses.
+Zara marqua une pause. Ses doigts s'arrêtèrent sur le caillou.
+
+— Il était fier. Il m'a dit : « Regarde ce qu'on peut faire. » Comme si c'était une victoire.
+
+Gabriel sentit le froid de la pierre monter à travers ses cuisses. Les doigts de sa main droite remuèrent, sans raison — le réflexe de son grand-père, quand il cherchait une lettre dans le composteur. Il les regarda. Il les posa à plat sur la roche.
 
 — Après, j'ai cherché, dit Zara. J'ai trouvé des gens qui savaient. L'Archipel existait déjà, mais c'était petit. Quelques types dans un garage. Des étudiants. Des ex-ingénieurs. Des gens qui avaient vu la même chose.
+
+Gabriel la regarda. Une question lui serra la gorge.
+
+— Et tu as cru que ça suffirait ? Des étudiants dans un garage contre le Diléviathan ?
+
+Zara ne répondit pas tout de suite. Elle fit tourner le caillou entre ses doigts, puis le laissa tomber.
+
+— Non. Mais j'ai cru que c'était mieux que rien.
 
 Elle se tourna vers lui.
 
@@ -72,11 +84,11 @@ Gabriel resta seul avec les étoiles.
 
 — Tu penses qu'on peut gagner ?
 
-— Je pense qu'on peut augmenter le coût de la machine. Le rendre plus élevé que les bénéfices. À chaque attaque, à chaque fuite, à chaque discours — on leur fait payer quelque chose. Du temps. De l'argent. De la crédibilité.
+— Je pense qu'on peut augmenter le coût du Diléviathan. Le rendre plus élevé que ses bénéfices. À chaque attaque, chaque fuite, chaque discours — on lui fait payer quelque chose. Du temps, de l'argent, de la crédibilité.
 
 Elle but une autre gorgée.
 
-— Je ne pense pas qu'on peut casser la machine. Mais on peut la faire saigner.
+— Je ne pense pas qu'on peut casser le Diléviathan. Mais on peut le faire saigner.
 
 Zara le regarda.
 
@@ -132,9 +144,9 @@ La flamme de la bougie grésilla. Une dernière lueur. Puis le noir.
 
 Gabriel resta assis dans l'obscurité. Ses doigts touchaient le papier plié contre sa cuisse. Il entendait la respiration des dormeurs.
 
-Il pensa aux mots qu'il venait d'écrire. À ceux qui voyageraient dans une enveloppe, de main en main, jusqu'à la cuisine de l'appartement de Nice.
+Il entendait les mots qu'il venait d'écrire. Ils résonnaient encore dans sa poitrine, ceux qui voyageraient dans une enveloppe, de main en main, jusqu'à la cuisine de l'appartement de Nice.
 
-Il pensa aux mots qui ne partiraient jamais. Ceux qu'il gardait dans sa poitrine, serrés entre ses côtes.
+Il sentit le poids des mots qui ne partiraient jamais. Ceux qu'il gardait dans sa poitrine, serrés entre ses côtes.
 
 Il se leva. Il traversa la pièce à tâtons. Ses doigts trouvèrent le mur, la porte, la poignée. Il sortit.
 
@@ -142,14 +154,14 @@ L'air était froid. Les étoiles brillaient. La lune n'était pas encore levée.
 
 Il s'assit sur le muret. Il sortit la lettre de sa poche. Il la tint dans ses mains.
 
-Il pensa à Zara. À ce qu'elle avait dit. *On peut la faire saigner.*
+Le visage de Zara lui revint. *On peut le faire saigner.* Le Diléviathan. Il répéta le nom dans sa bouche. Il sonnait comme une machine, lourd, métallique.
 
-Il pensa à Malik. À son visage. À sa voix. Au bruit de ses doigts sur le clavier, la nuit où ils avaient craqué le premier serveur.
+Malik. Le cliquetis de ses doigts sur le clavier, la nuit où ils avaient craqué le premier serveur. Un bruit que Gabriel n'oublierait jamais.
 
-Il pensa à sa mère. À la lumière du matin dans la cuisine.
+Sa mère. La lumière du matin dans la cuisine, les tasses sur la table, les miettes de pain.
 
 Il remit la lettre dans sa poche.
 
-La peur était toujours là. Il le sentait dans sa nuque. Dans ses paumes. Dans le vide entre ses côtes. Mais quelque chose d'autre était venu s'ajouter. Une certitude. Pas celle de gagner. Pas celle d'avoir raison. Mais celle que rester assis à ne rien faire était impossible.
+La peur était toujours là. Il la sentait dans sa nuque, dans ses paumes, dans le vide entre ses côtes. Mais quelque chose d'autre était venu s'ajouter. Une certitude. Pas celle de gagner. Pas celle d'avoir raison. Mais celle que rester assis à ne rien faire était impossible.
 
 Il resta jusqu'à ce que le ciel pâlisse à l'est.
