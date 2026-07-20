@@ -8,37 +8,14 @@ import sys
 from pathlib import Path
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
 WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6")
 API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 API_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
-
-def call_writer(prompt, max_tokens=16000):
-    import httpx
-    headers = {
-        "x-api-key": API_KEY,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": WRITER_MODEL,
-        "max_tokens": max_tokens,
-        "temperature": 0.7,
-        "system": (
-            "You are a fantasy worldbuilder with deep knowledge of Sanderson's Laws, "
-            "Le Guin's prose philosophy, and TTRPG-quality lore design. "
-            "You write world bibles that are specific, interconnected, and imply depth "
-            "beyond what's stated. You never use AI slop words (delve, tapestry, myriad, etc). "
-            "You write in clean, direct prose. Every rule has a cost. Every cultural detail "
-            "implies a history. Every location has a sensory signature."
-        ),
-        "messages": [{"role": "user", "content": prompt}],
-    }
-    resp = httpx.post(f"{API_BASE}/v1/messages", headers=headers, json=payload, timeout=300)
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
 
 seed = (BASE_DIR / "seed.txt").read_text()
 voice = (BASE_DIR / "voice.md").read_text()
@@ -71,56 +48,94 @@ CRAFT REQUIREMENTS (from CRAFT.md -- follow these):
 
 STRUCTURE THE DOCUMENT WITH THESE SECTIONS:
 
-## Cosmology & History
-A timeline of major events. Focus on events that create PRESENT-DAY tensions.
-Include the founding myth, key turning points, and recent events that matter to the plot.
+## Historical Context & The Rise of the Diléviathan
+A timeline from ~2015 to 2027 showing the gradual fusion of state power and Big Tech.
+Focus on events that create PRESENT-DAY tensions: surveillance laws, social credit experiments,
+platform capture of democratic processes, the hollowing out of institutions.
+Include the key turning point where France crossed the line.
 
-## Magic System
-### Hard Rules (Tonal Law)
-Specific, testable rules. What intervals do what. What progressions bind.
-What happens when you break the rules. Include COSTS and LIMITATIONS prominently.
+## The Diléviathan: Structure & Architecture
+How the system actually works:
+- The fusion of state authority with algorithmic governance
+- Key institutions and their real function (not their stated function)
+- The chain of control: who owns what, who reports to whom
+- The feedback loops: how data collection → behavior modification → consent manufacturing
+- Weaknesses: what the system can't see, what it can't control
 
-### Soft Magic (Cass's Gift)
-What he perceives, how it works, what it costs HIM specifically.
-This should be mysterious but have consistent internal logic.
+## Fascisme Simulacre: The Political Operating System
+How the illusion of democracy is maintained:
+- The scripting of elections: how outcomes are pre-determined
+- The management of political discourse: what can and can't be said
+- The role of media as an interface layer between population and power
+- The gaslighting infrastructure: real-time narrative correction
+- Cognitive saturation: how attention is weaponized
 
-### Societal Implications
-How does tonal law shape: governance, commerce, education, class structure,
-crime, family life, childhood, aging, disability?
+## Geography of Control
+France 2027 — not just physical but informational geography:
+- Urban centers vs. rural zones: different regimes of control
+- The "archipels libres": where dissidents hide, how they survive
+- The data layer: how territories are classified by surveillance density
+- Key locations: campaign trail, party headquarters, data centers,
+  underground networks, the "dead zones"
 
-## Geography
-Cantamura's physical layout, districts, the natural amphitheater's acoustic properties.
-Neighboring places (at least 2-3). Sensory signatures for each location.
-
-## Factions & Politics
+## Factions & Power Structures
 Who holds power, who wants it, who's being crushed by it.
-At least 3-4 factions with opposing interests.
+At least 4-5 factions with opposing interests:
+- The formal political system (all parties — complicit to varying degrees)
+- The tech cartel (platform companies, data brokers, AI labs)
+- The security state (DGSE, DGSI, police — divided loyalties)
+- The resistance (hackers communards, free zones)
+- The population (fragmented, exhausted, manipulated)
 
-## Bestiary / Flora / Natural World
-What's unique about the natural world in and around Cantamura?
+## Technology & Control Mechanisms
+The specific systems of control:
+- Social credit / trust scoring
+- Real-time sentiment manipulation algorithms
+- Predictive policing of political activity
+- Information quarantine zones
+- "Feature" state: what services the Diléviathan provides, what it withholds
+
+## Daily Life Under the System
+What does it FEEL like to live in this France?
+- The texture of everyday life: friction points, workarounds, compliance costs
+- Customs of resistance: small acts, quiet sabotage, coded communication
+- What people talk about; what they don't talk about
+- The sensory signatures of control: what you see, hear, smell in different zones
+- Class divisions: who benefits, who is crushed, who is invisible
 
 ## Cultural Details
-Customs, taboos, festivals, food, clothing, coming-of-age rituals.
-Things that make daily life feel SPECIFIC.
+Media, art, education, family life under cognitive totalitarianism:
+- What entertainment looks like when attention is a battlefield
+- How relationships form when trust is monitored
+- Education as indoctrination vs. education as resistance
+- The language of power: euphemisms, newspeak, forbidden words
+- Subcultures: gaming communities holding encrypted debates, 
+  book clubs that are actually strategy cells
 
 ## Internal Consistency Rules
-Hard constraints a writer must not violate. The physics of sound in this world.
-What's possible and what's not.
+Hard constraints the writer must not violate:
+- What the Diléviathan CAN do (with evidence from existing tech)
+- What it CANNOT do (technical limits, human limits, blind spots)
+- Rules of data, surveillance, algorithmic control
+- The physics of the information world
 
 IMPORTANT:
-- Be SPECIFIC. Not "the city has districts" but name them, describe them, 
-  give them sensory signatures.
-- Every rule should have a COST or LIMITATION stated alongside it.
-- Include 2-3 facts per section that are unexplained, hinting at deeper systems 
-  (iceberg depth).
-- Facts should INTERCONNECT: the magic should shape the politics, the geography 
-  should shape the culture, the history should explain current faction conflicts.
-- Write in clean, direct prose. No AI slop. No "rich tapestry." No "delving."
-- The world should feel grounded and LIVED-IN, not imagined. Think: what does 
-  breakfast smell like? What do children play? How do old people complain?
+- Be SPECIFIC. Not "the government surveils" but how, through which
+  legal mechanisms, with what technical infrastructure.
+- Every control mechanism should have a LIMITATION or WORKAROUND stated
+  alongside it (the system is powerful but not omniscient).
+- Include 2-3 facts per section that are unexplained, hinting at deeper
+  systems (iceberg depth: what does the Diléviathan REALLY want?).
+- Facts should INTERCONNECT: the tech should shape the politics, the
+  surveillance should shape daily behavior, the history should explain
+  who trusts whom and why.
+- Write in clean, direct prose. Think Naomi Klein meets Don DeLillo.
+  No AI slop. No "rich tapestry." No "delving."
+- The world should feel lived-in and SPECIFIC. What does a campaign
+  rally feel like vs. a data center control room vs. a free zone?
 - Target ~3000-4000 words. Dense, not padded.
 """
 
 print("Calling writer model...", file=sys.stderr)
-result = call_writer(prompt)
+result = call_model(prompt, role="writer")
 print(result)

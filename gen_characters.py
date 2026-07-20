@@ -8,36 +8,14 @@ import sys
 from pathlib import Path
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
 WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6")
 API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 API_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
-
-def call_writer(prompt, max_tokens=16000):
-    import httpx
-    headers = {
-        "x-api-key": API_KEY,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": WRITER_MODEL,
-        "max_tokens": max_tokens,
-        "temperature": 0.7,
-        "system": (
-            "You are a character designer for literary fiction with deep knowledge of "
-            "wound/want/need/lie frameworks, Sanderson's three sliders, and dialogue "
-            "distinctiveness. You create characters who feel like real people with "
-            "contradictions, secrets, and speech patterns you can hear. "
-            "You never use AI slop words. You write in clean, direct prose."
-        ),
-        "messages": [{"role": "user", "content": prompt}],
-    }
-    resp = httpx.post(f"{API_BASE}/v1/messages", headers=headers, json=payload, timeout=300)
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
 
 seed = (BASE_DIR / "seed.txt").read_text()
 world = (BASE_DIR / "world.md").read_text()
@@ -85,7 +63,7 @@ Test: Remove dialogue tags. Can you tell who's speaking?
 
 BUILD THE REGISTRY WITH AT LEAST THESE CHARACTERS:
 
-1. **Cass Bellwright** (protagonist, POV character)
+1. **Gabriel Moreau** (protagonist, POV character)
    - Full wound/want/need/lie chain
    - Three sliders with justification
    - Arc type (positive/negative/flat)
@@ -94,31 +72,28 @@ BUILD THE REGISTRY WITH AT LEAST THESE CHARACTERS:
    - At least 2 secrets
    - Key relationships mapped
 
-2. **Eddan Bellwright** (father)
-   - Same depth as Cass
-   - His relationship to the sealed journals, the shaking hands
-   - What he knows and what he's hiding
+2. **The Antagonist / System Representative** (character embodying the Diléviathan)
+   - Same depth as Gabriel
+   - Their own wound/want/need/lie (not a cartoon villain)
+   - What they believe they're protecting
+   - Their relationship to power
 
-3. **Perin Bellwright** (brother) 
-   - Even though he's absent for much of the story, he needs full depth
-   - What actually happened with the Corda contract
-   - His presence through absence
+3. **The Contact** (hacker communard who recruits Gabriel)
+   - Full depth, even if their screen time is limited
+   - Their own arc: why they fight, what they've sacrificed
+   - Tension with Gabriel's institutional approach
 
-4. **Maret Corda** (antagonist)
-   - Not a villain -- someone whose interests conflicts with Cass's
-   - Her own wound/want/need/lie (she should be understandable)
+4. **An Ally Within the System** (someone in the media / administration)
+   - Someone whose interests sometimes align with Gabriel's
+   - Their own constraints and compromises
 
-5. **Rector Suvaine** (Academy Chancellor)
-   - The institutional antagonist -- the system personified
-   - She believes she's protecting Cantamura
+5. **The Partner / Family Member** (personal stakes)
+   - Represents the human cost of Gabriel's choices
+   - Their own wound/want/need/lie
+   - What they need from Gabriel that he can't give
 
-6. **Torvald Hess** (Compact leader)
-   - The outsider perspective on the system
-   - What he represents thematically
-
-7. **At least 1-2 additional characters** that the story needs
-   - A peer/friend for Cass at the Academy?
-   - Someone at the House of Corda who knows Perin?
+6. **At least 2 additional characters** that the story needs
+   - A rival candidate? A journalist? A security state operative?
    - A Court Singer with divided loyalties?
 
 FOR EACH CHARACTER INCLUDE:
@@ -144,5 +119,5 @@ IMPORTANT:
 """
 
 print("Calling writer model...", file=sys.stderr)
-result = call_writer(prompt)
+result = call_model(prompt, role="writer")
 print(result)

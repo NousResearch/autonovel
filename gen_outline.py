@@ -5,37 +5,14 @@ import sys
 from pathlib import Path
 from dotenv import load_dotenv
 
+from api_client import call_model, get_api_key_var
+
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
 WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6")
 API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 API_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
-
-def call_writer(prompt, max_tokens=16000):
-    import httpx
-    headers = {
-        "x-api-key": API_KEY,
-        "anthropic-version": "2023-06-01",
-        "anthropic-beta": "context-1m-2025-08-07",
-        "content-type": "application/json",
-    }
-    payload = {
-        "model": WRITER_MODEL,
-        "max_tokens": max_tokens,
-        "temperature": 0.5,
-        "system": (
-            "You are a novel architect with deep knowledge of Save the Cat beats, "
-            "Sanderson's plotting principles, Dan Harmon's Story Circle, and MICE Quotient. "
-            "You build outlines that an author can draft from without inventing structure "
-            "on the fly. Every chapter has beats, emotional arc, and try-fail cycle type. "
-            "You never use AI slop words. You write in clean, direct prose."
-        ),
-        "messages": [{"role": "user", "content": prompt}],
-    }
-    resp = httpx.post(f"{API_BASE}/v1/messages", headers=headers, json=payload, timeout=600)
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
 
 seed = (BASE_DIR / "seed.txt").read_text()
 world = (BASE_DIR / "world.md").read_text()
@@ -80,17 +57,17 @@ State the percentage marks for the key novel.
 
 For EACH chapter, provide:
 ### Ch N: [Title]
-- **POV:** (always Cass, third-person limited)
-- **Location:** Which districts/locations
-- **Save the Cat beat:** Which beat this chapter serves (Opening Image, Setup, Catalyst, etc.)
+- **POV:** (always Gabriel, third-person limited)
+- **Location:** Where in France (city, campaign trail, data center, free zone)
+- **Save the Cat beat:** Which beat this chapter serves
 - **% mark:** Where this falls in the novel
 - **Emotional arc:** Starting emotion → ending emotion
 - **Try-fail cycle:** Yes-but / No-and / No-but / Yes-and
 - **Beats:** 3-5 specific scene beats that must happen
 - **Plants:** Foreshadowing elements planted in this chapter
 - **Payoffs:** Foreshadowing elements that pay off here
-- **Character movement:** What changes for Cass (or other characters) by chapter's end
-- **The lie:** How Cass's lie ("if I master the system, I can fix things from inside") is
+- **Character movement:** What changes for Gabriel (or other characters) by chapter's end
+- **The lie:** How Gabriel's lie ("if I play by the system's rules, I can change it from inside") is
   reinforced or challenged in this chapter
 - **~Word count target:** for pacing
 
@@ -101,34 +78,37 @@ A table tracking every planted thread:
 
 Include at LEAST 15 threads. Types: object, dialogue, action, symbolic, structural.
 
-KEY PLOT ARCHITECTURE:
+KEY PLOT ARCHITECTURE (rough guide — adapt to story):
 
-Act I (Ch 1-6ish): Establish Cass's world, his pain, his gift, the Academy, his family.
-Plant the mystery early (the locked room, the forbidden bells, father's tremor).
-Catalyst: something forces Cass to investigate Perin's contract.
+Act I (Ch 1-6ish): Establish the campaign, the illusion of democratic process,
+Gabriel's awakening to the Diléviathan's influence. Plant the mystery early
+(the distorted speech, the algorithms that predict his moves, the contact from
+the underground). Catalyst: an event that proves the election is rigged.
 
-Act II Part 1 (Ch 7-12ish): Investigation. Cass digs into the Corda contract, encounters
-Maret, allies with Torvald and Lenne, begins hearing the harmonic more clearly.
-Midpoint: Cass learns a partial truth that changes his approach (false victory or defeat).
+Act II Part 1 (Ch 7-12ish): Gabriel investigates. Connects with the hackers
+communards. He straddles two worlds: the campaign trail and the underground.
+Midpoint: Gabriel makes a public move that can't be reversed — a speech or
+action that marks him as a threat to the Diléviathan.
 
-Act II Part 2 (Ch 13-18ish): Pressure mounts. Maret moves against the Bellwrights.
-Father's secrets begin to surface. Cass's lie is increasingly unsustainable.
-All Is Lost: Cass confronts his father and learns the full truth.
+Act II Part 2 (Ch 13-18ish): The system strikes back. Gaslighting intensifies.
+Gabriel's allies are picked off. The pressure on his personal life becomes
+unbearable. All Is Lost: Gabriel hits rock bottom — his campaign in ruins,
+his mind fractured by the cognitive assault.
 
-Act III (Ch 19-24ish): Cass understands the question. Must choose how to answer.
-The climax plays out using the established intervals of Tonal Law.
-The resolution shows the aftermath of his choice.
+Act III (Ch 19-24ish): Gabriel must choose: continue the farce of the election
+or become the spark for something beyond it. The climax is not a battle but a
+choice. The resolution shows the aftermath — the cost of resistance.
 
 CONSTRAINTS:
-- The climax must be mechanically resolvable using established Tonal Law intervals
-- Cass's investigation should feel like a mystery plot overlaid on a coming-of-age arc
-- The Stability Trap: bad things must stay bad. Not everything resolves cleanly.
-- Perin must appear in person at some point (not just in memory/letters)
+- The climax must feel earned, not deus ex machina
+- Gabriel's investigation should feel like a conspiracy thriller
+- Real stakes: bad things must stay bad. Not everything resolves cleanly.
+- The hackers communards must appear in person (not just as a concept)
 - At least 3 chapters should be "quiet" -- character-focused, low-action, emotionally rich
 - Vary the try-fail types: 60%+ should be "yes-but" or "no-and"
 - The foreshadowing ledger must have plant-to-payoff distances of at least 3 chapters
 """
 
 print("Calling writer model...", file=sys.stderr)
-result = call_writer(prompt)
+result = call_model(prompt, role="writer")
 print(result)
