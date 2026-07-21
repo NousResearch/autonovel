@@ -220,6 +220,8 @@ Gabriel resta assis. Il regarda ses mains. Le broadcast avait fonctionné. Il av
 
 Il pensa à Kenza. À sa cellule. Au fichier qu'elle avait eu le temps de transmettre. À ce qu'il devait en faire.
 
+*Dehors, Kenza comptait les briques. Dix-sept en largeur. Trente-deux du sol au plafond. Elle n'avait pas de fenêtre. Mais elle avait ses doigts, le bord de la table, la mémoire des chiffres. Elle ferma les yeux et recompta les serveurs. L'arborescence. Le chemin exact du fichier. Si elle survivait à cette nuit, elle pourrait le retrouver les yeux fermés. Ce n'était pas une prière. C'était un plan.*
+
 Il se leva.
 
 Il traversa le barn. Il ouvrit la porte.

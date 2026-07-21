@@ -1,13 +1,29 @@
 # Chapitre 11 : Le Miroir Brûlant
-*Juin, J-12, deux semaines avant l'élection*
-> **Note de l'auteur.** Le « miroir brûlant » est une métaphore utilisée par certains théoriciens de la surveillance pour décrire le moment où un système de contrôle devient visible à ceux qu'il contrôle. Comme un miroir qui reflète la lumière du soleil sur un point précis, la surveillance concentre l'attention là où elle devrait rester invisible. Quand le miroir brûle, c'est que le système a échoué à se cacher.
-
----
+*Juin, J-12, deux semaines avant l'élection*[^1]
 
 La voiture s'arrêta devant un mur de pierre. Zara coupa le moteur. Le silence envahit l'habitacle, épais, comme si l'air lui-même s'était figé.
 
+— Tu sais pourquoi j'ai quitté Capgemini ? demanda-t-elle.
 
-Gabriel ouvrit la portière. L'air sentait le foin humide et la terre retournée. Ses mollets brûlaient. Il claqua la portière. Le bruit rebondit contre la colline.
+Gabriel la regarda. Ses doigts toujours sur le volant.
+
+— J'étais sur un projet. Un algorithme de notation pour les demandeurs d'emploi. Pas de juge, pas de recours. Juste une note sur cent. Après six mois, j'ai compris que les profils qui ressemblaient au mien : femme, banlieue, parents immigrés, perdaient en moyenne treize points par rapport aux autres. Sans raison. Sans explication. L'algorithme avait appris tout seul.
+
+Elle marqua un temps.
+
+— J'ai alerté la hiérarchie. Ils ont regardé les chiffres. Ils ont dit que ce n'était pas un bug, c'était la donnée. La donnée, c'est la société. Si l'algorithme reproduit la société, ce n'est pas de leur faute.
+
+— Qu'est-ce que tu as fait ?
+
+— J'ai copié les logs. Je suis partie. J'ai envoyé les logs à un journaliste. Rien n'est sorti. Mais moi, j'étais dehors.
+
+Elle tourna la tête vers lui.
+
+— Alors quand Solène m'a parlé de toi, j'ai dit oui tout de suite. Pas parce que je croyais en ton programme. Parce que j'avais vu la machine. Et que la machine, il faut la casser.
+
+Gabriel ouvrit sa portière. L'air sentait le foin humide et la terre retournée. Ses mollets brûlaient. Il claqua la portière. Le bruit rebondit contre la colline.
+
+Zara contourna le capot. Elle poussa la porte qui tomba vers l'intérieur.
 
 Zara contourna le capot. Elle poussa la porte qui tomba vers l'intérieur. Zara entra. Une ferme s'élevait contre le ciel noir. Toiture affaissée. Fenêtres bouchées. Un arbre mort devant la porte, les branches tordues.
 
@@ -134,3 +150,5 @@ Les mots d'Étienne lui chauffaient encore la poitrine. *Tu comptes encore.*
 Il ne savait pas si c'était vrai. Mais il était là. Assis dans le noir, les mains à plat sur la table : le froid des pierres lui montait dans les os.
 
 Il resta. Ses doigts trouvèrent le stylo dans sa poche. Il commencerait par écrire.
+
+[^1]: **Note de l'auteur.** Le « miroir brûlant » est une métaphore utilisée par certains théoriciens de la surveillance pour décrire le moment où un système de contrôle devient visible à ceux qu'il contrôle. Quand le miroir brûle, c'est que le système a échoué à se cacher.
