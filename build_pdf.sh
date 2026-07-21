@@ -41,20 +41,28 @@ for num in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24; do
     echo '\newpage' >> "$BUILD/novel.md"
     echo '' >> "$BUILD/novel.md"
     
-    # Add act illustration before first chapter of each act
+    # Add act illustration and title before first chapter of each act
     case "$num" in
-        1)  echo '![Acte I](/root/autonovel/covers/act1_illusion.png){ width=70% }' >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md" ;;
-        7)  echo '![Acte II-1](/root/autonovel/covers/cathedrale_verre.png){ width=70% }' >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md" ;;
-        13) echo '![Acte II-2](/root/autonovel/covers/dileviathan.png){ width=70% }' >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md" ;;
-        19) echo '![Acte III](/root/autonovel/covers/bouton_noir.png){ width=70% }' >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md" ;;
+        1)  echo "# ACTE I : L'ILLUSION" >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md"
+            echo '![Acte I](/root/autonovel/covers/act1_illusion.png){ width=70% }' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md" ;;\
+        7)  echo '# ACTE II, 1RE PARTIE : LES FISSURES' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md"
+            echo '![Acte II-1](/root/autonovel/covers/cathedrale_verre.png){ width=70% }' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md" ;;\
+        13) echo "# ACTE II, 2E PARTIE : L'ÉCRASEMENT" >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md"
+            echo '![Acte II-2](/root/autonovel/covers/dileviathan.png){ width=70% }' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md" ;;\
+        19) echo '# ACTE III : LE CHOIX' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md"
+            echo '![Acte III](/root/autonovel/covers/bouton_noir.png){ width=70% }' >> "$BUILD/novel.md"
+            echo '' >> "$BUILD/novel.md" ;;\
     esac
     
-    # Remove [^1] markers AND footnote definition lines
-    sed '/^\[^1\]:/d' "$fpath" | sed 's/\[^1\]//g' >> "$BUILD/novel.md"
+    # Make footnote references unique per chapter (Ch4 -> [^4-1], Ch5 -> [^5-1], etc.)
+    sed "s/\[^1\]/[^${num}-1]/g; s/\[^1\]:/[^${num}-1]:/g" "$fpath" >> "$BUILD/novel.md"
 done
 
 # Add annexes
