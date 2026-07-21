@@ -1,8 +1,5 @@
 # Chapitre 21 : La Cathédrale Encore
-*Juin, J+2, deux jours après l'élection*
-> **Note de l'auteur.** Le siège de VIVRE à La Défense a été conçu selon les principes de la sécurité par couches hérités du programme nucléaire français. Chaque couche est indépendante, redondante, et conçue pour ralentir plutôt que pour arrêter. La théorie est qu'un attaquant finira toujours par faire une erreur : il suffit de lui donner le temps de la commettre.
-
----
+*Juin, J+2, deux jours après l'élection*[^1]
 
 Fatima conduisait en silence.
 
@@ -352,3 +349,5 @@ Les pas qui se rapprochaient.
 La lumière verte qui clignotait.
 
 Il ne bougea pas.
+
+[^1]: **Note de l'auteur.** Le siège de VIVRE à La Défense a été conçu selon les principes de la sécurité par couches hérités du programme nucléaire français. Chaque couche est indépendante, redondante, et conçue pour ralentir plutôt que pour arrêter.

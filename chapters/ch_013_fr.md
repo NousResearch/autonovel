@@ -184,37 +184,41 @@ Gabriel était seul dans le barn. Les autres étaient partis boire du café dans
 
 Il décrocha.
 
+— Gabriel. C'est Kenza. Ils l'ont arrêtée.
 
+Il ne répondit pas.
 
-La voix était familière. Une voix qu'il connaissait depuis son enfance.
+— Elle a trouvé un fichier. Sur les serveurs de VIVRE. « Opération Crépuscule. » Elle a eu le temps de me l'envoyer avant qu'ils débarquent.
 
+La voix se brisa.
 
-
-Elle pleurait. Il l'entendait dans sa respiration. Dans les silences entre les mots.
-
+— Ils savaient qu'elle cherchait. Ils l'attendaient.
 
 Le vide. Pas dans sa poitrine. Pas dans sa tête. Dans tout son corps. Comme si on avait retiré quelque chose d'essentiel.
 
+— Quand ?
 
+— Ce soir. Pendant ta diffusion.
 
+— Où est-ce qu'ils la gardent ?
 
+— À la prison de Riom.
 
 Gabriel s'assit. La chaise craqua sous son poids.
 
+— J'irai la voir.
 
+— Ils te laisseront pas.
 
-
-
+— Je vais le faire.
 
 Il raccrocha.
 
 Le barn était silencieux. Les téléphones ne sonnaient plus. La nuit était noire derrière les fenêtres.
 
-Gabriel resta assis. Il regarda ses mains. Le broadcast avait fonctionné. Il avait parlé. Des gens l'avaient entendu. Des gens l'avaient cru.
+Gabriel resta assis. Il regarda ses mains. Le broadcast avait fonctionné. Il avait parlé. Des gens l'avaient entendu. Des gens l'avaient cru. Mais ils avaient frappé en premier. Parce qu'elle avait trouvé, parce qu'elle avait copié, parce qu'elle avait envoyé avant qu'ils ne la prennent.
 
-Mais le système avait déjà frappé.
-
-Il pensa à Kenza. À sa cellule. Aux murs blancs. À la lumière froide.
+Il pensa à Kenza. À sa cellule. Au fichier qu'elle avait eu le temps de transmettre. À ce qu'il devait en faire.
 
 Il se leva.
 

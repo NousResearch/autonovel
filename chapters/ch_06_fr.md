@@ -152,6 +152,28 @@ Les quatre personnes le regardèrent. L'homme au sweat à capuche leva les yeux 
 
 Étienne parla le premier.
 
+— On a un problème.
+
+Kenza leva la main, pas pour l'arrêter, pour prendre la parole avant lui.
+
+— Attends. Avant ça.
+
+Elle se tourna vers Gabriel.
+
+— Pendant que tu étais parti, j'ai cherché. Pas sur les réseaux. Dans les fichiers systèmes. VIVRE a un plan pour le soir de l'élection. Peu importe qui gagne. J'ai trouvé une trace : un nom de dossier, un code temporel.
+
+Les autres la regardèrent. Étienne plissa les yeux.
+
+— Tu en es sûre ?
+
+— Non. Mais je le saurai bientôt.
+
+Elle repoussa sa chaise et sortit un ordinateur d'un sac, l'ouvrit, se mit à taper sans attendre.
+
+Gabriel la regarda faire. Les autres aussi.
+
+La jeune femme à côté de lui posa ses mains à plat sur la table.
+
 
 
 

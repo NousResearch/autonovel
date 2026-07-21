@@ -172,6 +172,22 @@ Il lâcha le rebord de la fenêtre et s'assit sur le lit. Il posa ses mains sur 
 
 *Ils sont là*, pensa-t-il. *Et ils n'oublieront pas.*
 
+Le lendemain, on le conduisit au parloir.
+
+Marianne était assise derrière la vitre. Elle avait les traits tirés, le col de sa veste froissé, mais ses yeux étaient calmes. Elle tenait un dossier bleu contre sa poitrine : le même dossier qu'il lui avait confié avant la fin.
+
+Elle le posa sur la tablette, côté vitre.
+
+— J'ai tout gardé, dit-elle. Les copies. Les dates. Le fichier de Kenza.
+
+Il hocha la tête.
+
+Elle posa sa main à plat sur la vitre. Il posa la sienne, de l'autre côté.
+
+— Je continue, dit-elle.
+
+Il la regarda. Il la crut.
+
 Il ferma les yeux.
 
 Il écouta les voix.
