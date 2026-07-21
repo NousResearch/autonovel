@@ -1,8 +1,5 @@
 # Chapitre 4 : Le Diléviathan
-*Mai, J-45, un mois et demi avant l'élection*
-> **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026). Dans son essai, Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.
-
----
+*Mai, J-45, un mois et demi avant l'élection*[^1]
 
 La lumière du téléphone s'alluma sur la table de nuit.
 
@@ -99,3 +96,5 @@ Les rues étaient vides. Gabriel marcha sous un lampadaire. La lumière vacilla.
 Dans sa chambre, il posa le boîtier sur la table de nuit, à côté du téléphone éteint. Il ne l'activa pas. Pas encore. Il s'allongea, regarda les fissures du plafond. Elles formaient une carte qu'il ne savait pas lire.
 
 Dehors, les lampadaires brûlaient.
+
+[^1]: **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk* (Seuil, 2026). Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force.

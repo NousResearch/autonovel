@@ -1,8 +1,5 @@
 # Chapitre 5 : Le Stade du Miroir
-*Mai, J-38, un mois avant l'élection*
-> **Note de l'auteur.** Le *stade du miroir* est un concept fondamental de Jacques Lacan, développé dans son essai *"Le stade du miroir comme formateur de la fonction du Je"* (1949, in *Écrits*, Seuil, 1966). C'est le moment où l'enfant, entre 6 et 18 mois, reconnaît son image dans le miroir et l'intègre comme la sienne : mais cette image reste extérieure, aliénée, à la fois lui et pas lui. Dans ce chapitre, Gabriel vit son propre stade du miroir politique : l'image qu'on renvoie de lui est une image qu'il ne reconnaît pas, mais que le monde reconnaît comme vraie.
-
----
+*Mai, J-38, un mois avant l'élection*[^1]
 
 Le studio était trop froid. Gabriel avait les mains moites. Il les essuya sur son pantalon, sous la table, pendant que la maquilleuse lui tapotait le front avec une éponge.
 
@@ -154,3 +151,5 @@ Le silence répondit.
 Il resta là, debout, les bras le long du corps, à regarder le visage d'un mort qui savait des choses que lui ne savait pas. Il s'assit par terre, le dos contre le mur, les genoux remontés contre la poitrine, et il regarda la lumière bouger sur le plancher, les ombres raccourcir, le jour se lever sur un monde qu'il ne reconnaissait plus.
 
 La photographie, au-dessus de lui, continuait de sourire.
+
+[^1]: **Note de l'auteur.** Le *stade du miroir* est un concept de Jacques Lacan (1949, in *Écrits*, Seuil, 1966). C'est le moment où l'enfant reconnaît son image dans le miroir et l'intègre comme la sienne : mais cette image reste extérieure, aliénée. Dans ce chapitre, Gabriel vit son propre stade du miroir politique : l'image qu'on renvoie de lui est une image qu'il ne reconnaît pas, mais que le monde reconnaît comme vraie.
