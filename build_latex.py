@@ -91,7 +91,11 @@ tex = r'''\documentclass[11pt, openany]{book}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{hyperref}
-\usepackage{lettrine}
+\\usepackage{lettrine}
+\\usepackage{tocloft}
+\\setlength{\\cftchapnumwidth}{3em}
+\\renewcommand{\\cftchapfont}{\\normalsize}
+\\renewcommand{\\cftchappagefont}{\\normalsize}
 
 \setstretch{1.12}
 \setlength{\parindent}{1.5em}
@@ -123,7 +127,7 @@ tex = r'''\documentclass[11pt, openany]{book}
   {\vspace*{1in}\footnotesize\textsc{chapitre \thechapter}}
   {4pt}
   {\Large\itshape}
-  [\vspace{8pt}{\small--- $\diamond$ ---}\vspace{0.5in}]
+  [\vspace{8pt}{\small--- * * * ---}\vspace{0.5in}]
 
 \titlespacing*{\chapter}{0pt}{0pt}{0pt}
 \renewcommand{\chaptermark}[1]{\markboth{#1}{}}
@@ -142,7 +146,7 @@ tex = r'''\documentclass[11pt, openany]{book}
 % Cover page
 \thispagestyle{empty}
 \newgeometry{margin=0pt}
-''' + (r'\noindent\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{' + COVERS_DIR + r'/cover.png}' if os.path.exists(COVERS_DIR + '/cover.png') else '') + r'''
+''' + (r'\noindent\includegraphics[width=\paperwidth,height=\paperheight]{' + COVERS_DIR + r'/cover.png}' if os.path.exists(COVERS_DIR + '/cover.png') else '') + r'''
 \restoregeometry
 \clearpage
 
