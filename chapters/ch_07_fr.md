@@ -64,6 +64,11 @@ Gabriel pensa à ses parents. À ses amis. À ses collègues. À la campagne. Au
 
 Il regarda l'écran. Sa vie. Toute sa vie. La douche de la veille. 12 minutes, 38 degrés.
 
+— Vous avez accès à ça pour tout le monde ? demanda-t-il.
+
+— Pour tout le monde, dit Malik. Pas besoin de mandat. Les données sont vendues par des courtiers. VIVRE les achète en gros. C'est leur matière première.
+
+Gabriel regarda les chiffres. Les dates. Les achats. Il pensa aux promesses de protection des données, aux lois votées, aux discours qu'il avait prononcés. Rien n'avait arrêté la machine. Elle était simplement devenue plus discrète.
 
 ---
 

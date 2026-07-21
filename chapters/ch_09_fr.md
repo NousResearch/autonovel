@@ -83,7 +83,15 @@ La porte se referma derrière lui.
 
 Gabriel resta debout, les mains toujours posées sur le bureau. Il regarda la place vide, la chaise encore chaude, le café que Lucien n'avait pas bu.
 
-Marianne ne disait rien.
+Marianne ne disait rien. Elle regardait la porte fermée.
+
+— Tu savais ? demanda Gabriel.
+
+Elle secoua la tête.
+
+— Je l'espérais. C'est différent.
+
+Elle posa sa main sur la sienne, une seconde, puis la retira.
 
 ---
 

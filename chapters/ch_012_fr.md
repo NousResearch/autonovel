@@ -57,6 +57,12 @@ Elle rentra. Ses pas s'éloignèrent. La porte de la ferme grinça, se referma.
 
 Gabriel resta seul avec les étoiles.
 
+Des phares balayèrent la colline. Une voiture. Elle ralentit sur la route en contrebas, hésita au croisement. Il retint sa respiration, les doigts crispés sur la pierre. La voiture repartit. Les phares s'éloignèrent dans la nuit.
+
+Il expira. Ce n'était rien. Un conducteur perdu. Un agriculteur qui rentrait tard. Rien.
+
+Mais il avait retenu sa respiration.
+
 ---
 
 

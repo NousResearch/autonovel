@@ -246,41 +246,13 @@ Le garçon leva la tête.
 
 « Tu es sûr pour la clé ? »
 
-Elias le regarda comme s'il venait de lui demander si le ciel était bleu.
+Elias tapota sur son clavier sans le regarder.
 
-« Oui. »
-
-« Comment tu peux être sûr ? »
-
-Elias soupira. Il se tourna vers son écran, tapota quelques touches. Un graphique apparut : une série de points qui formaient une courbe parfaitement régulière.
-
-« Regarde. Le générateur produit des nombres pseudo-aléatoires. Mais il y a un pattern. Un biais statistique. Une préférence pour certaines valeurs. »
-
-« Et tu peux exploiter ça ? »
-
-« Oui. »
-
-« Pourquoi VIVRE n'a pas corrigé le bogue ? »
-
-Elias haussa les épaules.
-
-« Peut-être qu'ils ne l'ont pas vu. Peut-être qu'ils l'ont vu et qu'ils s'en fichent. Peut-être que c'est intentionnel. »
-
-« Qu'est-ce que tu veux dire ? »
-
-Elias le regarda.
-
-« Peut-être que quelqu'un a laissé une porte ouverte. Pour lui-même. Pour pouvoir entrer quand il veut. »
-
-« Qui ? »
-
-Elias haussa les épaules.
-
-« Je ne sais pas. Mais si je peux le voir, d'autres peuvent le voir aussi. »
+« Certains patterns sont visibles dans le générateur. Dans la bonne fenêtre, je peux prédire la clé. »
 
 Il se tourna vers son écran.
 
-« Maintenant, laisse-moi travailler. J'ai besoin de calculer la clé exacte. »
+« Maintenant, laisse-moi travailler. »
 
 Gabriel recula.
 
@@ -308,127 +280,31 @@ Zara était assise dans un coin, le dos contre le mur, les yeux fermés.
 
 La voix de Zara, basse, à peine un murmure.
 
-« Quoi ? »
-
 « Tu as peur ? »
 
 Il resta silencieux un moment.
 
 « Oui. »
 
-Elle bougea dans l'obscurité. Il entendit le frottement de ses vêtements contre le mur.
+Il l'entendit bouger dans l'obscurité.
 
-« Bien. »
-
-« Pourquoi ? »
-
-« Parce que les gens qui ont peur font attention. »
-
-Il pensa à ce que Yannick avait dit.
-
-« Zara. »
-
-« Quoi ? »
-
-« Tu as peur ? »
-
-Silence.
-
-« Oui. »
-
-« Et tu continues quand même ? »
-
-Elle bougea.
-
-« Oui. »
-
-« Pourquoi ? »
-
-Il l'entendit prendre une inspiration.
-
-« Parce que quelqu'un doit le faire. »
-
-« Ce n'est pas une réponse. »
-
-Elle rit doucement, un bruit sec, sans joie.
-
-« Non. »
-
-« Alors ? »
-
-Silence.
-
-Elle se tourna vers lui. Dans l'obscurité, il voyait juste la forme de son visage, la ligne de son épaule.
-
-« Parce que j'ai vu ce que VIVRE fait aux gens. »
-
-« Tu l'as déjà dit aussi. »
-
-« Oui. Et je le répète parce que je ne sais pas le dire autrement. »
-
-Gabriel regarda le plafond.
-
-Les ombres dansaient sur le ciment.
-
-« Zara. »
-
-« Quoi ? »
-
-« Est-ce que tu crois qu'on va réussir ? »
-
-Silence.
-
-« Je ne sais pas. »
-
-« Mais tu continues quand même ? »
-
-« Oui. »
-
-« Pourquoi ? »
-
-« Parce que si on ne continue pas, alors ils ont gagné. »
-
-Elle s'accroupit à côté de lui.
-
-« Et parce que j'ai promis à Solène que je le ferais. »
-
-Gabriel la regarda.
-
-« Elle t'a demandé de le faire ? »
-
-« Oui. »
-
-« Quand ? »
-
-« Avant qu'elle disparaisse. »
+« Moi aussi, dit-elle. Mais j'ai promis à Solène que je le ferais. »
 
 « Qu'est-ce qu'elle t'a dit ? »
 
-Zara resta silencieuse un moment.
+Un silence. Puis :
 
-« Elle m'a dit : "Prends soin de lui." »
+« "Prends soin de lui." »
 
 Gabriel sentit quelque chose se serrer dans sa poitrine.
-
-« Elle parlait de moi ? »
-
-« Oui. »
-
-« Pourquoi ? »
-
-« Parce que tu es le seul qui peut entrer. »
 
 « Pourquoi moi ? »
 
 « Parce que tu n'as rien à perdre. »
 
-Il pensa à sa mère. À la maison. À l'imprimerie. Au bruit des presses. À l'odeur de l'encre. Il sentait encore le poids des lettres en plomb dans sa main.
+Il pensa à sa mère. À l'imprimerie. À l'odeur de l'encre. Il sentait encore le poids des lettres en plomb dans sa main.
 
 « Ce n'est pas vrai », dit-il.
-
-« Quoi ? »
-
-« J'ai des choses à perdre. »
 
 Zara resta silencieuse un moment.
 

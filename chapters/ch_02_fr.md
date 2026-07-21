@@ -73,7 +73,7 @@ Silence.
 
 Il raccrocha.
 
-Ses mains tremblaient. Il les regarda, les poings serrés, les jointures blanches.
+Ses mains tremblaient. Il regarda ses doigts serrés autour du téléphone. L'article tournait encore dans sa tête. Il prit une inspiration, lentement, et la fit glisser hors de ses poumons.
 
 Il retourna dans la salle de réunion. Marianne était seule, assise à la table, les yeux fixés sur son ordinateur.
 
