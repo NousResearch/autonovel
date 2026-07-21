@@ -98,7 +98,7 @@ Il descendit. La voiture fit demi-tour, les pneus crissant sur les cailloux, et 
 
 Gabriel resta seul.
 
-La maison était sombre. Les volets étaient fermés. Il sortit la clé de sa poche. Une clé en fer, lourde, ancienne, la même que son grand-père utilisait cinquante ans plus tôt. Il l'introduisit dans la serrure. Le mécanisme résista, grinça, puis céda.
+La maison était sombre. Les volets étaient fermés. Il sortit la clé de sa poche. Une clé en fer, lourde et ancienne, la même que son grand-père utilisait cinquante ans plus tôt. Il l'introduisit dans la serrure. Le mécanisme résista, grinça, puis céda.
 
 La porte s'ouvrit.
 

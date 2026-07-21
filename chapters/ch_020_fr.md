@@ -136,7 +136,7 @@ Gabriel comprit.
 
 Les heures passèrent.
 
-Gabriel s'assit sur un lit de camp, dans un coin de la cave. Il regardait les autres travailler. Yannick soudait des fils. Fatima étudiait un plan de la tour, les doigts courant sur les lignes bleues comme si elle lisait le braille. Elias tapait, tapait, tapait, les yeux rivés sur son écran.
+Gabriel s'assit sur un lit de camp, dans un coin de la cave. Il regardait les autres travailler. Yannick soudait des fils pendant que Fatima étudiait un plan de la tour, les doigts courant sur les lignes bleues comme si elle lisait le braille. Elias tapait, tapait, tapait, les yeux rivés sur son écran.
 
 Zara parlait au téléphone, la voix basse, les mots rapides.
 

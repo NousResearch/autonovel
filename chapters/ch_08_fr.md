@@ -91,7 +91,7 @@ Le bâtiment était une ancienne ferme. Toit de tuiles, murs en pierre, une ante
 
 À l'intérieur, tout avait été transformé.
 
-Des ordinateurs alignés contre les murs. Des câbles partout, bleus, noirs, rouges, qui couraient le long des plinthes. Un écran géant montrait une carte de France, avec des points lumineux qui clignotaient.
+Des ordinateurs alignés contre les murs. Des câbles partout, bleus et noirs, rouges aussi, qui couraient le long des plinthes. Un écran géant montrait une carte de France, avec des points lumineux qui clignotaient.
 
 Malik était assis devant un clavier, les doigts courant sur les touches.
 

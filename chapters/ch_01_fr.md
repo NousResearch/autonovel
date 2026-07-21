@@ -35,7 +35,7 @@ Il attendit que la foule se tasse. Cinquante personnes, peut-être soixante.
 La foule rit. Ils savaient que c'était faux.
 
 
-Les mots sortaient tout seuls maintenant. Il les avait prononcés dans une salle des fêtes à Chambéry, sur un parking à Valence, devant trois retraités et un chien à Privas. Les phrases s'enchaînaient avec une précision mécanique : l'asphyxie administrative, l'étouffement fiscal, le souffle coupé des classes moyennes.
+Les mots sortaient tout seuls maintenant. Il les avait prononcés dans une salle des fêtes à Chambéry, sur un parking à Valence, devant trois retraités et un chien à Privas. Les phrases s'enchaînaient avec une précision mécanique : l'asphyxie administrative et l'étouffement fiscal, le souffle coupé des classes moyennes.
 
 Puis il la vit.
 

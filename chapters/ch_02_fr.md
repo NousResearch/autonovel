@@ -44,7 +44,7 @@ Sa main se serra autour du téléphone. Les mots dansaient devant ses yeux. *150
 Il se leva. La chaise recula contre le sol en béton.
 
 
-Il sortit de la salle, traversa l'entrepôt, passa devant les bureaux vides, les écrans éteints, les affiches électorales qui le montraient souriant, confiant, un homme qui n'avait rien à cacher.
+Il sortit de la salle, traversa l'entrepôt, passa devant les bureaux vides aux écrans éteints, les affiches électorales qui le montraient souriant, confiant, un homme qui n'avait rien à cacher.
 
 Il s'arrêta devant une fenêtre. La rue était vide. Les lampadaires éclairaient le trottoir mouillé.
 

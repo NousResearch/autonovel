@@ -228,7 +228,7 @@ Il traversa le barn. Il ouvrit la porte.
 
 L'air était froid. Les étoiles brillaient.
 
-Il resta là, debout, à regarder le ciel. La peur ne partirait pas. Mais la colère était venue, froide et calculeuse, et elle attendait.
+Il resta là, debout, à regarder le ciel. La peur ne partirait pas. Mais la colère était venue, froide et calculeuse, patiente.
 
 Le système avait frappé. Mais il avait frappé le vide. Kenza était en prison. Mais le signal était dans l'air. Et rien ne pouvait le faire disparaître.
 
