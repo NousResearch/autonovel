@@ -46,9 +46,9 @@ def md_to_latex(body):
 chapters = []
 acts = [
     (range(1, 7), 'ACTE I : L\'ILLUSION', 'act1_illusion.png'),
-    (range(7, 14), 'ACTE II : LA DESCENTE', 'archipel.png'),
-    (range(14, 20), 'ACTE II : LA MACHINE SE REFERME', 'dileviathan.png'),
-    (range(20, 25), 'ACTE III : LE CHOIX', 'bouton_noir.png'),
+    (range(7, 13), 'ACTE II, 1RE PARTIE : LES FISSURES', 'cathedrale_verre.png'),
+    (range(13, 19), 'ACTE II, 2E PARTIE : L\'ÉCRASEMENT', 'dileviathan.png'),
+    (range(19, 25), 'ACTE III : LE CHOIX', 'bouton_noir.png'),
 ]
 
 with open(OUT_MD, 'w') as out:
