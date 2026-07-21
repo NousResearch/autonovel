@@ -86,7 +86,7 @@ Classés par ordre d'apparition.
 
 #### Asma Mhalla — *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026)
 **Citations :** Chapitre 4 (footnote), Chapitre 8
-**Importance :** Source fondatrice. Mhalla forge le mot-valise *Diléviathan* (Léviathan de Hobbes + digital). Son analyse de la fusion entre l'État autoritaire et les géants de la Big Tech en une seule entité de contrôle est la colonne vertébrale politique du roman. Le concept de souveraineté cognitive est également emprunté à ses travaux.
+**Importance :** Source fondatrice. Asma Mhalla forge le mot-valise *Diléviathan* (Léviathan de Hobbes + digital). Son analyse de la fusion entre l'État autoritaire et les géants de la Big Tech en une seule entité de contrôle est la colonne vertébrale politique du roman. Le concept de souveraineté cognitive est également emprunté à ses travaux.
 
 #### Jacques Lacan — *Le stade du miroir comme formateur de la fonction du Je* (1949, in *Écrits*, Seuil, 1966)
 **Citations :** Chapitre 5 (footnote)
@@ -102,7 +102,7 @@ Classés par ordre d'apparition.
 
 #### George Orwell — *Homage to Catalonia* (1938)
 **Citations :** Chapitre 6
-**Importance :** Gabriel lit ce livre pendant les trois jours où il se retire du monde. Le récit d'Orwell sur la guerre d'Espagne et la trahison des idéaux révolutionnaires résonne avec sa propre désillusion politique.
+**Importance :** Gabriel lit ce livre pendant les trois jours où il se retire du monde. Le récit de George Orwell sur la guerre d'Espagne et la trahison des idéaux révolutionnaires résonne avec sa propre désillusion politique.
 
 ### Concepts clés
 

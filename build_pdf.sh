@@ -16,6 +16,8 @@ geometry: margin=2.5cm
 fontsize: 11pt
 toc: true
 toc-depth: 1
+figureTitle: " "
+figCapLocation: ""
 ---
 
 HEADER
