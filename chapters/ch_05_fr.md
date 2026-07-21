@@ -124,11 +124,9 @@ Simple.
 
 Gabriel s'assit à la table. La chaise craqua sous son poids. Il posa le téléphone sur le bois, la torche allumée, le faisceau pointé vers le plafond. La lumière dessinait des ombres mouvantes. Les poutres noircies par la fumée. Les toiles d'araignée dans les coins. La poussière qui flottait dans l'air.
 
-Son regard tomba sur le boîtier noir dans sa poche.
+Il glissa la main dans sa poche. Le boîtier était là. Il ne se souvenait pas de l'avoir pris. Mais ses doigts l'avaient trouvé comme s'ils savaient avant lui.
 
 Il le sortit. Le posa sur la table.
-
-Le boîtier était resté dans sa chambre d'hôtel. Il ne l'avait pas pris.
 
 
 Il ne savait pas si c'était vrai. Il ne savait plus.

@@ -89,7 +89,7 @@ Elle s'assit sur le bord du lit. Il s'assit à côté d'elle. Leurs épaules se 
 
 
 
-Il regarda ses mains. Les jointures blanches. Il les serra l'une contre l'autre.
+Ses jointures blanchirent. Il serra les poings l'un contre l'autre.
 
 
 Elle hésita.
@@ -202,7 +202,7 @@ Il se leva. Il s'approcha de la fenêtre une dernière fois.
 
 Il n'y avait pas de barreaux. Juste le verre, épais.
 
-Il regarda ses mains. Les jointures blanches.
+Ses jointures blanchirent.
 
 Il se dit qu'il écrirait. Qu'il noterait tout. Les noms. Les dates. Les visages.
 

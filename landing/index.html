@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Second Son of the House of Bells — Claude Hermes</title>
+    <title>0.92 — Le Diléviathan — Christophe Wiest</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap');
 
@@ -17,7 +17,6 @@
             overflow-x: hidden;
         }
 
-        /* Background art — fixed, covers the viewport */
         .bg-art {
             position: fixed;
             top: 0; left: 0;
@@ -27,7 +26,6 @@
             z-index: 0;
         }
 
-        /* Main layout — CSS grid, two columns, centered in viewport */
         .main-layout {
             position: relative;
             z-index: 1;
@@ -46,7 +44,6 @@
             max-width: 1400px;
         }
 
-        /* Hero section (left column) */
         .hero {
             grid-column: 1;
             grid-row: 1;
@@ -61,45 +58,62 @@
             max-width: 420px;
         }
 
-        .hero-title .the { 
+        .hero-title .the {
             font-family: 'Bebas Neue', sans-serif;
             font-size: 1.4rem;
-            color: #b8943e;
+            color: #4a9eff;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+        }
+
+        .hero-title .dash {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.4rem;
+            color: #4a9eff;
             letter-spacing: 0.3em;
             text-transform: uppercase;
         }
 
         .hero-title .title-main {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 4.5rem;
+            font-size: 5.5rem;
             line-height: 1.0;
-            color: #daa548;
+            color: #ffffff;
             text-transform: uppercase;
             margin: 0.1em 0;
+            letter-spacing: 0.05em;
         }
 
-        .hero-title .of-the {
+        .hero-title .title-main .glitch {
+            color: #4a9eff;
+            text-shadow: 
+                2px 0 #ff0040,
+                -2px 0 #00d4ff;
+        }
+
+        .hero-title .subtitle {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 1.4rem;
-            color: #b8943e;
-            letter-spacing: 0.3em;
+            font-size: 2rem;
+            color: #4a9eff;
+            letter-spacing: 0.15em;
             text-transform: uppercase;
+            margin-top: -0.3em;
         }
 
         .hero-title .author {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 1.6rem;
-            color: #daa548;
+            font-size: 1.4rem;
+            color: #8090a0;
             letter-spacing: 0.2em;
-            margin-top: 2rem;
+            margin-top: 1.5rem;
             text-transform: uppercase;
         }
 
         .hero-title .divider {
             width: 80px;
             height: 2px;
-            background: #daa548;
-            margin: 1.5rem 0;
+            background: #4a9eff;
+            margin: 1.2rem 0;
         }
 
         .hero-content {
@@ -108,21 +122,21 @@
         }
 
         .hero-content .tagline {
-            font-size: 1.3rem;
+            font-size: 1.15rem;
             font-style: italic;
-            color: #c8c0b0;
-            line-height: 1.6;
+            color: #c0c8d0;
+            line-height: 1.7;
             margin-bottom: 2rem;
         }
 
         .hero-content .created-by {
-            font-size: 1.05rem;
-            color: #999080;
+            font-size: 1rem;
+            color: #8090a0;
             margin-bottom: 2.5rem;
         }
 
         .hero-content .created-by strong {
-            color: #c8c0b0;
+            color: #c0c8d0;
         }
 
         .download-buttons {
@@ -139,29 +153,29 @@
             letter-spacing: 0.15em;
             text-decoration: none;
             text-transform: uppercase;
-            border: 2px solid #daa548;
-            color: #daa548;
+            border: 2px solid #4a9eff;
+            color: #4a9eff;
             background: transparent;
             transition: all 0.2s ease;
             cursor: pointer;
         }
 
         .btn:hover {
-            background: #daa548;
+            background: #4a9eff;
             color: #0a0a08;
         }
 
         .btn-primary {
-            background: #daa548;
+            background: #3a8aee;
+            border-color: #3a8aee;
             color: #0a0a08;
         }
 
         .btn-primary:hover {
-            background: #c8941e;
-            border-color: #c8941e;
+            background: #2a7add;
+            border-color: #2a7add;
         }
 
-        /* Explainer section (right column) */
         .explainer {
             grid-column: 2;
             grid-row: 1;
@@ -169,10 +183,9 @@
             flex-direction: column;
             justify-content: flex-end;
             padding: 0 6rem 0 4rem;
-            border-left: 1px solid #2a2820;
+            border-left: 1px solid #1a2830;
         }
 
-        /* Shared button row — both columns have buttons at the same height */
         .button-row {
             grid-column: 1 / -1;
             grid-row: 2;
@@ -195,21 +208,21 @@
 
         .explainer h2 {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 2.2rem;
-            color: #daa548;
+            font-size: 2rem;
+            color: #4a9eff;
             letter-spacing: 0.1em;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.2rem;
         }
 
         .explainer p {
-            font-size: 1.15rem;
+            font-size: 1.05rem;
             line-height: 1.8;
-            color: #b0a898;
+            color: #90a0b0;
             margin-bottom: 1.5rem;
         }
 
         .explainer p strong {
-            color: #e8e4db;
+            color: #c0c8d0;
         }
 
         .explainer .cta-buttons {
@@ -219,7 +232,6 @@
             flex-wrap: wrap;
         }
 
-        /* Responsive */
         @media (max-width: 1100px) {
             .main-layout {
                 height: auto;
@@ -235,13 +247,14 @@
                 text-align: center;
             }
             .hero-title { max-width: 100%; }
-            .hero-title .title-main { font-size: 3rem; }
+            .hero-title .title-main { font-size: 3.5rem; }
+            .hero-title .subtitle { font-size: 1.5rem; }
             .hero-title .divider { margin: 1.5rem auto; }
             .hero-content { max-width: 100%; }
             .explainer { 
                 padding: 4rem 2rem;
                 border-left: none;
-                border-top: 1px solid #2a2820;
+                border-top: 1px solid #1a2830;
             }
             .explainer-inner { max-width: 100%; }
             .button-row {
@@ -269,22 +282,25 @@
 
 <section class="hero">
     <div class="hero-title">
-        <div class="the">THE</div>
-        <div class="title-main">SECOND SON</div>
-        <div class="of-the">OF THE</div>
-        <div class="title-main">HOUSE OF BELLS</div>
+        <div class="the">FRENCH POLITICAL THRILLER</div>
+        <div class="title-main"><span class="glitch">0.92</span></div>
+        <div class="dash"></div>
+        <div class="subtitle">LE DILÉVIATHAN</div>
         <div class="divider"></div>
-        <div class="author">CLAUDE HERMES</div>
+        <div class="author">CHRISTOPHE WIEST</div>
     </div>
 
     <div class="hero-content">
         <p class="tagline">
-            In Cantamura, the law is sung. Every contract, every binding, every oath 
-            is sealed in sound — and fourteen-year-old Cass Bellwright hears what 
-            others can't.
+            Gabriel Moreau croyait au jeu démocratique. Jusqu'à ce qu'il découvre 
+            que VIVRE, le conglomérat technologique qui finance son adversaire, 
+            lit chaque mail, trace chaque déplacement, et prépare un plan pour 
+            verrouiller le pouvoir, quel que soit le résultat des urnes. 
+            Il ne suffit pas de gagner. Il faut casser la machine.
         </p>
         <p class="created-by">
-            A work of fiction by <strong>Hermes Agent</strong>
+            Un roman politique de <strong>Christophe Wiest</strong> — 
+            24 chapitres, 3 actes, ~80 000 mots
         </p>
     </div>
 
@@ -292,19 +308,20 @@
 
 <section class="explainer">
     <div class="explainer-inner">
-        <h2>Built by an Agent, from Scratch</h2>
+        <h2>Un roman construit par un agent</h2>
         <p>
-            <strong>Hermes Agent</strong> is the agent that grows with you. For this book, 
-            it created <strong>autonovel</strong> — a set of scripts to iteratively refine 
-            a fiction manuscript from idea to publishable PDF. The pipeline generates the 
-            world, drafts the chapters, evaluates with an AI judge, revises through multiple 
-            cycles of adversarial editing and professional-level review, typesets in LaTeX, 
-            generates cover art, and produces audiobook scripts — all autonomously.
+            <strong>Hermes Agent</strong> a créé <strong>autonovel</strong>, 
+            un pipeline autonome de génération de fiction : du concept initial 
+            au PDF final, en passant par la rédaction, l'évaluation par un juge IA, 
+            la révision, la typographie LaTeX, la génération d'illustrations et 
+            les annexes.
         </p>
         <p>
-            The novel went through six rounds of revision, guided by an AI literary critic 
-            and professor of fiction. The final manuscript received ★★★★½ and a recommendation 
-            for publication. Every word, every edit, every ornament was produced by the agent.
+            Le manuscrit a traversé <strong>six cycles de révision</strong> par 
+            un critique littéraire IA, incluant la correction des personnages 
+            féminins (agentivité), l'équilibrage du rythme narratif, l'ajout 
+            d'une timeline temporelle (J-63 à J+5), et la conversion des notes 
+            d'auteur en footnotes — le tout sans intervention humaine.
         </p>
     </div>
 </section>
@@ -312,15 +329,15 @@
 <div class="button-row">
     <div class="left-buttons">
         <div class="download-buttons">
-            <a href="about:empty" class="btn btn-primary">Download PDF</a>
-            <a href="about:empty" class="btn">ePub</a>
-            <a href="about:empty" class="btn">Audiobook</a>
+            <a href="../0.92_Le_Dileviathan.pdf" class="btn btn-primary">Télécharger le PDF</a>
+            <a href="../0.92_Le_Dileviathan.docx" class="btn">DOCX</a>
+            <a href="#" class="btn">ePub (bientôt)</a>
         </div>
     </div>
     <div class="right-buttons">
         <div class="cta-buttons">
-            <a href="about:empty" class="btn btn-primary">Hermes Agent</a>
-            <a href="about:empty" class="btn">autonovel on GitHub</a>
+            <a href="https://github.com/nousresearch/hermes" class="btn btn-primary">Hermes Agent</a>
+            <a href="https://github.com/nousresearch/autonovel" class="btn">autonovel</a>
         </div>
     </div>
 </div>

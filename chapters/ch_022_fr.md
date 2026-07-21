@@ -232,7 +232,9 @@ Les gardes le ramenèrent dans sa cellule.
 
 Il s'assit sur le lit.
 
-L'écran affichait des alertes. Gabriel sourit.
+L'écran affichait des alertes : ralentissements, pannes, nœuds de réseau qui tombaient un par un. Le virus de Solène faisait son chemin.
+
+Dans le couloir, les pas d'Hélène Roussel s'éloignèrent. Une porte claqua. Puis le silence. Gabriel sourit.
 
 Il s'allongea.
 

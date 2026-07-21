@@ -99,7 +99,23 @@ Elle s'arrêta.
 
 « Solène est morte. »
 
-Le silence tomba. Gabriel regarda ses mains. Il pensa à ses yeux noirs, à sa manière de parler vite, comme si les mots lui brûlaient la bouche. À la dernière fois qu'il l'avait vue : dans le bus, avant le piège.
+Le silence tomba. Gabriel regarda ses mains. Il pensa à ses yeux noirs, à sa manière de parler vite, comme si les mots lui brûlaient la bouche.
+
+— Raconte-moi.
+
+Zara ferma les yeux.
+
+— Sur l'autoroute, après le broadcast, on nous attendait. Deux fourgons. Des hommes en civil. Elle conduisait. J'étais à côté d'elle. Quand elle a vu les barrages, elle n'a pas ralenti. Elle m'a dit : « Tu prends le virus. Tu sors par le champ à droite. »
+
+— Et toi ?
+
+— J'ai dit non. Elle a mis le pied au plancher. Elle a crié : « Zara, si tu restes, tout ce qu'on a fait ne sert à rien. » Je suis sortie. J'ai couru. J'ai entendu les tirs.
+
+Sa voix se brisa.
+
+— Je ne me suis pas retournée.
+
+Gabriel resta silencieux. Il pensa à la dernière fois qu'il l'avait vue : dans le bus, avant le piège. Elle lui avait dit : « Si ça tourne mal, ne viens pas me chercher. »
 
 « Avant le piège, elle m'a parlé d'un virus. Un programme capable de détruire les modèles du Diléviathan. »
 

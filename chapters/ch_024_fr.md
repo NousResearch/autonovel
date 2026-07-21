@@ -2,6 +2,10 @@
 *Juin, J+5, cinq jours après l'élection*
 L'écran montrait le retour à la normale.
 
+Une autre chaîne montrait la conférence de presse de la présidente élue. Élisabeth Vernet les mains posées à plat sur le pupitre, le même sourire qu'aux affiches, les mêmes mots qu'aux meetings. « Le peuple a parlé. La France se rassemble. » Ses conseillers souriaient derrière elle.
+
+Gabriel regarda la scène sans colère. Il la regarda comme on regarde un orage depuis une fenêtre : sans pouvoir l'arrêter, mais sans être trempé par elle.
+
 *« Le système de profilage sera entièrement rétabli d'ici la fin de la semaine. »*
 *« Aucune donnée n'a été perdue. »*
 

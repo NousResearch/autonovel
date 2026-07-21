@@ -61,7 +61,7 @@ Il posa le stylo. Sa main laissa une trace d'encre sur le papier.
 
 Zara s'approcha. Elle prit le bloc-notes. Elle lut en silence.
 
-Gabriel regarda ses mains. La peau moite. Les jointures blanchies.
+Il serra les poings. La peau moite. Les jointures blanchies.
 
 
 ---

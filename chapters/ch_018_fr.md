@@ -3,7 +3,7 @@
 
 La pluie cessa vers minuit.
 
-Gabriel ne s'en rendit pas compte tout de suite. Il marchait depuis une heure, peut-être deux, sans direction. Ses chaussures étaient trempées. Ses vêtements collaient à sa peau. Le froid avait cessé d'être une sensation pour devenir une donnée permanente, comme la couleur du ciel ou le poids de ses bras.
+Gabriel ne s'en rendit pas compte tout de suite. Il marchait depuis une heure, peut-être deux, sans direction, les doigts tremblants le long du corps. Ses chaussures étaient trempées. Ses vêtements collaient à sa peau. Le froid avait cessé d'être une sensation pour devenir une donnée permanente, comme la couleur du ciel ou le poids de ses bras.
 
 Il traversa la place Bellecour. Les lampadaires jetaient des cercles de lumière jaune sur le gravier mouillé. Personne. La ville était une scène vide après la fin du spectacle.
 
@@ -115,7 +115,7 @@ Il regarda la gare autour de lui. Les lumières. Les voyageurs. Le tableau des d
 
 « Tu vas bien ? »
 
-Il regarda ses mains. Elles tremblaient encore.
+Ses paumes étaient moites. Il les essuya sur son pantalon.
 
 « Je ne sais pas, dit-il. Je ne sais pas si je vais bien. »
 
@@ -139,7 +139,7 @@ Il raccrocha. Il resta un moment devant le téléphone, le combiné dans sa main
 
 Les premiers voyageurs commencèrent à arriver. La gare s'éveillait.
 
-Gabriel regarda ses mains. Elles ne tremblaient plus.
+Ses mains étaient calmes maintenant. La peur était passée.
 
 Il se tourna vers les portes. Le jour se levait, gris et doux, comme une promesse qu'il n'osait pas encore croire.
 
