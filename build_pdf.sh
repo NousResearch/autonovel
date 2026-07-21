@@ -39,22 +39,8 @@ for num in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24; do
     sed 's/\[^1\]//g' "$fpath" >> "$BUILD/novel.md"
 done
 
-# Add footnotes section at end + annexes
+# Add annexes
 {
-  printf '\n\n\\newpage\n'
-  echo "# Notes de l'auteur"
-  echo ""
-  for num in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24; do
-      f="ch_0${num}_fr.md"
-      fpath="chapters/$f"
-      if [ ! -f "$fpath" ]; then continue; fi
-      note_line=$(sed -n '2,5p' "$fpath" | grep "Note de l'auteur" | head -1 || true)
-      if [ -n "$note_line" ]; then
-          title=$(head -1 "$fpath" | sed 's/^# //')
-          note=$(echo "$note_line" | sed 's/^> //')
-          printf "**%s** — %s\n\n" "$title" "$note"
-      fi
-  done
   printf '\n\\newpage\n'
   cat /root/autonovel/annexes.md
 } >> "$BUILD/novel.md"
