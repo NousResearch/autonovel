@@ -159,7 +159,7 @@ tex = r'''\documentclass[11pt, openany]{book}
 
 {\large\textsc{Le Diléviathan}}\\[0.5in]
 
-{\small------\quad$\diamond$\quad------}\\[0.5in]
+{\small------\quad* * *\quad------}\\[0.5in]
 
 {\large\textit{Roman}}\\[1in]
 
@@ -181,7 +181,7 @@ tex = r'''\documentclass[11pt, openany]{book}
 \thispagestyle{empty}
 \vspace*{3in}
 \begin{center}
-{\small------\quad$\diamond$\quad------}\\[0.3in]
+{\small------\quad* * *\quad------}\\[0.3in]
 {\small\textit{Les graines poussaient.}}
 \end{center}
 
