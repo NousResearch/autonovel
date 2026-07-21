@@ -1,6 +1,6 @@
 # Chapitre 20 : La Préparation
-
-> **Note de l'auteur.** Le concept de « couche de sécurité » dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
+*Juin, J+1, lendemain de l'élection*
+> **Note de l'auteur.** Le concept de « couche de sécurité » dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie : les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
 
 ---
 
@@ -10,7 +10,7 @@ Zara poussa la porte en métal. La lumière du plafonnier vacilla, révélant tr
 
 « C'est lui », dit Zara.
 
-Un homme d'une quarantaine d'années se leva. Il portait des lunettes cerclées de métal et un sweat-shirt gris troué au coude. Ses mains étaient tachées de graisse — des ongles noirs, des cuticules abîmées.
+Un homme d'une quarantaine d'années se leva. Il portait des lunettes cerclées de métal et un sweat-shirt gris troué au coude. Ses mains étaient tachées de graisse : des ongles noirs, des cuticules abîmées.
 
 « Yannick », dit-il en tendant la main.
 
@@ -18,7 +18,7 @@ Gabriel la serra. La peau était calleuse, les doigts épais.
 
 « Fatima. »
 
-La femme qui parlait était assise dans un coin, sur un tabouret pliant. Elle s'assit à une table en bois, les paumes à plat, les doigts écartés. L'uniforme bleu foncé des agents de sécurité VIVRE pendait sur ses épaules — le badge retiré, une tache plus claire sur le tissu.
+La femme qui parlait était assise dans un coin, sur un tabouret pliant. Elle s'assit à une table en bois, les paumes à plat, les doigts écartés. L'uniforme bleu foncé des agents de sécurité VIVRE pendait sur ses épaules : le badge retiré, une tache plus claire sur le tissu.
 
 « Elias. »
 
@@ -46,7 +46,7 @@ Gabriel le regarda.
 
 « Je surveille le trafic depuis six mois. Le générateur de nombres aléatoires a un biais. »
 
-Il tapota sur son clavier. Un graphique apparut sur l'écran — une courbe qui montait, descendait, montait encore, avec des pics irréguliers.
+Il tapota sur son clavier. Un graphique apparut sur l'écran : une courbe qui montait, descendait, montait encore, avec des pics irréguliers.
 
 « Regarde. La distribution n'est pas uniforme. Elle favorise les nombres pairs entre 3 heures et 15 heures. »
 
@@ -252,7 +252,7 @@ Elias le regarda comme s'il venait de lui demander si le ciel était bleu.
 
 « Comment tu peux être sûr ? »
 
-Elias soupira. Il se tourna vers son écran, tapota quelques touches. Un graphique apparut — une série de points qui formaient une courbe parfaitement régulière.
+Elias soupira. Il se tourna vers son écran, tapota quelques touches. Un graphique apparut : une série de points qui formaient une courbe parfaitement régulière.
 
 « Regarde. Le générateur produit des nombres pseudo-aléatoires. Mais il y a un pattern. Un biais statistique. Une préférence pour certaines valeurs. »
 

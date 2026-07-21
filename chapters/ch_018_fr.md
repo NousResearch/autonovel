@@ -1,6 +1,6 @@
 # Chapitre 18 : La nuit noire
-
-> **Note de l'auteur.** La « nuit noire de l'âme » est un concept issu de la mystique chrétienne, popularisé par saint Jean de la Croix dans son poème *La Nuit obscure*. Il décrit le moment où le croyant, dépouillé de tout soutien extérieur et intérieur, fait l'expérience d'un vide absolu — et c'est dans ce vide que peut naître une foi qui ne dépend plus de rien.
+*Juin, J-1, veille de l'élection*
+> **Note de l'auteur.** La « nuit noire de l'âme » est un concept issu de la mystique chrétienne, popularisé par saint Jean de la Croix dans son poème *La Nuit obscure*. Il décrit le moment où le croyant, dépouillé de tout soutien extérieur et intérieur, fait l'expérience d'un vide absolu : et c'est dans ce vide que peut naître une foi qui ne dépend plus de rien.
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapitre 21 : La Cathédrale Encore
-
-> **Note de l'auteur.** Le siège de VIVRE à La Défense a été conçu selon les principes de la sécurité par couches hérités du programme nucléaire français. Chaque couche est indépendante, redondante, et conçue pour ralentir plutôt que pour arrêter. La théorie est qu'un attaquant finira toujours par faire une erreur — il suffit de lui donner le temps de la commettre.
+*Juin, J+2, deux jours après l'élection*
+> **Note de l'auteur.** Le siège de VIVRE à La Défense a été conçu selon les principes de la sécurité par couches hérités du programme nucléaire français. Chaque couche est indépendante, redondante, et conçue pour ralentir plutôt que pour arrêter. La théorie est qu'un attaquant finira toujours par faire une erreur : il suffit de lui donner le temps de la commettre.
 
 ---
 
@@ -52,7 +52,7 @@ Le hall était vide.
 
 Des plantes vertes dans des pots en métal. Un canapé en cuir noir. Un poste d'accueil éteint, l'écran noir. L'endroit sentait le désinfectant et le vide.
 
-Fatima traversa le hall d'un pas sûr. Elle connaissait chaque recoin — la porte qui grinçait, la fissure dans le carrelage près de l'ascenseur.
+Fatima traversa le hall d'un pas sûr. Elle connaissait chaque recoin : la porte qui grinçait, la fissure dans le carrelage près de l'ascenseur.
 
 « J'ai travaillé ici sept ans », murmura-t-elle. « Je connais cet endroit mieux que ma propre maison. »
 
@@ -130,7 +130,7 @@ Il essaya de marcher plus doucement.
 
 *Clac. Clac. Clac.*
 
-Les néons bourdonnaient au-dessus de lui. L'air froid et l'odeur d'ozone — les ventilateurs bourdonnaient dans ses os.
+Les néons bourdonnaient au-dessus de lui. L'air froid et l'odeur d'ozone : les ventilateurs bourdonnaient dans ses os.
 
 Il regarda les murs.
 
@@ -210,7 +210,7 @@ Et il s'arrêta.
 
 *Une cathédrale de données.*
 
-Des rangées de serveurs s'étendaient à perte de vue — lumières bleues clignotant comme un ciel inversé. Des murs de métal noir, de câbles bleus et jaunes qui couraient le long des racks. Un bourdonnement constant, une vibration qui montait du sol.
+Des rangées de serveurs s'étendaient à perte de vue : lumières bleues clignotant comme un ciel inversé. Des murs de métal noir, de câbles bleus et jaunes qui couraient le long des racks. Un bourdonnement constant, une vibration qui montait du sol.
 
 Il avança entre les rangées.
 
@@ -284,7 +284,7 @@ Et l'alarme sonna.
 
 Un hurlement.
 
-Pas une sirène — un hurlement. Un son aigu, strident, qui lui traversa le crâne comme une aiguille.
+Pas une sirène : un hurlement. Un son aigu, strident, qui lui traversa le crâne comme une aiguille.
 
 Les lumières bleues des serveurs devinrent rouges.
 
@@ -344,7 +344,6 @@ Plusieurs personnes. Qui couraient. Dans le couloir.
 
 Il regarda la porte, puis le dispositif.
 
-*Je reste.*
 
 Le hurlement de l'alarme.
 

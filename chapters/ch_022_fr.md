@@ -1,5 +1,5 @@
 # Chapitre 22 : La Dernière Minute
-
+*Juin, J+3, trois jours après l'élection*
 Gabriel resta devant le routeur central.
 
 Ses mains tremblaient. Il les enfonça dans ses poches.
@@ -10,69 +10,49 @@ La porte s'ouvrit.
 
 Quatre hommes entrèrent. Uniformes noirs. Armes à la ceinture. Ils se déployèrent en demi-cercle.
 
-— Ne bougez pas, dit le premier.
 
 Gabriel leva les mains. Paumes ouvertes.
 
 Le deuxième garde s'approcha du routeur. Il regarda le dispositif.
 
-— Qu'est-ce que c'est ?
 
-— Un virus.
 
 Le garde le regarda.
 
-— Vous êtes fou.
 
-— Peut-être.
 
 Le premier garde parla dans son micro.
 
-— Suspect neutralisé. Dispositif non identifié sur le routeur central. Demande instructions.
 
 Une voix grésilla.
 
-— Restez sur place. Ne touchez à rien. J'arrive.
 
 Gabriel reconnut la voix.
 
 Hélène Roussel arriva trente secondes plus tard. Elle traversa les gardes comme s'ils n'existaient pas. Elle s'arrêta à deux mètres de lui.
 
-— Vous êtes plus têtu que je ne le pensais, Monsieur Moreau. Combien de temps ?
 
-— Assez pour que ça marche.
 
-— Vous savez que ça ne changera rien, n'est-ce pas ? Même si votre virus se déploie, nous le corrigerons en une semaine.
 
 Elle s'approcha. Ses talons claquaient sur le sol.
 
-— Il ne s'agit pas du virus.
 
 Elle haussa un sourcil.
 
-— Non ?
 
-— Non.
 
 Il baissa les mains. Les gardes tendirent leurs armes. Il les ignora.
 
-— Il s'agit des gens qui m'ont vu faire ça. Vous pouvez corriger le virus en une semaine. Mais vous ne pouvez pas corriger ça.
 
 Elle le regarda. Ses yeux étaient calmes. Froids. Mais quelque chose bougea derrière.
 
-— Vous avez pensé à ça, dit-elle. Pas juste à l'attaque. À la suite.
 
-— Oui.
 
-— Qui vous a aidé ?
 
-— Personne.
 
 Elle soupira.
 
-— Vous êtes un idéaliste. Vous croyez que les gens se soucient de la vérité.
 
-— Alors pourquoi êtes-vous là ?
 
 Elle ne répondit pas.
 
@@ -82,7 +62,6 @@ Gabriel regarda la lumière. Verte. Stable.
 
 Il recula d'un pas.
 
-— J'ai fini.
 
 Les gardes s'approchèrent. L'un lui saisit le bras. L'autre l'autre bras. Ils le retournèrent, lui firent mettre les mains dans le dos.
 
@@ -90,9 +69,7 @@ Le froid des menottes sur ses poignets.
 
 Hélène Roussel s'approcha. Elle se pencha.
 
-— Vous êtes un idiot.
 
-— Peut-être.
 
 Elle fit un geste. Les gardes le tirèrent vers la porte.
 
@@ -106,7 +83,6 @@ Le couloir était blanc. Lumineux. Stérile.
 
 Ils arrivèrent à un ascenseur. Un garde appuya sur un bouton. Les portes s'ouvrirent.
 
-— Montez.
 
 Gabriel monta.
 
@@ -118,7 +94,6 @@ Un hall. Grand. Moderne. Des plantes vertes dans des pots. Des écrans partout.
 
 Un garde le poussa.
 
-— Avancez.
 
 Ils traversèrent le hall. Les gens les regardaient. Des employés de VIVRE. Des agents de sécurité. Des gens en costume.
 
@@ -130,7 +105,6 @@ Derrière, un couloir plus sombre. Plus étroit. Des cellules.
 
 Le garde le poussa à l'intérieur.
 
-— Au fond, à droite.
 
 Gabriel avança.
 
@@ -184,13 +158,10 @@ Il ouvrit les yeux.
 
 Des gardes s'arrêtèrent devant sa cellule. Deux d'entre eux.
 
-— Levez-vous.
 
 Gabriel se leva.
 
-— Qu'est-ce qui se passe ?
 
-— Vous avez un visiteur.
 
 Ils ouvrirent la porte. Ils le firent sortir. Ils le firent marcher dans le couloir.
 
@@ -204,77 +175,54 @@ Elle avait les cheveux gris. Des yeux fatigués. Elle portait un manteau bleu.
 
 Sa mère.
 
-— Maman ?
 
 Elle se leva. Elle s'approcha de lui. Elle le regarda.
 
-— Gabriel.
 
 Sa voix tremblait.
 
-— Maman, qu'est-ce que tu fais ici ?
 
-— Je suis venue te voir.
 
-— Comment as-tu su ?
 
-— J'ai vu les informations.
 
 Elle le regarda.
 
-— C'était toi, n'est-ce pas ?
 
 Il ne répondit pas.
 
-— C'était toi, répéta-t-elle.
 
-— Oui.
 
 Elle ferma les yeux.
 
-— Pourquoi ?
 
-— Parce que Solène est morte à cause de ce système.
 
 Elle ouvrit les yeux.
 
-— Tu aurais pu mourir.
 
-— Je sais.
 
-— Et ça en valait la peine ?
 
 Il la regarda.
 
-— Oui.
 
 Elle secoua la tête.
 
-— Tu es comme ton père.
 
-— Non.
 
-— Si. Le même entêtement.
 
-— Ce n'est pas de l'entêtement, maman. C'est de la conscience.
 
 Elle le regarda. Longtemps.
 
 Puis elle dit :
 
-— Je suis fière de toi.
 
 Il la regarda.
 
-— Quoi ?
 
-— Je suis fière de toi.
 
 Elle s'approcha. Elle le prit dans ses bras.
 
 Il sentit ses bras autour de lui. Il sentit ses larmes sur son épaule.
 
-— Je suis fière de toi, répéta-t-elle.
 
 Il ne dit rien. Il la serra contre lui.
 

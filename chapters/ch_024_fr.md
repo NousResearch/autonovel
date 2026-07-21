@@ -1,5 +1,5 @@
 # Chapitre 24 : Le Cahier
-
+*Juin, J+5, cinq jours après l'élection*
 L'écran montrait le retour à la normale.
 
 *« Le système de profilage sera entièrement rétabli d'ici la fin de la semaine. »*
@@ -13,31 +13,23 @@ Les gardiens le regardaient autrement. Le silence entre leurs questions pesait p
 
 Le huitième jour, on vint le chercher.
 
-— Visiteur.
 
 Elle était assise derrière la table. Des cernes sous les yeux, une ride entre les sourcils. Elle souriait.
 
-— Je suis venue vous dire merci.
 
 Gabriel la regarda.
 
-— Je suis en prison.
 
-— Je sais.
 
-— Combien de temps ?
 
 Elle passa une main sur son front. Le geste d'une femme épuisée.
 
-— Je ne sais pas. Mais ils vous ont pas oublié.
 
 Elle poussa un cahier vers lui. Couverture bleue. Pages blanches.
 
-— Écrivez.
 
 Elle se leva.
 
-— Tout ce dont vous vous souvenez. Tout ce que vous avez appris. Avant qu'ils réparent le système et que ça redevienne comme avant.
 
 Elle sortit.
 
@@ -71,21 +63,17 @@ Gabriel ne tourna pas la tête. Son regard resta fixé sur la couverture bleue.
 
 Il posa le stylo. Le cahier était plein. Toujours l'écran allumé : Vernet avait gagné, soixante-deux pour cent. Gabriel ne regarda pas.
 
-Il tint le cahier contre sa poitrine. Il sentit les pages sous ses doigts — le relief de l'encre séchée, la chaleur de tout ce temps passé à écrire.
+Il tint le cahier contre sa poitrine. Il sentit les pages sous ses doigts : le relief de l'encre séchée, la chaleur de tout ce temps passé à écrire.
 
 Le gardien ouvrit le judas.
 
-Il regarda le cahier, puis regarda Gabriel. Quelque chose dans ses yeux hésita — une fraction de seconde, un battement de cil.
+Il regarda le cahier, puis regarda Gabriel. Quelque chose dans ses yeux hésita : une fraction de seconde, un battement de cil.
 
-— Vous avez fini ?
 
-— Oui.
 
-— Qu'est-ce que vous allez en faire ?
 
 Gabriel sentit le poids du cahier dans ses mains. Le gardien n'avait pas refermé le judas.
 
-— Le garder, dit Gabriel.
 
 Le gardien hocha la tête. Il attendit. Puis il referma.
 

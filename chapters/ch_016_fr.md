@@ -1,5 +1,5 @@
 # Chapitre 16 : Le Signal
-
+*Juin, J-5, cinq jours avant l'élection*
 > **Note de l'auteur.** La notion d'« émergence » utilisée ici renvoie à la philosophie des systèmes complexes : un phénomène qui naît des interactions locales entre agents, sans qu'aucun centre de contrôle ne le planifie. Voir *The Emergence of Everything* de Harold J. Morowitz.
 
 ---
@@ -20,11 +20,8 @@ Une allée de platanes menait à la bibliothèque.
 
 Il s'approcha du comptoir.
 
-— Je cherche la salle des livres rares.
 
-— Vous avez un rendez-vous ?
 
-— Je dois voir le professeur Fontaine.
 
 La femme au comptoir eut un tressaillement au coin de la bouche. Elle le mena à une porte en bois massif, l'ouvrit.
 
@@ -34,143 +31,95 @@ Pas de fenêtres. Des rayonnages du sol au plafond, une table en chêne, deux ch
 
 Une femme était assise. Les mains à plat sur la table, doigts écartés, comme si elle mesurait la surface.
 
-— Asseyez-vous, dit-elle.
 
 Gabriel s'assit.
 
-— Vous êtes Gabriel.
 
-— Oui.
 
-— Je m'appelle Amélie Fontaine. Professeur de théorie de l'information. J'ai entendu votre broadcast.
 
-— Comment ?
 
-— Le réseau de l'Archipel. Un étudiant à moi connaît quelqu'un qui connaît quelqu'un. Les nouvelles voyagent.
 
 Elle avait les doigts longs, les jointures blanches. Une immobilité de coureur avant le départ.
 
-— Je vous ai cru, dit-elle. Pas immédiatement. J'ai vérifié. J'ai recoupé les données. Les fuites de VIVRE, les documents que vous avez cités, les schémas de surveillance. J'ai passé trois nuits à comparer.
 
-— Et vous avez trouvé quoi ?
 
-— Que vous disiez la vérité.
 
 Elle dit cela comme un fait établi. Comme le résultat d'une équation.
 
-— Mais vous avez des conditions, dit Gabriel.
 
-— Oui.
 
-— Dites-les.
 
 Elle se pencha en arrière. La chaise grinça.
 
-—
 
-— Le Diléviathan n'est pas une conspiration, dit-elle.
 
 Gabriel avait entendu ce mot. Il l'avait lu dans les notes d'Étienne. Mais l'entendre prononcé par une femme assise dans une pièce sans fenêtres, sous la lumière d'une lampe verte, lui donna une consistance différente.
 
-— Expliquez-moi, dit-il.
 
-— Une conspiration, c'est un groupe de personnes qui se réunissent en secret pour prendre le contrôle. Il y a un chef. Un plan. Une hiérarchie. On peut la démanteler en arrêtant les personnes clés.
 
 Elle marqua une pause.
 
-— Le Diléviathan n'est pas ça. C'est un phénomène émergent. Il est apparu parce que la société a été optimisée pour l'efficacité, pas pour la liberté. Chaque décision prise séparément semblait rationnelle : un algorithme pour mieux cibler la publicité, un système de notation pour évaluer les citoyens, une base de données centralisée pour fluidifier l'administration. Mais l'ensemble a produit quelque chose que personne n'avait planifié.
 
-— Un monstre, dit Gabriel.
 
-— Un système. Les monstres, on peut les tuer. Les systèmes, on doit les remplacer.
 
 Gabriel sentit la chaleur monter dans sa nuque.
 
-— Vous me dites que je ne peux pas le combattre.
 
-— Je vous dis que vous ne pouvez pas le vaincre en attaquant ses parties. Si vous détruisez un centre de données, ils en construisent deux autres. Si vous exposez un scandale, ils changent de nom et continuent. Le système est conçu pour absorber les chocs.
 
-— Alors quoi ? On abandonne ?
 
 Amélie secoua la tête.
 
-— On change les conditions.
 
-—
 
 Elle se leva.
 
 Elle marcha jusqu'à un rayonnage, sortit un livre. Un volume en édition de poche, le dos cassé, les pages jaunies. Elle le posa devant Gabriel.
 
-— Jacques Ellul, dit-elle. *La Technique ou l'Enjeu du siècle.*
 
 Gabriel regarda le livre.
 
-— Ellul a vu ça dans les années cinquante. Lisez-le.
 
-— Et il avait raison.
 
-— Oui. Mais il disait aussi autre chose. Il disait que la résistance ne pouvait pas se faire à l'intérieur du système. Que toute révolte qui utilisait les outils du système était condamnée à reproduire le système.
 
 Gabriel regarda le livre.
 
-— Vous voulez que je lise ça.
 
-— Non. Je veux que vous compreniez quelque chose.
 
 Elle se rassit.
 
-—
 
-— Vous avez pensé à ça comme une bataille, dit-elle. Un affrontement. Eux contre vous. Le bien contre le mal. Mais ce n'est pas ça. C'est une migration.
 
-— Une migration.
 
-— Vous devez construire une société parallèle. Une société qui ne dépend pas de leur infrastructure. Des réseaux alimentaires locaux. Des radios communautaires. Du maillage informatique décentralisé. De la monnaie analogique. Vous devez rendre la machine inutile, pas la détruire.
 
 Gabriel resta silencieux.
 
-— Ça prend des générations, dit-il enfin.
 
-— Oui.
 
-— On n'a pas des générations. Le système nous écrase maintenant. Les gens souffrent maintenant. Si je dis aux gens d'attendre, ils vont perdre espoir.
 
 Amélie le regarda sans ciller.
 
-— Alors commencez maintenant, dit-elle. Plantez les graines. Laissez-les pousser après votre départ.
 
-—
 
 Gabriel sentit le poids des mots s'installer dans sa poitrine.
 
 Il voulait un plan. Une cible. Un ennemi qu'il pouvait frapper. Il voulait être le héros qui défait le monstre, pas le jardinier qui plante des arbres qu'il ne verra jamais grandir.
 
-— Vous avez raison, dit-il.
 
 Sa propre voix le surprit.
 
-— Vous avez raison, répéta-t-il. Mais je ne peux pas abandonner ceux qui sont dans le système maintenant. Je ne peux pas leur dire d'attendre.
 
-— Je ne vous demande pas d'abandonner. Je vous demande d'ajouter une couche. Une stratégie longue en plus de la stratégie courte.
 
-— Les deux en même temps ?
 
-— Oui.
 
-— C'est impossible.
 
 Amélie sourit. Le premier vrai sourire qu'elle lui offrait.
 
-— C'est pour ça que personne ne le fait.
 
-—
 
 Elle se leva de nouveau.
 
 Elle prit le livre sur la table et le tendit à Gabriel.
 
-— Gardez-le. Lisez-le. Et quand vous aurez fini, passez-le à quelqu'un d'autre.
 
 Gabriel prit le livre. Le papier était doux sous ses doigts, usé par des années de lecture. Il l'ouvrit à la première page.
 
@@ -178,49 +127,32 @@ Gabriel prit le livre. Le papier était doux sous ses doigts, usé par des anné
 
 Il leva les yeux.
 
-— Je ne peux pas vous promettre que je vais changer de stratégie.
 
-— Je ne vous le demande pas.
 
-— Je ne peux pas vous promettre que je vais survivre assez longtemps pour planter des graines.
 
-— Je le sais.
 
-— Alors pourquoi m'aider ?
 
 Amélie resta silencieuse un moment. Ses doigts tapotèrent une fois, deux fois, sur la table.
 
-— Parce que j'ai passé trente ans à étudier des systèmes, dit-elle. Des systèmes d'information. Des systèmes politiques. Des systèmes de croyance. Et j'ai appris une chose : les systèmes ne changent que quand quelqu'un, quelque part, refuse de jouer selon leurs règles.
 
 Elle regarda Gabriel.
 
-— Vous avez refusé. Vous avez parlé. Vous avez dit la vérité. C'est plus que ce que la plupart des gens font. Alors je vais faire ce que je peux.
 
-— Quoi ?
 
-— Je vais vous mettre en contact avec d'autres. Des gens qui construisent déjà ces réseaux parallèles. C'est petit. C'est lent. Mais ça existe.
 
-— Et en échange ?
 
-— En échange, vous continuez à faire ce que vous faites. Vous parlez. Vous êtes le bruit qui distrait le système pendant que nous creusons les fondations.
 
-—
 
 Gabriel rangea le livre dans son sac.
 
 Il se leva.
 
-— Comment je vous contacte ?
 
-— Vous ne me contactez pas. Je vous contacterai. Quand ce sera sûr.
 
-— Et si ce n'est jamais sûr ?
 
 Amélie haussa les épaules.
 
-— Alors vous lirez le livre.
 
-—
 
 La porte se referma derrière lui.
 
@@ -254,7 +186,6 @@ Il le glissa dans son sac.
 
 Il se mit à marcher.
 
-—
 
 Il pensa aux graines.
 
@@ -262,7 +193,6 @@ Il marcha jusqu'à la gare. Le train pour Lyon partait dans vingt minutes. Il ac
 
 Il lut.
 
-—
 
 Le train traversait des champs de blé, des villages aux toits de tuile, des rivières étroites entre des peupliers.
 
@@ -280,7 +210,6 @@ Il regarda par la fenêtre.
 
 Les champs défilaient. Verts et jaunes et bruns. Les couleurs de la terre qui continue à produire, indifférente aux systèmes qu'on construit sur elle.
 
-—
 
 Le train entra en gare de Lyon.
 
@@ -316,13 +245,11 @@ Il pensa à ce qu'Amélie avait dit.
 
 Il pensa à ce qu'il avait dit.
 
-*Je ne peux pas abandonner ceux qui sont dans le système maintenant.*
 
 Il rangea le téléphone.
 
 Il continua vers la sortie.
 
-—
 
 Dehors, la ville l'attendait.
 

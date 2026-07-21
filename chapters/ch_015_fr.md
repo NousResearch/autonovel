@@ -1,5 +1,5 @@
 # Chapitre 15 : La Fracture
-
+*Juin, J-7, une semaine avant l'élection*
 La chambre sentait la farine et la levure.
 
 Au-dessous de lui, le boulanger bougeait des caisses. Le claquement du bois contre le carrelage. Le grincement d'une porte de four. La chaleur montait à travers le plancher, tiède et régulière.
@@ -16,77 +16,49 @@ Il composa le numéro de Marianne.
 
 Ça sonna longtemps.
 
-— Gabriel ?
 
 Sa voix était ensommeillée. Ou fatiguée. Les deux, peut-être.
 
-— Je ne reviens pas, dit-il.
 
 Silence.
 
-— Marianne ?
 
-— Je suis là.
 
-— C'est fini. Il n'y a plus rien à défendre.
 
 Il entendait sa respiration à travers le téléphone. Lente. Contrôlée.
 
-— Je sais, dit-elle enfin.
 
-— Tu sais ?
 
-— Je crois que je le sais depuis des semaines. Je ne voulais pas l'admettre.
 
-— Qu'est-ce que tu vas faire ?
 
-— Je démissionne.
 
 Il serra le téléphone.
 
-— Je ne peux plus faire semblant que le jeu est réel, dit-elle. Les réunions. Les communiqués. Les compromis. Tout ça pour quoi ?
 
 Il ne répondit pas.
 
-— Merci, dit-elle doucement.
 
-— De quoi ?
 
-— De ne pas mentir.
 
 Un bruit de l'autre côté. Un robinet qu'on ouvre. De l'eau qui coule.
 
-— Où es-tu ? demanda-t-elle.
 
-— Une chambre au-dessus d'une boulangerie.
 
-— Tu es seul ?
 
-— Oui.
 
-— Tu veux que je vienne ?
 
-— Non.
 
 Elle soupira.
 
-— Qu'est-ce que tu vas faire, Gabriel ?
 
-— Je ne sais pas.
 
 Le boulanger en bas ouvrait et fermait le four. L'odeur du pain chaud montait à travers le plancher.
 
-— Il faut que j'y aille, dit-il.
 
-— Prends soin de toi.
 
-— Marianne ?
 
-— Oui ?
 
-— Merci d'avoir cru en moi.
 
-— Je crois encore, Gabriel. C'est pour ça que j'arrête.
 
 ---
 
@@ -98,15 +70,10 @@ Il prit l'enveloppe pliée en deux dans son sac.
 
 *Maman,*
 
-*Je t'écris parce que je ne peux pas t'appeler. Je ne peux pas te dire où je suis. Je ne peux pas te dire ce que je fais. Mais je voulais que tu saches que je pense à toi.*
 
-*Je sais que je n'ai pas été un bon fils. Je sais que je n'ai pas appelé assez souvent. Je sais que je t'ai laissée seule.*
 
-*Je suis désolé.*
 
-*Je t'aime.*
 
-*Je ne pourrai peut-être plus t'appeler pendant un moment. Mais je pense à toi. Tous les jours.*
 
 *Gabriel*
 
@@ -148,15 +115,11 @@ Il descendit l'escalier.
 
 La boulangerie était petite. Carrelage blanc. Comptoir en verre. L'odeur du pain chaud était partout.
 
-— Vous êtes le client de la chambre ?
 
-— Oui.
 
-— Vous voulez quelque chose ?
 
 Gabriel regarda le comptoir. Les pains. Les viennoiseries. Les croissants dorés.
 
-— Un croissant, dit-il.
 
 Le boulanger, un homme aux mains épaisses, le regarda et sourit avec une simplicité désarmante. Il prit un croissant avec une pince, le mit dans un sachet en papier.
 

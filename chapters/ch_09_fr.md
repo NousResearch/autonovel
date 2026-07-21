@@ -1,5 +1,5 @@
 # Chapitre 9 : La fuite
-
+*Juin, J-18, trois semaines avant l'élection*
 Les néons bourdonnaient comme des insectes fatigués.
 
 Gabriel ouvrit le terminal. Il n'était pas un expert, mais il savait lire des logs. L'historique des messages était vide. Mais les logs existaient. Les horodatages. Les adresses IP.
@@ -17,13 +17,10 @@ Il aligna les dates des articles avec celles de ses discours. La corrélation é
 
 Il prit son téléphone. Marianne décrocha à la troisième.
 
-— Peux-tu revenir au QG ?
 
 Un temps.
 
-— Qu'est-ce qui se passe ?
 
-— Je te montrerai.
 
 ---
 
@@ -33,43 +30,29 @@ Gabriel lui montra les logs.
 
 Ses doigts serrèrent le bord du bureau.
 
-— Merde.
 
-— Les logs d'accès physique. Qui est entré à ces heures-là ?
 
-— Lucien.
 
 Elle ferma les yeux.
 
-— Je sais, dit-elle.
 
-— Tu sais quoi ?
 
 Elle passa sa main sur son visage. La fatigue creusait ses traits.
 
-— Lucien a été en contact avec VIVRE depuis le début de la campagne. Du réseautage, qu'il disait.
 
-— Et tu ne m'en as pas parlé.
 
-— Je pensais qu'il était loyal.
 
-— Tu pensais.
 
 Elle le regarda. Ses yeux étaient humides.
 
-— Je me suis trompée.
 
 Gabriel resta silencieux.
 
-— Demain matin, je le vire.
 
-— Gabriel. Ta cote est déjà à neuf pour cent.
 
-— Je le vire demain matin. Tu es avec moi ou tu es contre moi ?
 
 Elle le regarda longtemps. Les néons bourdonnaient.
 
-— Je suis avec toi.
 
 ---
 
@@ -77,35 +60,24 @@ Le lendemain matin, Lucien arriva à huit heures trente, un café à la main, l'
 
 Gabriel l'attendait dans le bureau vitré. Marianne était assise à côté de lui.
 
-— Je sais.
 
-— Tu sais quoi ?
 
-— Les fuites. Les logs. Julie Dupuis. Tout.
 
 Lucien ne répondit pas tout de suite. Il regarda ses mains, puis le plafond, puis la fenêtre. Pas de peur. Pas de honte. Une lassitude, comme si on lui demandait de répéter une explication cent fois donnée.
 
-— C'est moi. Depuis le premier discours à Villeurbanne.
 
-— Pourquoi ?
 
-— Parce que j'y crois.
 
-— Tu crois en quoi ?
 
-— En ce qu'ils font. Tu es devenu quelqu'un qui veut détruire ce qui marche.
 
 Gabriel se leva. Il posa ses deux mains sur le bureau, les doigts écartés.
 
-— Vide ton bureau. Prends tes affaires. Je ne veux plus te voir.
 
 Lucien se leva aussi. Il ajusta sa cravate.
 
-— Sors.
 
 Lucien se dirigea vers la porte. Il s'arrêta sur le seuil.
 
-— Tu ne comprends pas ce à quoi tu t'attaques, Gabriel. Ce n'est pas une question de gagner ou de perdre. C'est une question de savoir s'il y a encore un jeu.
 
 La porte se referma derrière lui.
 
@@ -135,6 +107,6 @@ S'il n'y avait pas de règles, alors tout était permis.
 
 Il regarda le téléphone.
 
-Il sortit le boîtier de sa poche. Le boîtier était fendu — une fissure fine sur le côté, là où le bouton s'était brisé sous son pouce, des jours plus tôt. Il le tourna dans ses mains. Le canal était mort. Les deux bouts.
+Il sortit le boîtier de sa poche. Le boîtier était fendu : une fissure fine sur le côté, là où le bouton s'était brisé sous son pouce, des jours plus tôt. Il le tourna dans ses mains. Le canal était mort. Les deux bouts.
 
 Mais il le garda dans sa main, sentant le plastique chauffer contre sa paume, sentant le poids de la décision qu'il n'avait pas encore prise, sentant la ligne qu'il n'avait pas encore franchie.

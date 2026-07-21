@@ -1,8 +1,39 @@
 # Chapitre 19 : Le Reliquat
+*Juin, J-0, soir de l'élection*
+Les résultats tombèrent à vingt et une heures quarante-sept.
+
+Gabriel les regarda sur l'écran du QG. Les mains à plat sur la table. Les chiffres défilaient, département par département : une onde bleue qui submergeait les points orange. Pas une victoire serrée. Une vague.
+
+Vernet avait gagné.
+
+Quelqu'un pleurait dans un coin. Marianne parlait dans un téléphone, la voix mécanique, professionnelle, cassée. Un opérateur baissa la tête, les doigts encore sur son clavier, comme s'il attendait des instructions qui ne viendraient pas. Étienne regardait le plafond en silence.
+
+Gabriel ne bougeait pas. Il regardait les chiffres. Il les connaissait : il avait passé des mois à les étudier, à les espérer, à les craindre. Maintenant ils étaient là. Verts. Irréversibles.
+
+Zara s'approcha derrière lui.
+
+
+Il secoua la tête.
+
+
+Il voulut dire quelque chose. Quoi ? Il ne savait pas. Les mots étaient dans sa tête, quelque part, mais il ne trouvait plus le chemin pour les atteindre.
+
+Elle le prit par le bras. Il se leva sans sentir ses jambes. Il la suivit à travers le QG, entre les bureaux vides, les écrans éteints, les tasses de café abandonnées. Des gens le regardaient. Il ne voyait pas leurs visages.
+
+Dans la rue, des klaxons. Des drapeaux. Des visages qu'il reconnaissait, des militants VIVRE, des jeunes gens en polos bleus, une femme qui agitait un drapeau par la fenêtre de sa voiture. Ils célébraient déjà.
+
+Il monta dans la voiture. Zara s'installa au volant. Elle démarra sans un mot. Il regarda par la vitre les rues défiler : des lumières, des silhouettes, des rues qu'il connaissait et qui ne lui appartenaient plus.
+
+Il ne se souvenait pas du trajet. Il ne se souvenait pas d'être sorti de la voiture. Il se souvenait de la porte qui s'ouvrait, de la silhouette de sa mère dans l'encadrement, de son visage qui ne disait rien.
+
+
+Il entra.
+
+---
 
 Les trois premiers jours, sa mère ne posa aucune question.
 
-Elle le fit entrer sans rien dire. Ferma le verrou. Tira les rideaux. Lui montra la chambre d'amis — un lit étroit avec un drap blanc, une armoire vide, une fenêtre qui donnait sur le jardin du voisin.
+Elle le fit entrer sans rien dire. Ferma le verrou. Tira les rideaux. Lui montra la chambre d'amis : un lit étroit avec un drap blanc, une armoire vide, une fenêtre qui donnait sur le jardin du voisin.
 
 « Dors », dit-elle.
 
@@ -22,7 +53,7 @@ Il mangea. Le bol était en céramique bleue, une fissure sur le bord fine comme
 
 « Je sais. »
 
-Elle lui prit la main. Ses doigts étaient rugueux, les articulations gonflées — la terre, les outils, des années de jardin.
+Elle lui prit la main. Ses doigts étaient rugueux, les articulations gonflées : la terre, les outils, des années de jardin.
 
 « Tu veux me parler ? »
 
@@ -36,17 +67,17 @@ Elle hocha la tête. Se leva. Prit le bol vide. À la porte, elle s'arrêta.
 
 « Tu es chez toi. Rien d'autre ne compte. »
 
-Elle ferma la porte doucement. Il resta allongé. Les bruits de l'appartement lui parvenaient par à-coups — le robinet qui coulait dans la cuisine, les pas de sa mère sur le carrelage, la télévision à voix basse, des informations étouffées, des mots qu'il ne voulait pas entendre. Il regarda le plafond. Ferma les yeux. Dormit.
+Elle ferma la porte doucement. Il resta allongé. Les bruits de l'appartement lui parvenaient par à-coups : le robinet qui coulait dans la cuisine, les pas de sa mère sur le carrelage, la télévision à voix basse, des informations étouffées, des mots qu'il ne voulait pas entendre. Il regarda le plafond. Ferma les yeux. Dormit.
 
 ---
 
 Le troisième jour, le soleil le réveilla. La lumière passait entre les rideaux, une lame jaune qui coupait la pièce en deux.
 
-Il se leva, alla dans la salle de bain. Dans le miroir, un homme aux yeux cernés et aux joues creuses le regardait — une barbe de trois jours, un air de son père. Il se lava le visage lentement, les mains appuyées sur le lavabo.
+Il se leva, alla dans la salle de bain. Dans le miroir, un homme aux yeux cernés et aux joues creuses le regardait : une barbe de trois jours, un air de son père. Il se lava le visage lentement, les mains appuyées sur le lavabo.
 
 Sa mère l'attendait dans la cuisine. Du café. Du pain. Du beurre. De la confiture. Il s'assit. Elle lui tendit une tasse. Le café était chaud, amer. Il but.
 
-Il ne savait pas quand quelqu'un l'avait regardé comme ça — comme s'il était simplement un fils, pas un symbole, pas une arme, pas un nom sur une liste.
+Il ne savait pas quand quelqu'un l'avait regardé comme ça : comme s'il était simplement un fils, pas un symbole, pas une arme, pas un nom sur une liste.
 
 La sonnette retentit à dix heures.
 
@@ -56,7 +87,7 @@ La sonnette retentit à dix heures.
 
 La voix était féminine. Fatiguée. Familière.
 
-Sa mère ouvrit. Zara se tenait sur le seuil — le même manteau, mais taché, les cheveux en bataille, les yeux rouges. Elle n'avait pas dormi.
+Sa mère ouvrit. Zara se tenait sur le seuil : le même manteau, mais taché, les cheveux en bataille, les yeux rouges. Elle n'avait pas dormi.
 
 « Les autres ? » demanda Gabriel.
 
@@ -68,7 +99,7 @@ Elle s'arrêta.
 
 « Solène est morte. »
 
-Le silence tomba. Gabriel regarda ses mains. Il pensa à ses yeux noirs, à sa manière de parler vite, comme si les mots lui brûlaient la bouche. À la dernière fois qu'il l'avait vue — dans le bus, avant le piège.
+Le silence tomba. Gabriel regarda ses mains. Il pensa à ses yeux noirs, à sa manière de parler vite, comme si les mots lui brûlaient la bouche. À la dernière fois qu'il l'avait vue : dans le bus, avant le piège.
 
 « Avant le piège, elle m'a parlé d'un virus. Un programme capable de détruire les modèles du Diléviathan. »
 
@@ -96,7 +127,7 @@ Elle hésita.
 
 « Le code est magnifique. »
 
-Gabriel prit la clé. Elle était chaude dans sa main — de la chaleur du corps de Zara, de la chaleur de Solène peut-être, avant la fin.
+Gabriel prit la clé. Elle était chaude dans sa main : de la chaleur du corps de Zara, de la chaleur de Solène peut-être, avant la fin.
 
 « Comment on le déploie ? »
 
@@ -136,7 +167,7 @@ Elle posa ses mains rugueuses et chaudes sur ses épaules.
 
 « Tu es mon fils, et je ne veux pas que tu partes. Mais tu vas partir quand même. »
 
-Elle le serra contre lui. Il sentit son cœur battre — lent, régulier, comme le bruit des presses autrefois.
+Elle le serra contre lui. Il sentit son cœur battre : lent, régulier, comme le bruit des presses autrefois.
 
 « Reviens », dit-elle.
 

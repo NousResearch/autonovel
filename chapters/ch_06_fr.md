@@ -1,5 +1,5 @@
 # Chapitre 6 : Le Bouton
-
+*Mai, J-28, un mois avant l'élection*
 Les trois premiers jours, Gabriel ne fit rien.
 
 Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Le matin, il restait allongé à écouter les oiseaux, le vent dans les arbres, le silence qui revenait entre chaque bruit.
@@ -24,7 +24,6 @@ Au tabac, un vieux comptoir en formica, des paquets alignés derrière la vitrin
 
 Gabriel prit un paquet de Gauloises. Le posa sur le comptoir.
 
-— Ça fera huit cinquante.
 
 Il sortit un billet. La télévision changea d'image.
 
@@ -38,7 +37,6 @@ Le journaliste parlait, la bouche remuait.
 
 Le patron du tabac leva les yeux. Regarda Gabriel. Regarda l'écran. Regarda Gabriel à nouveau.
 
-— C'est toi, dit-il.
 
 Ce n'était pas une question.
 
@@ -56,39 +54,25 @@ Il rappela Marianne.
 
 Elle décrocha à la première sonnerie.
 
-— Où es-tu, bordel ?
 
 Sa voix était tendue, fatiguée.
 
-— Dans l'Ardèche.
 
-— Gabriel, écoute-moi. Ils disent que t'as abandonné. Que t'as démissionné. Que t'as fait une dépression. Ils ont publié une lettre de démission depuis ta boîte mail officielle.
 
-— Je n'ai rien publié.
 
-— Je sais. Mais c'est fait. Ton mot de passe ne marche plus. Twitter a disparu. Le site de campagne redirige vers une page qui dit merci et au revoir.
 
 Il ferma les yeux. La chaleur dans la voiture devenait étouffante.
 
-— Marianne.
 
-— Quoi ?
 
-— Je ne sais pas quoi faire.
 
-— Tu reviens. Tu convoques une conférence de presse. Tu dis que c'était une erreur, un piratage, n'importe quoi. Tu te bats.
 
-— Et après ?
 
-— Après, on verra.
 
 Il regarda à travers le pare-brise. La rue vide. Le chat couché sur le trottoir, dans une tache de soleil.
 
-— Marianne. Est-ce que tu as déjà eu l'impression que tout était décidé d'avance ?
 
-— Quoi ?
 
-— Que les règles du jeu étaient truquées. Que tu pouvais jouer aussi bien que tu voulais, mais que la partie était déjà finie avant que tu commences.
 
 Il raccrocha.
 
@@ -120,11 +104,9 @@ La portière coulissa.
 
 Une jeune femme en descendit. Elle avait les cheveux courts, un visage qui ne disait rien, des yeux qui regardaient sans ciller. Elle portait un jean et un sweat gris, des baskets usées.
 
-— Montez, dit-elle. Laissez votre téléphone dans la voiture.
 
 Gabriel la regarda.
 
-— Qui êtes-vous ?
 
 Il regarda la camionnette. Les vitres teintées. La plaque d'immatriculation du Gard.
 
@@ -142,7 +124,6 @@ La jeune femme descendit. Gabriel la suivit.
 
 Elle sortit une lampe torche. Le faisceau éclaira un escalier métallique qui descendait.
 
-— Attention aux marches. Elles sont branlantes.
 
 Il descendit. Ses pieds trouvèrent le métal, le vide, le métal à nouveau. L'obscurité l'engloutit.
 
@@ -164,7 +145,6 @@ Une femme plus âgée, la cinquantaine, les cheveux gris coupés court, des main
 
 La jeune femme le suivit dans la pièce. Referma la porte blindée.
 
-— Asseyez-vous, dit-elle.
 
 Gabriel s'assit.
 
@@ -172,27 +152,18 @@ Les quatre personnes le regardèrent. L'homme au sweat à capuche leva les yeux 
 
 Étienne parla le premier.
 
-— Tu as appuyé sur le bouton.
 
-— Oui.
 
-— Tu sais ce que ça signifie ?
 
-— Non.
 
-— Ça signifie que tu es des nôtres, maintenant. Que tu as choisi.
 
-— Je n'ai pas choisi. J'ai appuyé sur un bouton.
 
-— C'est la même chose.
 
 Gabriel regarda Étienne. Le vieil homme avait les yeux rouges, la peau grise.
 
-— Qu'est-ce que c'est que tout ça ? demanda Gabriel.
 
 La jeune femme s'assit à côté de lui. Elle posa ses mains à plat sur la table.
 
-— Bienvenue dans l'Archipel, dit-elle. On n'a pas beaucoup de temps.
 
 ---
 
@@ -202,35 +173,24 @@ L'homme au sweat à capuche s'appelait Malik. Ingénieur réseau. Il avait trava
 
 La femme au stylo s'appelait Solène. Philosophe. Elle écrivait des textes que personne ne lisait, des manifestes que personne ne publiait. Elle les montra à Gabriel : des feuilles A4 couvertes d'une écriture serrée, des phrases barrées, des notes dans les marges.
 
-— C'est nous, dit Zara. C'est tout ce qu'il reste.
 
 Gabriel regarda autour de lui. Les murs nus, les lampes à batterie, le tableau blanc couvert de schémas.
 
-— Vous êtes combien ?
 
-— C'est une question dangereuse, dit Solène.
 
-— Je veux dire — combien de personnes, combien de cellules, combien de vous ?
 
 Zara et Étienne échangèrent un regard.
 
-— Assez, dit Étienne. Pas assez.
 
-— Pour quoi faire ?
 
-— Pour ce que tu as vu, Gabriel. Pour ce que tu sais. Pour Diléviathan.
 
 Le nom tomba dans le silence. Personne ne broncha.
 
-— On ne peut pas le combattre de l'intérieur, continua Étienne. Tu l'as compris. Tu as essayé. Tu as perdu. Ils t'ont effacé en trois jours. Tu n'existes plus.
 
-— Je sais.
 
-— Tu ne sais pas tout.
 
 Étienne se leva. Il marcha jusqu'au tableau blanc. Prit un feutre.
 
-— Zara, montre-lui.
 
 Zara ouvrit un ordinateur portable. Brancha un câble sur un boîtier posé par terre. L'écran s'alluma.
 
@@ -238,123 +198,85 @@ Gabriel vit son visage.
 
 Pas la photographie de la télévision. Une image en direct, granuleuse, filmée par une caméra de surveillance. Il était dans une rue, il portait les mêmes vêtements, il marchait vers une voiture.
 
-— C'était il y a vingt minutes, dit Zara. Caméra municipale, à l'entrée de la nationale. Vous avez été identifié, tracé, classé. Vous êtes dans le système.
 
 Gabriel regarda l'écran. Il se vit entrer dans la camionnette, la portière se refermer, le véhicule disparaître.
 
-— On a une heure, dit Zara. Après, ils sauront où on est. Peut-être moins.
 
-— Qui ça, « ils » ?
 
 Zara ne répondit pas. Elle tapota sur le clavier. L'écran changea.
 
 Gabriel vit une carte. La France. Des points lumineux partout, des lignes qui les reliaient, des flux de données qui traversaient le pays comme des artères.
 
-— C'est Diléviathan, dit Zara. Pas le nom qu'ils lui donnent, mais c'est celui qu'on utilise. C'est le réseau. Tous les capteurs, toutes les caméras, toutes les bases de données, tous les algorithmes. C'est une machine qui ne dort jamais.
 
-— Je sais ce que c'est.
 
-— Non. Tu sais ce qu'on t'a dit. Ce n'est pas pareil.
 
 Elle zooma sur un point. Sa maison à Paris. Des lignes partaient du bâtiment, rejoignaient d'autres lignes, formaient un réseau qui s'étendait sur tout le quartier, toute la ville, tout le pays.
 
-— Regarde, dit-elle. Tes appels téléphoniques. Tes transactions bancaires. Tes emails. Tes déplacements. Tes données médicales. Les livres que tu as achetés. Les sites que tu as visités. La durée de tes douches, traquée par ton compteur d'eau connecté.
 
 Elle fit défiler.
 
 Gabriel vit des dates. Des heures. Des lieux. Des numéros. Des noms.
 
-— Tu n'as pas de vie privée, dit Zara. Pas parce que quelqu'un te surveille. Parce qu'il n'y a plus d'endroit qui ne soit pas un capteur.
 
 Elle marqua une pause.
 
-— Et on n'a même pas commencé à parler de ce qu'ils font avec les données.
 
 Gabriel regarda l'écran. Il vit sa vie réduite à des points, des lignes, des flux.
 
-— Pourquoi vous me montrez ça ?
 
-— Parce que tu dois comprendre ce que tu as choisi, dit Étienne.
 
-— Je n'ai rien choisi.
 
-— Tu as appuyé sur le bouton. C'est la même chose.
 
 Gabriel se leva. Il fit face au vieil homme.
 
-— Vous m'avez tendu un piège. Vous saviez ce qui allait arriver. Vous saviez qu'ils me sortiraient du jeu. Vous avez attendu que je tombe.
 
 Étienne ne cilla pas.
 
-— Oui.
 
-— Pourquoi ?
 
-— Parce que c'était la seule façon de te faire voir la vérité.
 
-— Quelle vérité ?
 
-— Que tu n'as jamais eu le choix, Gabriel. Que tu as toujours été dans la machine. Que tu as toujours été un rouage. Tu croyais jouer le jeu. Tu croyais être à l'intérieur, influencer les choses. Mais ils te laissaient jouer. Ils te laissaient croire. Parce que tu ne faisais pas de vagues, tu ne dérangeais rien, tu étais utile.
 
-— Je les dérangeais. Ils ont piraté ma campagne.
 
-— Non. Ils t'ont aidé.
 
 Gabriel cligna des yeux.
 
-— Quoi ?
 
-— Tu crois que ta campagne, toute seule, sans appui, sans réseau, sans financement, aurait pu arriver jusqu'aux primaires ? Tu crois que c'est le hasard qui t'a mis sous les projecteurs ?
 
-— Je...
 
-— Ils t'ont choisi, Gabriel. Parce que tu étais parfait. Un candidat propre, sans passé, sans histoires, sans attaches. Quelqu'un qu'ils pouvaient présenter comme une alternative, pour donner l'impression que le système était ouvert. Pour montrer que n'importe qui pouvait y arriver. Pour que les gens continuent de croire.
 
 Gabriel resta immobile. Les mots tombaient, lourds.
 
-— Tu n'as jamais été une menace, continua Étienne. Tu étais un décor. Une preuve que la démocratie fonctionnait. Et quand tu as commencé à poser les mauvaises questions, ils t'ont retiré. Comme on retire un pion.
 
 Le silence tomba.
 
 Zara regardait l'écran. Malik tapait sur son clavier. Solène faisait tourner son stylo.
 
-— Pourquoi vous me dites ça ? demanda Gabriel.
 
-— Parce que tu dois savoir ce que tu combats, dit Étienne. Et parce que tu n'as plus de maison où retourner.
 
 Il tendit le bras vers l'écran.
 
-— Tu es mort, Gabriel. Politiquement, médiatiquement, numériquement. Ils ont effacé ta candidature, tes comptes, ton site, ton nom. Si tu sors d'ici, si tu retournes dans le monde, tu n'es plus personne. Tu es le type qui a fait une dépression et qui a disparu.
 
 Il marqua une pause.
 
-— À moins que tu choisisses de rester.
 
 Gabriel regarda les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
 
 Il regarda Étienne.
 
-— Rester où ?
 
-— Ici, dit le vieil homme. Avec nous. Dans l'Archipel.
 
-— Pour faire quoi ?
 
-— Pour combattre.
 
-— Combattre qui ?
 
 Étienne le regarda longtemps.
 
-— Tout le monde, dit-il. Et personne.
 
 Zara se leva. Elle s'approcha du tableau blanc. Prit un feutre.
 
-— On va te montrer quelque chose, dit-elle. Quelque chose que personne ne sait. Quelque chose qui va changer ta façon de voir le monde.
 
 Elle traça une ligne au tableau.
 
-— Et après, tu choisiras.
 
 Gabriel regarda la ligne blanche sur le tableau noir.
 
@@ -364,4 +286,4 @@ Il pensa à la machine qui savait tout.
 
 Il pensa au bouton qu'il avait pressé.
 
-— Montrez-moi, dit-il.
+: Montrez-moi, dit-il.

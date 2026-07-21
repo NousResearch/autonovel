@@ -1,16 +1,12 @@
 # Chapitre 23 : La Cage
+*Juin, J+4, quatre jours après l'élection*
 
-— Enlevez vos vêtements.
-
-— Tournez-vous.
 
 Il tourna. Les murs étaient blancs. Une caméra dans le coin, le voyant rouge allumé.
 
-— Vous pouvez vous rhabiller.
 
 Le garde lui tendit un paquet. Pantalon gris, t-shirt gris, chaussures en toile.
 
-— Suivez-moi.
 
 Il compta les portes. Douze. Treize. Quatorze. Chacune avait un numéro, un judas, une fente pour les repas. La quinzième.
 
@@ -18,9 +14,7 @@ Le garde ouvrit. Referma.
 
 Un lit, des toilettes, un lavabo. Et un écran.
 
-— Et l'écran ?
 
-— Vous regardez ce qu'on vous montre.
 
 La serrure claqua.
 
@@ -34,7 +28,7 @@ L'écran s'alluma.
 
 Gabriel regarda les points rouges sur la carte. Des rues, des quartiers, des endroits où la machine ne voyait plus.
 
-*« Les recommandations publicitaires sont devenues aléatoires. Les utilisateurs signalent des suggestions absurdes — des publicités pour des restaurants fermés, des vêtements de bébé pour des couples sans enfant. »*
+*« Les recommandations publicitaires sont devenues aléatoires. Les utilisateurs signalent des suggestions absurdes : des publicités pour des restaurants fermés, des vêtements de bébé pour des couples sans enfant. »*
 
 *« En parallèle, une vidéo circule sur les réseaux sociaux. Elle a été vue plus de deux millions de fois en vingt-quatre heures. »*
 
@@ -78,105 +72,70 @@ La porte s'ouvrit.
 
 Kenza entra dans la cellule. La porte se referma. Ils restèrent debout, face à face, dans l'espace étroit entre le lit et le mur.
 
-— Tu es là, dit-il.
 
-— Je suis là.
 
-— Comment ?
 
-— Ils m'ont relâchée.
 
 Elle leva les mains. Des marques rouges aux poignets, là où les menottes avaient serré.
 
-— Le système s'est effondré, dit-elle. Ils ont dû revoir tous les cas de détention.
 
 Sa voix s'arrêta. Elle baissa les yeux.
 
-— Ils ne savaient plus qui était dangereux. Alors ils ont laissé partir ceux qui n'avaient pas de dossier solide.
 
-— Et toi ?
 
-— Moi non plus. Juste des soupçons. Des anomalies de comportement. Rien de concret.
 
 Elle s'assit sur le bord du lit. Il s'assit à côté d'elle. Leurs épaules se touchaient. Il sentait la chaleur de son corps à travers le tissu gris.
 
-— Tu as réussi.
 
-— Pour sept jours.
 
-— Personne n'avait jamais fait ça avant.
 
 Il regarda ses mains. Les jointures blanches. Il les serra l'une contre l'autre.
 
-— Et l'Archipel ?
 
 Elle hésita.
 
-— L'Archipel est plus petit qu'avant. Certains ont eu peur. Ils sont partis. Mais d'autres sont restés. Et d'autres encore ont rejoint.
 
-— Rejoint ?
 
-— Des gens qui ont vu la vidéo. Des étudiants, des professeurs, des journalistes, des informaticiens. Ils préparent déjà la suite.
 
-— La suite ?
 
-— On ne peut pas arrêter après ça. Les gens ont vu ce qui était possible. Ils ne l'oublieront pas.
 
 Elle posa sa main sur la sienne. Ses doigts étaient chauds.
 
-— Tu crois vraiment que ça peut changer quelque chose ? demanda-t-il.
 
-— Je crois que ça a déjà changé.
 
-— Pour combien de temps ?
 
 Elle ne répondit pas tout de suite. La ventilation bourdonnait dans le silence.
 
-— Je ne sais pas, dit-elle. C'est la première réponse honnête qu'elle lui avait donnée depuis qu'elle était entrée.
 
 Elle se leva. Elle fit le tour de la cellule. Ses doigts effleurèrent le mur, le lavabo, l'écran.
 
-— Tu es dans une cage, dit-elle. Mais ce n'est pas toi qui es enfermé. C'est eux.
 
-— Eux ?
 
-— Eux, qui ont besoin de murs pour se sentir en sécurité. Eux, qui ont besoin de caméras pour savoir qui ils sont.
 
 Elle se retourna vers lui.
 
-— Toi, tu sais qui tu es.
 
 Il resta silencieux.
 
 Elle s'approcha. Elle posa ses mains sur ses épaules.
 
-— Tu as fait ce que tu devais faire. Maintenant, repose-toi.
 
-— Je ne peux pas.
 
-— Si.
 
 Elle le serra contre elle. Il sentit ses bras autour de lui. La chaleur de son corps. Le battement de son cœur contre le sien.
 
-— Merci, murmura-t-elle.
 
-— De quoi ?
 
-— D'avoir fait ce que personne d'autre n'aurait fait.
 
 Elle le relâcha. Elle recula d'un pas.
 
 Le garde ouvrit la porte.
 
-— Le temps de visite est écoulé.
 
 Elle regarda Gabriel.
 
-— On se reverra.
 
-— Oui.
 
-— Je compte sur toi.
 
 Elle sortit. La porte se referma. La serrure claqua.
 
@@ -188,7 +147,6 @@ Il s'assit sur le lit. Il regarda l'écran. La journaliste parlait encore. Des i
 
 Il se leva. Il s'approcha de l'écran. Il posa sa main sur la vitre froide.
 
-*Je suis là*, pensa-t-il. *Je suis dans une cage. Mais je suis là.*
 
 Il recula. Il s'assit par terre, le dos contre le mur. Il regarda l'écran qui brillait dans l'obscurité.
 
