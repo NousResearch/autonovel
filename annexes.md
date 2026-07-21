@@ -9,26 +9,26 @@ Classés par ordre d'apparition.
 ### 1. Gabriel Moreau
 **Première apparition :** Chapitre 1 (J-63)
 **Rôle :** Protagoniste, candidat aux élections législatives
-**Arc :** Député de terrain sincère mais naïf, Gabriel découvre que le système politique est contrôlé par VIVRE, un conglomérat technologique. Il passe de la croyance dans le jeu démocratique à la résistance active, puis à l'emprisonnement. Son arc est une descente de l'illusion à la lucidité, de la parole au silence, de l'espoir à la certitude que les mots sont la seule arme qui reste.
+**Arc :** Député de terrain sincère mais naïf, Gabriel découvre que le système politique est contrôlé par VIVRE, un conglomérat technologique. Sa trajectoire le mène de la croyance dans le jeu démocratique à une remise en question radicale. Son arc est une descente de l'illusion à la lucidité, de la parole au doute, de l'espoir à la certitude que les mots sont la seule arme qui reste.
 **Symbolique :** L'homme ordinaire confronté à un système totalitaire. Son prénom évoque l'archange messager.
 
 ### 2. Marianne
 **Première apparition :** Chapitre 1 (J-63)
 **Rôle :** Directrice de campagne de Gabriel
-**Arc :** D'abord cantonnée à la communication et aux écrans, elle devient la gardienne des preuves après la chute. Au parloir (Ch23), elle annonce à Gabriel qu'elle continue le combat, assurant la transmission de la mémoire.
+**Arc :** D'abord cantonnée à la communication et aux écrans, elle découvre le prix de l'engagement quand la campagne bascule. Son rôle évolue de la gestion d'image à la protection de la mémoire du mouvement. Elle incarne la loyauté discrète.
 **Symbolique :** La mémoire du mouvement. Celle qui documente quand les autres agissent.
 
 ### 3. Élisabeth Vernet
 **Première apparition :** Chapitre 1 (mention dans le discours)
-**Rôle :** Candidate du Rassemblement National, adossée à VIVRE
-**Arc :** Antagoniste politique de Gabriel. Elle gagne l'élection (Ch19) par une vague bleue. Elle est le visage acceptable du système.
+**Rôle :** Candidate adossée à VIVRE
+**Arc :** Antagoniste politique de Gabriel. Portée par un parti conservateur et les algorithmes de VIVRE, elle est le visage acceptable du système. Son sourire et ses affiches la précèdent, mais sa nature réelle se dévoile à mesure que Gabriel s'enfonce dans la mécanique invisible du pouvoir.
 **Symbolique :** Le leurre démocratique. L'opposition de façade.
 
 ### 4. La mère de Gabriel
 **Première apparition :** Chapitre 1 (mention)
-**Rôle :** Figure maternelle, refuge après l'élection
-**Arc :** Elle ne joue pas un rôle politique mais affectif. Sa cuisine, son salon, ses mains rugueuses de jardinage sont le dernier recours de Gabriel quand tout s'effondre (Ch19).
-**Symbolique :** L'avant-VIVRE, le monde d'avant la machine.
+**Rôle :** Figure maternelle
+**Arc :** Présence discrète et affectueuse, elle est l'avant-VIVRE, le monde d'avant la machine. Sa cuisine, ses mains rugueuses de jardinage, son appartement de Nice sont l'ultime refuge.
+**Symbolique :** Le monde d'avant. La mémoire vivante.
 
 ### 5. Delaunay
 **Première apparition :** Chapitre 3 (J-55)
@@ -45,25 +45,25 @@ Classés par ordre d'apparition.
 ### 7. Kenza
 **Première apparition :** Chapitre 6 (J-28)
 **Rôle :** Analyste de données, membre de l'Archipel
-**Arc :** D'abord silencieuse en réunion, elle prend la parole quand elle découvre le fichier « Opération Crépuscule ». Elle est arrêtée (Ch13) parce qu'elle a cherché, parce qu'elle a trouvé. En prison (Ch14-23), elle résiste par la mémoire et le calcul mental.
+**Arc :** D'abord silencieuse en réunion, elle prend la parole quand elle découvre l'existence du fichier « Opération Crépuscule ». Elle cherche, elle trouve, elle paie le prix de savoir. En captivité, elle résiste par la mémoire et le calcul mental, refusant de laisser la machine effacer ce qu'elle a vu.
 **Symbolique :** La chercheuse de vérité. Le prix de savoir.
 
 ### 8. Solène
 **Première apparition :** Chapitre 6 (J-28)
-**Rôle :** Théoricienne de l'Archipel, créatrice du virus V-7
-**Arc :** Figure discrète mais décisive, elle écrit les manifestes de la souveraineté cognitive, lance le broadcast pirate (Ch13), et construit le virus qui paralyse VIVRE. Sa mort est un martyre assumé — elle savait le prix. Son héritage (le virus, les idées) porte le climax du roman.
-**Symbolique :** L'idéologue martyre. La passeuse d'armes.
+**Rôle :** Théoricienne de l'Archipel
+**Arc :** Figure discrète mais décisive. Elle écrit les manifestes de la souveraineté cognitive, lance un broadcast pirate, et conçoit une arme contre le Diléviathan. Elle sait le prix de l'engagement et le paie sans faiblir. Son héritage porte le mouvement après elle.
+**Symbolique :** L'idéologue. La passeuse d'armes.
 
 ### 9. Zara
 **Première apparition :** Chapitre 6 (J-28)
-**Rôle :** Assistante de Gabriel, membre de l'Archipel
-**Arc :** Ancienne de Capgemini, elle a démissionné après avoir découvert un algorithme de notation discriminant. Elle conduit Gabriel, organise la résistance, préserve le virus après la mort de Solène. Dans le final (Ch24), elle ouvre le dossier bleu et commence à écrire.
+**Rôle :** Ancienne consultante Capgemini, membre de l'Archipel
+**Arc :** Elle a démissionné après avoir découvert un algorithme de notation discriminant. Elle conduit Gabriel au cœur de la résistance, organise, protège, et devient le relais entre ceux qui tombent et ceux qui continuent. Son arc est celui de la transmission : de la colère à l'action, de l'action à l'écriture.
 **Symbolique :** La main qui agit. La transmission.
 
 ### 10. Malik
 **Première apparition :** Chapitre 7 (J-28)
 **Rôle :** Hacker, technicien de l'Archipel
-**Arc :** Jeune homme barbu, expert en systèmes. Il traque les données, craque les serveurs. Capturé par VIVRE pendant l'opération (Acte II), son sort reste incertain.
+**Arc :** Jeune homme barbu, expert en systèmes. Il traque les données et craque les serveurs avec une précision d'orfèvre. Sa loyauté dépasse la compétence technique — il reste quand les autres partent.
 **Symbolique :** La compétence technique. Le soldat de l'ombre.
 
 ### 11. Fatima
