@@ -1,8 +1,5 @@
 # Chapitre 18 : La nuit noire
-*Juin, J-1, veille de l'élection*
-> **Note de l'auteur.** La « nuit noire de l'âme » est un concept issu de la mystique chrétienne, popularisé par saint Jean de la Croix dans son poème *La Nuit obscure*. Il décrit le moment où le croyant, dépouillé de tout soutien extérieur et intérieur, fait l'expérience d'un vide absolu : et c'est dans ce vide que peut naître une foi qui ne dépend plus de rien.
-
----
+*Juin, J-1, veille de l'élection*[^1]
 
 La pluie cessa vers minuit.
 
@@ -11,6 +8,8 @@ Gabriel ne s'en rendit pas compte tout de suite. Il marchait depuis une heure, p
 Il traversa la place Bellecour. Les lampadaires jetaient des cercles de lumière jaune sur le gravier mouillé. Personne. La ville était une scène vide après la fin du spectacle.
 
 Il regarda ses mains. Elles tremblaient.
+
+Une voiture noire passa au bout de la place, lentement. Phares éteints. Elle tourna avant d'arriver à sa hauteur. Il n'y avait pas de raison de s'arrêter. Il ne s'arrêta pas.
 
 ---
 
@@ -145,3 +144,5 @@ Gabriel regarda ses mains. Elles ne tremblaient plus.
 Il se tourna vers les portes. Le jour se levait, gris et doux, comme une promesse qu'il n'osait pas encore croire.
 
 Il attendit.
+
+[^1]: **Note de l'auteur.** La « nuit noire de l'âme » est un concept de saint Jean de la Croix. Il décrit le moment où le croyant, dépouillé de tout soutien, fait l'expérience d'un vide absolu : et c'est dans ce vide que peut naître une foi qui ne dépend plus de rien.

@@ -127,12 +127,18 @@ Dehors, la rue était calme. Le soleil se levait. La lumière était douce. L'ai
 
 Il mordit dans le croissant. Le beurre fondait sur sa langue, la croûte craquait. Il mâcha lentement, debout sur le trottoir, regardant la rue s'éveiller.
 
+Une camionnette blanche était garée en face, moteur éteint. Il ne l'avait pas vue arriver. Elle n'avait pas de marque, pas d'enseigne, juste un pare-brise teinté où le soleil du matin se brisait en éclats.
+
+Il ne bougea pas. Il finit son croissant. La camionnette ne bougea pas non plus.
+
+Il rentra dans la boulangerie. Derrière la vitre, il regarda la camionnette. Elle démarra. Disparut au bout de la rue.
+
+Il but un verre d'eau au robinet de l'arrière-boutique. Il avait les mains qui tremblaient. Il les regarda trembler.
+
 Une femme passait avec un chien. Un livreur chargeait des caisses dans une camionnette. Un vieil homme ouvrait la porte de son café.
 
 La vie ordinaire.
 
 La vie sans surveillance.
-
-Il finit le croissant. Froissa le sachet. Le jeta dans une poubelle.
 
 Il se mit à marcher. La rue était longue, les arbres verts. Il ne savait pas où il allait, mais il marchait.

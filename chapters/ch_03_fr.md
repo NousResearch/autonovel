@@ -1,6 +1,6 @@
 # Chapitre 3 : La Cathédrale de Verre
 *Avril, J-55, deux mois avant l'élection*
-Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le métal chaud et le passage des corps. Il monta l'escalier mécanique, cligna des yeux dans la lumière du jour, et la tour était là : quarante étages de verre miroir, si propre qu'elle semblait absorber le ciel plutôt que le refléter.
+Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le métal chaud et le passage des corps. Dans le RER, il avait repéré un homme qui lisait le même journal depuis Saint-Étienne, les pages jamais tournées. Il n'était pas sûr. Il n'était jamais sûr. Il monta l'escalier mécanique, cligna des yeux dans la lumière du jour, et la tour était là : quarante étages de verre miroir, si propre qu'elle semblait absorber le ciel plutôt que le refléter.
 
 La porte vitrée s'ouvrit sans qu'il la touche.
 
