@@ -39,78 +39,11 @@ Le nom resta suspendu. Malik.
 
 ---
 
-Les autres arrivèrent à l'aube. Étienne entra le premier, les épaules rentrées, les yeux rouges. Il portait un sac de sport et un talkie-walkie mort. Derrière lui, Solène, les mains tachées de cambouis. Et deux autres : un homme âgé avec une barbe grise, une femme plus jeune qui portait un bébé dans un porte-bébé.
 
-Le bébé pleurait. Un son aigu, régulier.
+Les autres arrivèrent à l'aube. Étienne entra le premier, les épaules rentrées, les yeux rouges. Il portait un sac de sport et un talkie-walkie mort. Derrière lui, Solène, les mains tachées de cambouis. Et deux autres.
 
-Étienne s'assit à la table. Il posa le talkie-walkie devant lui.
+Étienne s'assit à la table. Il posa le talkie-walkie devant lui. Les discussions commencèrent dans le brouillard de la fatigue. Gabriel n'écoutait pas. Il regardait la poussière danser dans les rayons de lumière. Le souvenir de la tour lui serra la gorge. Malik qui était resté. Sa voix résonnait encore : *Vous partez. Je reste.*
 
-
-
-
-Solène s'accroupit près de la cheminée. Elle frotta ses mains l'une contre l'autre, souffla dedans.
-
-
-
-Gabriel attendit. Personne ne parla.
-
-
-Étienne le regarda. Ses yeux étaient vides.
-
-
-
-
-
-
-
-Elle désigna la pièce d'un geste. La poussière, les planches gondolées, et le bébé qui pleurait.
-
-Leurs voix montaient, se croisaient, se heurtaient.
-
-
-
-
-
-
-
-
-
-Étienne n'intervenait pas. Il regardait le talkie-walkie mort. Il le tournait entre ses doigts.
-
-
-Il se leva. Il sortit. La porte claqua dans son dos.
-
-Solène et Zara se disputaient encore. Gabriel regardait la poussière danser dans les rayons de lumière. Le souvenir de la tour lui serra la gorge. Malik qui était resté. Sa voix résonnait encore : *Vous partez. Je reste.*
-
-Son nom lui revint comme un goût amer. Sa campagne, les meetings, les interviews, les affiches : son sourire confiant lui sembla soudain un masque. Il avait cru que ça comptait. Maintenant le froid du sol traversait son pantalon, dans une ferme abandonnée, à écouter des gens se disputer.
-
-Il avait pris leur couverture. Il avait attiré l'attention. Et pendant ce temps, les caméras l'avaient filmé, les algorithmes l'avaient tracé, les agents l'avaient suivi.
-
-Et maintenant Malik était dans une cellule quelque part, et sa mère à Nice recevait peut-être déjà un appel.
-
-Gabriel regarda ses mains. Elles tremblaient.
-
----
-
-Il trouva Étienne dehors, assis sur un muret.
-
-
-Étienne ne répondit pas tout de suite. Il écrasa sa cigarette contre la pierre.
-
-
-
-Étienne rit. Un rire sec, sans joie.
-
-
-Gabriel resta silencieux.
-
-
-Il se leva. Il regarda Gabriel.
-
-
-Il rentra dans la ferme. La porte se referma lourdement derrière lui.
-
-Gabriel resta assis sur le muret. Il voulut le rappeler, lui demander ce que ça voulait dire : arrêter de penser comme un candidat. Mais les mots restèrent bloqués dans sa gorge. Le ciel prit une couleur cuivrée, puis noire. Il regarda les étoiles. Il n'avait pas vu les étoiles depuis longtemps. À Paris, elles étaient noyées dans la pollution lumineuse. Ici, elles étaient partout. Des milliers.
 
 Son grand-père avait une presse à imprimer dans son garage. Une vieille Presse à plat, un monstre de fer et d'huile. Gabriel se souvenait de ses mains : larges, les ongles noircis d'encre : qui guidaient les siennes, petites, sur les caractères de plomb. « Doucement, lui disait son grand-père. Chaque lettre a sa place. Si tu te trompes, le mot change de sens. » Il passait des heures à composer, un caractère après l'autre, dans le composteur. « Ce qui est imprimé, disait-il en appuyant sur le levier, personne ne peut l'effacer. » La presse claquait, un bruit sec et définitif. Gabriel avait neuf ans, il ne comprenait pas pourquoi son grand-père parlait d'effacer. Maintenant il comprenait. Rien de ce qu'il avait dit ou écrit, de ce qu'il avait été : rien ne s'effaçait. Et tout se retournait contre lui.
 

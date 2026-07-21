@@ -141,8 +141,6 @@ La vie ordinaire.
 
 La vie sans surveillance.
 
-Il se mit à marcher. La rue était longue, les arbres verts. Il ne savait pas où il allait, mais il marchait.
-
-Il marcha longtemps. La ville défilait sans qu'il la voie. Il traversa des rues qu'il ne connaissait pas, des places qu'il ne reconnaissait pas. Ses jambes avançaient toutes seules. Sa tête était vide. Pas de pensées. Pas de souvenirs. Juste le bruit de ses pas sur le bitume, le souffle de sa respiration, le poids de ses bras qui balançaient au rythme de son corps. Il marcha jusqu'à ce que le soleil soit haut et que la fatigue le rattrape.
+Il se mit à marcher. La rue était longue, les arbres verts. Il marcha longtemps, la tête vide, les jambes mécaniques. La ville défilait sans qu'il la voie.
 
 Il s'arrêta devant un square. S'assit sur un banc. Un pigeon picorait des miettes. Un enfant riait quelque part. La vie continuait. Il ne savait pas si c'était une consolation ou une insulte.
