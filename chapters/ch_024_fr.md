@@ -90,3 +90,11 @@ Et dedans, des mots.
 Il rouvrit les yeux. Regarda la fenêtre. Le ciel était gris. La même lumière qu'au premier jour.
 
 Il sourit.
+
+Dehors, quelque part dans une cave qui sentait le ciment et la poussière de plâtre, Zara rouvrit le dossier bleu. Elle avait les mains calmes. Elle tourna la première page.
+
+Elle avait promis à Solène qu'elle continuerait. Elle n'avait jamais promis que ce serait facile.
+
+Elle posa le stylo sur le papier.
+
+Et elle commença.
