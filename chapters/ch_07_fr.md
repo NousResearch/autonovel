@@ -39,6 +39,7 @@ La mâchoire de Gabriel se serra. Il avait couru entre deux réunions, la honte 
 
 L'écran montrait ses trajets. Sa maison. Son bureau. Le café du matin. La salle de sport. Le supermarché. Et la veille, de la gare de Valence à la colline.
 
+Il regarda les dates. Les horaires. Il y avait des appels dont il ne se souvenait pas, des arrêts qu'il ne se rappelait pas avoir faits. La machine en savait plus sur sa vie que lui-même. Ce n'était pas de la surveillance. C'était une lecture intégrale.
 
 Gabriel se leva. Ses doigts serrèrent le bord de la table.
 

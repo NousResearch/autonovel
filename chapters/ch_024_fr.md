@@ -98,3 +98,13 @@ Elle avait promis à Solène qu'elle continuerait. Elle n'avait jamais promis qu
 Elle posa le stylo sur le papier.
 
 Et elle commença.
+
+Dans sa cellule, Gabriel rouvrit les yeux. Le gardien passait dans le couloir, ses clés cliquetaient contre le métal. Le même bruit chaque heure. La même lumière au plafond. Le même cahier contre sa poitrine.
+
+Il regarda la fenêtre. Le ciel était gris. La même lumière qu'au premier jour.
+
+Mais les mots étaient écrits. Et ce qui est écrit, personne ne peut l'effacer.
+
+Il ferma les yeux.
+
+Il écouta les voix.
