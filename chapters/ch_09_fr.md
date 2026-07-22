@@ -1,5 +1,5 @@
 # Chapitre 9 : La fuite
-*Juin, J-18, trois semaines avant l'election*
+*Juin, J-18, trois semaines avant l'élection*
 
 Les néons du QG de campagne bourdonnaient comme des insectes fatigués.
 

@@ -251,7 +251,7 @@ Les portes s'ouvrirent sur l'atrium. Les publicités tournaient en boucle. La fe
 
 Gabriel traversa le hall. La porte vitrée s'ouvrit. Il sortit dans la lumière du jour.
 
-Il marcha jusqu'à la station de métro. Il descendit les escaliers. Il sortit son téléphone, l'approcha de la borne — le lecteur NFC cligna vert, le portillon s'ouvrit. Il monta sur le quai.
+Il marcha jusqu'à la station de métro. Il descendit les escaliers. Il sortit son téléphone, l'approcha de la borne : le lecteur NFC cligna vert, le portillon s'ouvrit. Il monta sur le quai.
 
 Le métro arriva. Il monta. Il s'assit. Les gens autour de lui regardaient leurs téléphones. Personne ne le regardait.
 

@@ -1,5 +1,5 @@
 # Chapitre 7 : L'Archipel
-*Mai, J-28, un mois avant l'election*
+*Mai, J-28, un mois avant l'élection*
 
 Zara prit une grande inspiration avant de parler.
 

@@ -1,5 +1,5 @@
 # Chapitre 2 : Sémaphore
-*Avril, J-60, deux mois avant l'election*
+*Avril, J-60, deux mois avant l'élection*
 
 L'entrepôt sentait le café brûlé et la poussière de chantier. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise de Lyon qui n'éclairait rien.
 
@@ -43,7 +43,7 @@ Marianne reposa le marqueur.
 
 Le téléphone de Gabriel vibra.
 
-Il baissa les yeux. Une notification. *Le Progrès* — alerte info.
+Il baissa les yeux. Une notification. *Le Progrès* : alerte info.
 
 *Scandale de corruption : la campagne Moreau prise en flagrant délit.*
 
@@ -57,7 +57,7 @@ La date. Le destinataire. Un nom qu'il ne connaissait pas. Une entreprise qu'il 
 
 Il lut les mots. *Suite à notre accord, veuillez trouver ci-joint la confirmation du versement de 150 000 euros. Comme convenu, ces fonds ne figureront pas dans les déclarations officielles.*
 
-Sa main se serra autour du téléphone. Les mots dansaient devant ses yeux. *150 000 euros.* *Fonds non déclarés.* Il eut l'impression que le sol s'ouvrait sous sa chaise — un vide dans la poitrine, le sang qui battait dans ses tempes.
+Sa main se serra autour du téléphone. Les mots dansaient devant ses yeux. *150 000 euros.* *Fonds non déclarés.* Il eut l'impression que le sol s'ouvrait sous sa chaise : un vide dans la poitrine, le sang qui battait dans ses tempes.
 
 — Gabriel? dit Marianne. Qu'est-ce que tu regardes?
 
@@ -269,7 +269,7 @@ Hélène Roussel.
 
 Il cliqua sur son profil LinkedIn. Une femme d'environ quarante-cinq ans, cheveux blonds, tailleur bleu marine, sourire professionnel. Son parcours: directrice de "l'innovation public-privé" au ministère de l'Intérieur, puis fondatrice de Sémaphore.
 
-Il regarda la photo. Il avait vu ce visage quelque part. Pas dans sa vie — dans un film, peut-être. Ou dans un rêve. C'était ça, l'impression la plus étrange : elle lui semblait familière, comme si elle avait toujours été là, dans l'ombre de son existence, attendant qu'il la découvre.
+Il regarda la photo. Il avait vu ce visage quelque part. Pas dans sa vie : dans un film, peut-être. Ou dans un rêve. C'était ça, l'impression la plus étrange : elle lui semblait familière, comme si elle avait toujours été là, dans l'ombre de son existence, attendant qu'il la découvre.
 
 Elle souriait.
 

@@ -1,7 +1,7 @@
 # Chapitre 4 : Le Diléviathan
-*Mai, J-45, un mois et demi avant l'election*
+*Mai, J-45, un mois et demi avant l'élection*
 
-> **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026). Dans son essai, Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle — un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.
+> **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026). Dans son essai, Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.
 
 Gabriel compta les fissures au plafond.
 
@@ -31,17 +31,17 @@ Le tabac de la rue de la République était ouvert. C'était un de ces endroits 
 
 — Je veux un téléphone.
 
-Elle posa le magazine. — On en a. Combien vous voulez mettre ?
+Elle posa le magazine. : On en a. Combien vous voulez mettre ?
 
 — Le moins cher. Avec une carte prépayée. En liquide.
 
-Elle le regarda. Pas longuement. Juste assez pour que Gabriel sente le poids de ce regard — le calcul silencieux que font les gens quand ils voient un homme acheter un téléphone jetable à deux heures du matin. Elle sortit un boîtier en carton de sous le comptoir, le posa, tapa quelque chose sur la caisse.
+Elle le regarda. Pas longuement. Juste assez pour que Gabriel sente le poids de ce regard : le calcul silencieux que font les gens quand ils voient un homme acheter un téléphone jetable à deux heures du matin. Elle sortit un boîtier en carton de sous le comptoir, le posa, tapa quelque chose sur la caisse.
 
 — Soixante-dix euros.
 
 Il posa les billets. Elle poussa le boîtier vers lui. Il ne l'ouvrit pas. Il le glissa dans sa poche, sortit, remonta la rue.
 
-Dans l'entrée d'un immeuble, il ouvrit le carton, sortit le téléphone — un rectangle noir sans marque, sans fioritures — et l'alluma. L'écran s'illumina, afficha un logo générique, puis un écran d'accueil vide. Pas de notifications. Pas de messages. Rien.
+Dans l'entrée d'un immeuble, il ouvrit le carton, sortit le téléphone : un rectangle noir sans marque, sans fioritures : et l'alluma. L'écran s'illumina, afficha un logo générique, puis un écran d'accueil vide. Pas de notifications. Pas de messages. Rien.
 
 Il glissa sa carte SIM dans la fente, referma le téléphone, attendit.
 
@@ -61,11 +61,11 @@ Il resta immobile, le téléphone dans la main, à regarder les mots qui ne tour
 
 *Comment ils ont su ?*
 
-Le numéro n'existait pas. Il venait de l'activer. Personne ne pouvait le connaître. Personne sauf — il ne savait pas. C'était ça, le problème. Il ne savait plus qui pouvait quoi. Il ne savait plus ce qui était possible.
+Le numéro n'existait pas. Il venait de l'activer. Personne ne pouvait le connaître. Personne sauf : il ne savait pas. C'était ça, le problème. Il ne savait plus qui pouvait quoi. Il ne savait plus ce qui était possible.
 
 Il relut le message. La respiration courte. Le pouls qui montait sans qu'il puisse l'arrêter.
 
-Il regarda le numéro. Il composa. La tonalité lui répondit — un bip court, coupé, puis le message enregistré : *Le numéro que vous avez composé n'est pas attribué.*
+Il regarda le numéro. Il composa. La tonalité lui répondit : un bip court, coupé, puis le message enregistré : *Le numéro que vous avez composé n'est pas attribué.*
 
 Il éteignit le téléphone. Il le rangea dans sa poche.
 
@@ -77,7 +77,7 @@ La brasserie était fermée depuis des mois. La devanture était sale, les vitre
 
 Gabriel fit le tour par l'arrière.
 
-La ruelle sentait l'urine et le carton mouillé. Une poubelle renversée bloquait à moitié le passage. Il la contourna, trouva la porte de service — métal gris, peinture écaillée, une serrure qui pendait comme une dent cassée.
+La ruelle sentait l'urine et le carton mouillé. Une poubelle renversée bloquait à moitié le passage. Il la contourna, trouva la porte de service : métal gris, peinture écaillée, une serrure qui pendait comme une dent cassée.
 
 Il poussa.
 
@@ -89,7 +89,7 @@ L'intérieur était noir. Gabriel attendit que ses yeux s'habituent. Une lumièr
 
 La voix venait de la droite. Grave. Calme. Un homme.
 
-Gabriel s'arrêta. — Qui êtes-vous ?
+Gabriel s'arrêta. : Qui êtes-vous ?
 
 — Asseyez-vous.
 
@@ -105,11 +105,11 @@ Une ombre bougea dans le noir. Gabriel entendit le grincement d'une chaise qu'on
 
 — Donnez-le-moi.
 
-Gabriel hésita. Puis il sortit le téléphone, le tendit dans le noir. Des doigts rencontrèrent les siens — rugueux, calleux, chauds. L'homme prit le téléphone, le palpa, le posa sur la table entre eux.
+Gabriel hésita. Puis il sortit le téléphone, le tendit dans le noir. Des doigts rencontrèrent les siens : rugueux, calleux, chauds. L'homme prit le téléphone, le palpa, le posa sur la table entre eux.
 
 — Bien.
 
-Il y eut un bruit de plastique. Un clic. Une lumière bleue s'alluma — une petite lampe à batterie, posée sur la table, orientée vers le mur. La lumière était indirecte, juste assez pour révéler les contours du visage de l'homme.
+Il y eut un bruit de plastique. Un clic. Une lumière bleue s'alluma : une petite lampe à batterie, posée sur la table, orientée vers le mur. La lumière était indirecte, juste assez pour révéler les contours du visage de l'homme.
 
 Il était vieux. Soixante ans, peut-être plus. Le visage creusé, des rides profondes autour des yeux, une barbe grise mal taillée. Ses mains étaient posées à plat sur la table, paumes ouvertes, doigts épais, ongles courts. Des mains qui avaient travaillé. Pas avec des mots. Avec des choses.
 
@@ -121,13 +121,13 @@ Il était vieux. Soixante ans, peut-être plus. Le visage creusé, des rides pro
 
 — Comment vous m'avez trouvé ?
 
-Étienne ne répondit pas tout de suite. Il regarda Gabriel, les yeux fixes, le visage immobile. Puis il dit : — On vous a trouvé parce que vous avez fait quelque chose que personne ne fait plus. Vous avez ouvert une porte qui était fermée. Et vous avez regardé à l'intérieur.
+Étienne ne répondit pas tout de suite. Il regarda Gabriel, les yeux fixes, le visage immobile. Puis il dit : : On vous a trouvé parce que vous avez fait quelque chose que personne ne fait plus. Vous avez ouvert une porte qui était fermée. Et vous avez regardé à l'intérieur.
 
 — Quelle porte ?
 
 — Celle du système. Vous avez vu votre score. Vous avez vu la carte. Vous avez vu les noms.
 
-Gabriel sentit son estomac se serrer. — Comment vous savez ça ?
+Gabriel sentit son estomac se serrer. : Comment vous savez ça ?
 
 — Parce que c'est la même porte que j'ai ouverte, il y a quatre ans. Et parce que, quand quelqu'un l'ouvre, le système le signale. Vous n'êtes pas le premier à voir ce que vous avez vu. Vous êtes juste le premier à ne pas avoir refermé la porte.
 
@@ -157,7 +157,7 @@ Il rit. Un bruit sec, sans joie.
 
 — Bien sûr qu'il était dans les données. C'est le cœur du système. Le nom que personne ne prononce, mais que tout le monde connaît, en dessous. Le grand corps. La machine qui digère tout.
 
-Il se leva, fit quelques pas dans le noir. Gabriel l'entendait respirer, sentait l'odeur de sa veste — laine humide, tabac froid.
+Il se leva, fit quelques pas dans le noir. Gabriel l'entendait respirer, sentait l'odeur de sa veste : laine humide, tabac froid.
 
 — Personne n'a planifié ça, Gabriel. C'est ça, le plus effrayant. Il n'y a pas de salle secrète avec des méchants en costume. Il n'y a pas de réunion où on a décidé : *transformons la France en prison numérique.* Non. C'est arrivé petit à petit. L'État avait besoin de surveillance. Les entreprises avaient besoin de données. Ils se sont nourris l'un l'autre jusqu'à fusionner. Maintenant, il n'y a plus de différence entre se connecter à sa banque et voter. C'est le même réseau. La même surface de contrôle.
 
@@ -169,7 +169,7 @@ Gabriel posa les mains sur ses genoux. Ses paumes étaient moites.
 
 — Une anomalie comment ?
 
-Étienne revint s'asseoir. La lumière bleue éclaira son visage de côté. Il avait les yeux rouges, fatigués, mais quelque chose brûlait dedans — une intensité qui n'avait pas d'âge.
+Étienne revint s'asseoir. La lumière bleue éclaira son visage de côté. Il avait les yeux rouges, fatigués, mais quelque chose brûlait dedans : une intensité qui n'avait pas d'âge.
 
 — Le système est conçu pour lisser. Pour ramener tout le monde vers la moyenne. Pour identifier ceux qui sortent du rang et les ramener dedans. Vous, vous êtes sorti. Vous avez ouvert la porte. Vous avez regardé. Vous n'avez pas eu peur.
 
@@ -193,7 +193,7 @@ Gabriel ne répondit pas. Il pensa à la notification sur son téléphone. À la
 
 — Il est à l'intérieur. Il faut appuyer fort. Assez pour casser le boîtier.
 
-Gabriel prit l'objet. Il était lourd pour sa taille — plus lourd que le plastique, plus lourd que la batterie. Il y avait quelque chose de dense à l'intérieur, un secret scellé, un petit morceau de courage dans une boîte noire impossible à ouvrir.
+Gabriel prit l'objet. Il était lourd pour sa taille : plus lourd que le plastique, plus lourd que la batterie. Il y avait quelque chose de dense à l'intérieur, un secret scellé, un petit morceau de courage dans une boîte noire impossible à ouvrir.
 
 — Et après ?
 
@@ -241,7 +241,7 @@ Il passa sous un lampadaire.
 
 La lumière vacilla.
 
-Il s'arrêta. Regarda en l'air. Le lampadaire était normal — un tube de métal gris, une ampoule à LED, un capot en plastique. Rien d'anormal. Rien de cassé.
+Il s'arrêta. Regarda en l'air. Le lampadaire était normal : un tube de métal gris, une ampoule à LED, un capot en plastique. Rien d'anormal. Rien de cassé.
 
 Il continua.
 
@@ -275,7 +275,7 @@ Il le reposa. Il s'allongea. Il regarda le plafond.
 
 Les fissures formaient une carte. Une carte qu'il ne savait pas lire. Une carte qui montrait des chemins qu'il n'avait pas empruntés, des directions qu'il n'avait pas vues.
 
-Il ferma les yeux. Le sommeil ne venait pas — mais ce n'était pas l'insomnie habituelle. C'était autre chose. Une vigilance nouvelle. Comme si, pour la première fois, il écoutait vraiment.
+Il ferma les yeux. Le sommeil ne venait pas : mais ce n'était pas l'insomnie habituelle. C'était autre chose. Une vigilance nouvelle. Comme si, pour la première fois, il écoutait vraiment.
 
 Dehors, les lampadaires brûlaient.
 

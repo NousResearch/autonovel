@@ -1,5 +1,5 @@
 # Chapitre 8 : La double vie
-*Juin, J-21, trois semaines avant l'election*
+*Juin, J-21, trois semaines avant l'élection*
 
 > **Note de l'auteur.** La notion de « souveraineté cognitive » telle qu'elle apparaît dans les manifestes de l'Archipel s'inspire des travaux d'Asma Mhalla sur l'attention comme bien commun et des critiques d'Antonio Gramsci sur l'hégémonie culturelle. Dans les discours de Gabriel, elle devient un mot d'ordre mal compris, un signifiant vide qui attend d'être rempli par la catastrophe.
 
@@ -209,7 +209,7 @@ Gabriel regarda les points. Des centaines. Et chacun, un risque. Chacun, une vie
 
 — On commence par les bases, dit Zara. Asseyez-vous.
 
-Il s'assit. Elle posa un téléphone sur la table — un modèle basique, à clapet, l'écran fissuré.
+Il s'assit. Elle posa un téléphone sur la table : un modèle basique, à clapet, l'écran fissuré.
 
 — Ça, c'est votre nouveau téléphone. Il n'a pas de puce. Il communique par signal radio, chiffré. Personne ne peut l'écouter.
 

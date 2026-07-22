@@ -1,5 +1,5 @@
 # Chapitre 6 : Le Bouton
-*Mai, J-28, un mois avant l'election*
+*Mai, J-28, un mois avant l'élection*
 
 Les trois premiers jours, Gabriel ne fit rien.
 
@@ -13,15 +13,15 @@ Il n'avait pas de téléphone. Il l'avait laissé dans la voiture, éteint, dans
 
 Le deuxième jour, il lut.
 
-Il avait trouvé le livre sur l'étagère du salon, entre un guide des champignons et un vieux numéro de *Science & Vie*. *Homage to Catalonia*, de George Orwell. L'édition était anglaise, la couverture cornée, les pages jaunies. Quelqu'un avait souligné des passages au crayon de papier — probablement son grand-père, qui lisait tout avec un crayon à la main, comme s'il préparait un examen.
+Il avait trouvé le livre sur l'étagère du salon, entre un guide des champignons et un vieux numéro de *Science & Vie*. *Homage to Catalonia*, de George Orwell. L'édition était anglaise, la couverture cornée, les pages jaunies. Quelqu'un avait souligné des passages au crayon de papier : probablement son grand-père, qui lisait tout avec un crayon à la main, comme s'il préparait un examen.
 
-Gabriel s'assit dans le fauteuil près de la fenêtre. Il lut les premières pages, l'arrivée à Barcelone, les rues pleines de miliciens, l'enthousiasme des premiers jours. Il lut plus vite quand Orwell racontait les tranchées de Saragosse, le froid, la nourriture infecte, les rats. Il ralentit sur les passages soulignés — des phrases sur la nature des révolutions, sur la façon dont les causes justes se dévorent elles-mêmes.
+Gabriel s'assit dans le fauteuil près de la fenêtre. Il lut les premières pages, l'arrivée à Barcelone, les rues pleines de miliciens, l'enthousiasme des premiers jours. Il lut plus vite quand Orwell racontait les tranchées de Saragosse, le froid, la nourriture infecte, les rats. Il ralentit sur les passages soulignés : des phrases sur la nature des révolutions, sur la façon dont les causes justes se dévorent elles-mêmes.
 
 > *"La guerre, ce n'est pas ce que vous croyez. Ce n'est pas le courage ou l'idéal. C'est la boue, la vermine, l'ennui, et la peur qui vous ronge le ventre."*
 
 Son grand-père avait écrit dans la marge, d'une écriture fine et serrée : *Oui. C'est exactement ça. 1939.*
 
-Gabrell referma le livre. Il regarda la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça — des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
+Gabrell referma le livre. Il regarda la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
 
 Il se demanda si son grand-père aurait su quoi faire.
 
