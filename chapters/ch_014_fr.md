@@ -77,7 +77,7 @@ Kenza baissa la voix. Elle parlait vite maintenant, comme si chaque mot lui coû
 
 — Ça a toujours de l'importance.
 
-— Non. Pas pour eux. Écoute-moi. Le fichier décrit deux scénarios. Si Vernet gagne — et il va gagner, le système est verrouillé — ils accélèrent. Ils transforment tout. La police. Les tribunaux. Les écoles. En six mois, la République n'existe plus. C'est juste une coquille vide avec leur nom écrit dessus.
+— Non. Pas pour eux. Écoute-moi. Le fichier décrit deux scénarios. Si Vernet gagne — et elle va gagner, le système est verrouillé — ils accélèrent. Ils transforment tout. La police. Les tribunaux. Les écoles. En six mois, la République n'existe plus. C'est juste une coquille vide avec leur nom écrit dessus.
 
 — Et si je gagne ?
 
@@ -87,7 +87,7 @@ Kenza rit. Un rire sec, sans joie.
 
 — C'est possible.
 
-— Non. Mais même si c'était possible, ils ont prévu ça aussi. Si tu gagnes — si par miracle tu gagnes — ils déclenchent une urgence nationale le soir même. Une menace terroriste. Un cyber-attaques. Quelque chose. Ils suspendent les résultats. Ils mettent le pays sous état d'urgence. Et toi, tu n'existes plus.
+— Non. Mais même si c'était possible, ils ont prévu ça aussi. Si tu gagnes, si par miracle tu gagnes, ils déclenchent une urgence nationale le soir même. Une menace terroriste. Une cyber-attaque. Quelque chose. Ils suspendent les résultats. Ils mettent le pays sous état d'urgence. Et toi, tu n'existes plus.
 
 Gabriel regarda ses mains sur la table. Les siennes. Celles de Kenza. Quatre mains posées sur du plastique blanc.
 
@@ -185,7 +185,7 @@ Kenza le regarda. Ses yeux étaient calmes.
 
 Gabriel ferma les yeux.
 
-Il pensa au barn. Aux téléphones qui sonnaient. Aux gens qui l'écoutaient.
+Il pensa au chapiteau. Aux téléphones qui sonnaient. Aux gens qui l'écoutaient.
 
 *Elle veut que je continue.*
 
@@ -309,7 +309,7 @@ Gabriel prit la tablette.
 
 Un message s'affichait.
 
-*Merci d'avoir rendu visite à votre amie. Nous espérons qu'elle est confortable. — H.R.*
+*Merci d'avoir rendu visite à votre amie. Nous espérons qu'elle est confortablement installée. — H.R.*
 
 Hélène Roussel.
 
@@ -387,13 +387,11 @@ La pluie sur le toit.
 
 Il sortit son téléphone.
 
-Il composa le numéro.
+Il composa le numéro de Marianne.
 
 Une sonnerie. Deux. Trois.
 
 — Gabriel ?
-
-Marianne.
 
 — Je suis allé la voir.
 
