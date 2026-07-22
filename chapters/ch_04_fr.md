@@ -71,6 +71,10 @@ Il éteignit le téléphone. Il le rangea dans sa poche.
 
 Il regarda l'heure. Vingt-deux heures quarante-sept.
 
+Le message disait *Brasserie du Nord, rue de la République.* Il pouvait ne pas y aller. Rien ne l'obligeait. Mais les questions tournaient dans sa tête, et la chambre d'hôtel était trop petite pour contenir toutes les réponses qu'il n'avait pas.
+
+Il enfila sa veste, glissa le nouveau téléphone dans sa poche, et sortit.
+
 ---
 
 La brasserie était fermée depuis des mois. La devanture était sale, les vitres couvertes d'un film de poussière et de pluie séchée. Les chaises étaient empilées à l'intérieur, les tables retournées, le comptoir vide. Une affiche jaunie collée à la porte indiquait *Fermeture définitive*.
@@ -153,7 +157,7 @@ Il rit. Un bruit sec, sans joie.
 
 — Vous avez trouvé le nom.
 
-— Il était dans les données.
+— Il était dans les données que j'ai vues au siège de VIVRE. Les écrans de profilage. Les colonnes avec les noms et les scores. Tout en haut, le nom du système.
 
 — Bien sûr qu'il était dans les données. C'est le cœur du système. Le nom que personne ne prononce, mais que tout le monde connaît, en dessous. Le grand corps. La machine qui digère tout.
 
