@@ -109,7 +109,7 @@ Zara ne répondit pas. Elle regarda Étienne. Étienne regarda l'écran.
 
 Gabriel prit le téléphone. Il le tourna dans ses mains. Le poids était différent de celui du clapet. Plus léger. Plus fragile.
 
-— Combien de temps j'ai ?
+— J'ai combien de temps ?
 
 — Trente secondes pour établir la connexion. Deux minutes pour l'injection. Cinq minutes pour effacer les traces.
 
@@ -135,7 +135,7 @@ La tonalité. Une sonnerie. Deux.
 
 — Service d'assistance technique, bonjour.
 
-Une voix féminine. Jeune. Professionnelle. Pas fatiguée. Pas stressée.
+Une voix féminine. Jeune. Professionnelle.
 
 Gabriel inspira. Il expira. Il parla.
 
@@ -176,14 +176,6 @@ La connexion s'établit. L'écran de Zara s'alluma. Des lignes de code défilaie
 — C'est bon, dit Zara. On est dedans.
 
 Gabriel raccrocha. Ses mains tremblaient. Il posa le téléphone sur la table.
-
-— Tu as menti, dit Étienne. Tu as dit qu'ils n'allaient pas vérifier.
-
-— Ils n'ont pas vérifié.
-
-— Mais ils auraient pu.
-
-— Mais ils ne l'ont pas fait.
 
 Gabriel regarda l'écran. Les lignes de code défilaient de plus en plus vite. Zara tapait, les yeux fixés sur l'écran, les doigts volant sur le clavier.
 
