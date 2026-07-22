@@ -17,11 +17,11 @@ Un silence. Puis les flashs.
 
 Il marqua une pause. Marianne lui avait dit de respirer. De ne pas précipiter les mots.
 
-— Je suis toujours dans cette course.
+— Je suis toujours dans la course électorale.
 
 Une main se leva au deuxième rang. Claire Dumas, *Le Progrès*. Elle ne prenait jamais de notes.
 
-— Monsieur Delacroix, vous avez perdu vingt-quatre points dans les sondages en une semaine. Votre directeur de campagne a démissionné. Trois de vos collaborateurs ont été mis en examen. Vous dites que c'est un complot ?
+— Monsieur Moreau, vous avez perdu vingt-quatre points dans les sondages en une semaine. Votre directeur de campagne a démissionné. Trois de vos collaborateurs ont été mis en examen. Vous dites que c'est un complot ?
 
 — Je dis que c'est une opération de déstabilisation.
 
@@ -35,7 +35,7 @@ Gabriel hésita. Il ne pouvait pas dire la vérité. Il ne pouvait pas dire qu'i
 
 — Les deux, dit-il. Parfois, c'est la même chose.
 
-Un murmure dans la salle. Les journalistes se regardaient. Ils savaient qu'il mentait. Ils savaient aussi qu'il disait quelque chose de vrai, quelque chose qu'ils ne pouvaient pas vérifier.
+Un murmure dans la salle. Les journalistes se regardaient.
 
 Gabriel sentit la sueur couler entre ses omoplates.
 
@@ -99,7 +99,7 @@ Il passa une main sur son visage. Sa peau était collante, les doigts tremblaien
 
 — Je sais pas. Prendre l'air.
 
-— Gabriel. T'as un meeting dans trois heures.
+— Gabriel. T'as un meeting demain à quatorze heures.
 
 — Je serai là.
 
@@ -417,7 +417,7 @@ Mais il ne pouvait pas.
 
 Le visage de Marianne blêmit.
 
-— Alors quoi ? dit-elle. Qu'est-ce qui est le but ?
+— Alors quoi ? dit-elle. Quel est le but ?
 
 Gabriel ne répondit pas.
 
@@ -473,7 +473,7 @@ Il le prit. Le retourna dans ses mains. Les touches en caoutchouc. L'écran fiss
 
 Il pensa à sa mère. À ce qu'elle dirait si elle savait. À ce qu'elle verrait si elle le voyait maintenant.
 
-Il pensa à la question de Marianne. *Qu'est-ce qui est le but ?*
+Il pensa à la question de Marianne. *Quel est le but ?*
 
 Il pensa aux pancartes en carton. Aux mains qui les tenaient. Aux visages qu'il n'avait pas vus.
 
