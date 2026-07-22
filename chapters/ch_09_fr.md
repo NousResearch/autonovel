@@ -3,7 +3,7 @@
 
 Les néons du QG de campagne bourdonnaient comme des insectes fatigués.
 
-Gabriel était seul, assis devant un écran qui projetait une lumière bleue sur ses mains. La cafetière était vide depuis trois heures. Les tasses sales s'accumulaient dans l'évier de la petite kitchenette. Quelqu'un avait laissé un sandwich entamé sur le bureau de l'assistante, le pain durci, la salade brune.
+Gabriel était seul, assis devant un écran qui projetait une lumière bleue sur ses mains. La cafetière était vide depuis trois heures. Les tasses sales s'accumulaient dans l'évier de la petite kitchenette. Quelqu'un avait laissé un sandwich entamé sur le bureau de Léa, le pain durci, la salade brune.
 
 Il avait demandé à tout le monde de rentrer. Marianne était partie la dernière, à vingt-trois heures, avec un regard qui disait *tu devrais dormir*. Il avait hoché la tête. Elle avait fermé la porte derrière elle.
 
@@ -15,7 +15,7 @@ Il fit défiler les données. Les courbes par région. Les tranches d'âge. Les 
 
 La chute était nette chez les ruraux.
 
-Il ouvrit un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Le candida-t-il ? », avec sa photo en noir et blanc, l'air fatigué, mal cadré.
+Il ouvrit un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Faut-il encore l'appeler candidat ? », avec sa photo en noir et blanc, l'air fatigué, mal cadré.
 
 Il passa ses doigts sur ses tempes. La fatigue pesait derrière ses yeux.
 
