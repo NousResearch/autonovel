@@ -1,5 +1,6 @@
 # Chapitre 7 : L'Archipel
 *Mai, J-28, un mois avant l'élection*
+
 Zara traça un cercle sur le tableau blanc.
 
 

@@ -1,5 +1,6 @@
 # Chapitre 1 : Soixante-Douze
 *Avril, J-63, deux mois avant l'élection*
+
 Le marché de Saint-Étienne sentait le café brûlé et les croissants réchauffés.
 
 Gabriel Moreau serrait des mains depuis deux heures, la paume moite sous la toile bleue du chapiteau. Le boulanger du stand huit lui parlait des prix de l'électricité : trente pour cent d'augmentation en un an, ses factures qui doublaient, son fils qui cherchait du travail à Lyon.

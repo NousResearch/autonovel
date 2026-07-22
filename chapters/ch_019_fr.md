@@ -1,5 +1,6 @@
 # Chapitre 19 : Le Reliquat
 *Juin, J-0, soir de l'élection*
+
 Les résultats tombèrent à vingt et une heures quarante-sept.
 
 Gabriel les regarda sur l'écran du QG. Les mains à plat sur la table. Les chiffres défilaient, département par département : une onde bleue qui submergeait les points orange. Pas une victoire serrée. Une vague.

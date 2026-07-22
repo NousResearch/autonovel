@@ -1,5 +1,6 @@
 # Chapitre 17 : Le Piège
 *Juin, J-3, trois jours avant l'élection*
+
 Vingt et une heures moins cinq.
 
 Trois fois il avait contourné le pâté de maisons. Chaque issue de secours, chaque angle mort, chaque caméra:il les avait comptés comme on compte les secondes avant une explosion.

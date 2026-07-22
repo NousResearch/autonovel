@@ -1,5 +1,6 @@
 # Chapitre 14 : Le prix de l'attention
 *Juin, J-9, neuf jours avant l'élection*
+
 L'avocate poussa une feuille vers lui. Gabriel signa.
 
 ---

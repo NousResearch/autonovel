@@ -1,5 +1,6 @@
 # Chapitre 15 : La Fracture
 *Juin, J-7, une semaine avant l'élection*
+
 La chambre sentait la farine et la levure.
 
 Au-dessous de lui, le boulanger bougeait des caisses. Le claquement du bois contre le carrelage. Le grincement d'une porte de four. La chaleur montait à travers le plancher, tiède et régulière.

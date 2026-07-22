@@ -1,5 +1,6 @@
 # Chapitre 10 : Le Fantôme dans la Machine
 *Juin, J-14, deux semaines avant l'élection*
+
 La tour radio se dressait au sommet d'une colline que personne ne cultivait plus. Les ronces avaient mangé le chemin d'accès. Les poteaux électriques penchaient comme des ivrognes. Gabriel avait dû se garer à cinq cents mètres et marcher dans l'herbe mouillée, ses chaussures de ville s'enfonçant dans la terre rouge.
 
 La porte métallique était fermée par un cadenas neuf.

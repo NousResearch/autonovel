@@ -1,5 +1,6 @@
 # Chapitre 6 : Le Bouton
 *Mai, J-28, un mois avant l'élection*
+
 Les trois premiers jours, Gabriel ne fit rien.
 
 Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Le matin, il restait allongé à écouter les oiseaux, le vent dans les arbres, le silence qui revenait entre chaque bruit.

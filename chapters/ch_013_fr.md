@@ -1,5 +1,6 @@
 # Chapitre 13 : La Diffusion
 *Juin, J-10, dix jours avant l'élection*
+
 Le barn puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied déniché dans un placard de lycée.
 
 Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaient, recommençaient. Ses yeux étaient rouges.

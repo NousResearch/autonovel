@@ -1,5 +1,6 @@
 # Chapitre 12 : L'Interrogatoire
 *Juin, J-10, dix jours avant l'élection*
+
 La pierre était froide sous ses cuisses. Gabriel resta assis sur le muret, les mains à plat sur la roche, les yeux fixés sur la ligne sombre des collines. La lumière baissait. Les criquets commençaient leur chœur.
 
 Les premières étoiles apparurent. Une. Puis une autre. Puis des centaines, serrées comme du gravier sur une route de campagne.

@@ -1,5 +1,6 @@
 # Chapitre 2 : Sémaphore
 *Avril, J-60, deux mois avant l'élection*
+
 L'entrepôt sentait le café brûlé et la poussière de chantier. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise de Lyon qui n'éclairait rien.
 
 Gabriel était assis au bout d'une table pliante, une tasse en carton entre les mains. Ses doigts tremblaient encore un peu. Le panneau. L'ombre. Le discours qui tournait en boucle.

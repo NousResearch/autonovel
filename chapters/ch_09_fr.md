@@ -1,5 +1,6 @@
 # Chapitre 9 : La fuite
 *Juin, J-18, trois semaines avant l'élection*
+
 Les néons bourdonnaient comme des insectes fatigués.
 
 Gabriel ouvrit le terminal. Il n'était pas un expert, mais il savait lire des logs. L'historique des messages était vide. Mais les logs existaient. Les horodatages. Les adresses IP.

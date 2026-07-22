@@ -1,5 +1,6 @@
 # Chapitre 16 : Le Signal
 *Juin, J-5, cinq jours avant l'élection*
+
 > **Note de l'auteur.** La notion d'« émergence » utilisée ici renvoie à la philosophie des systèmes complexes : un phénomène qui naît des interactions locales entre agents, sans qu'aucun centre de contrôle ne le planifie. Voir *The Emergence of Everything* de Harold J. Morowitz.
 
 ---
