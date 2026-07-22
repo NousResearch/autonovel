@@ -279,10 +279,6 @@ Il pleura pour Kenza.
 
 Pour ses mains. Pour sa voix. Pour la façon dont elle avait dit son nom dans le noir. *Fais ce que tu as à faire.*
 
-Il pleura pour Malik.
-
-Pour son rire. Pour sa colère. Pour la façon dont il avait planté les arbres dans le jardin de son père, même s'il disait que ça ne servait à rien.
-
 Il pleura pour Marianne.
 
 Pour sa fatigue. Pour son courage. Pour la façon dont elle avait dit *je démissionne* comme si c'était simple.
@@ -303,7 +299,7 @@ Il ne les essuyait pas.
 
 Il les laissait tomber sur la lettre. Le papier se gondolait. L'encre bavait.
 
-Il pensa à Kenza. À ce qu'elle avait dit dans la voiture. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
+Il pensa à Kenza. À ce qu'elle avait dit à la prison de Riom. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
 Il se demanda ce qu'on se rappellerait de lui.
 
