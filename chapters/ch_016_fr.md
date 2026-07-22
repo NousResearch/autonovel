@@ -113,7 +113,7 @@ Elle dit cela sans emphase. Comme un fait établi. Comme le résultat d’une é
 
 — Dites-les.
 
-Amélie se pencha en arrière. La chaîne grince sous son poids.
+Amélie se pencha en arrière. La chaise grince sous son poids.
 
 —
 
@@ -155,7 +155,7 @@ Elle marcha jusqu’à un rayonnage, sortit un livre. Pas un livre rare. Un volu
 
 Gabriel regarda le livre. Il ne le prit pas.
 
-— Ellul a écrit ça dans les années cinquante, continua Amélie. Il voyait déjà ce qui arrivait. La technique — pas la technologie, mais la logique technique — devenait la fin en soi. L’efficacité pour l’efficacité. L’optimisation sans question. Et il prédisait que cette logique finirait par engloutir toute autre valeur.
+— Ellul a écrit ça dans les années cinquante, continua Amélie. Il voyait déjà ce qui arrivait. La technique, pas la technologie, mais la logique technique, devenait la fin en soi. L’efficacité pour l’efficacité. L’optimisation sans question. Et il prédisait que cette logique finirait par engloutir toute autre valeur.
 
 — Et il avait raison.
 
