@@ -3,7 +3,7 @@
 
 Les néons du QG de campagne bourdonnaient comme des insectes fatigués.
 
-Gabriel était seul, assis devant un écran qui projetait une lumière bleue sur ses mains. La cafetière était vide depuis trois heures. Les tasses sales s'accumulaient dans l'évier de la petite kitchenette. Quelqu'un avait laissé un sandwich entamé sur le bureau de Léa, le pain durci, la salade brune.
+Gabriel était seul, assis devant un écran qui projetait une lumière bleue sur ses mains. La cafetière était vide depuis trois heures. Les tasses sales s'accumulaient dans l'évier de la petite kitchenette. Quelqu'un avait laissé un sandwich entamé sur le bureau de l'assistante, le pain durci, la salade brune.
 
 Il avait demandé à tout le monde de rentrer. Marianne était partie la dernière, à vingt-trois heures, avec un regard qui disait *tu devrais dormir*. Il avait hoché la tête. Elle avait fermé la porte derrière elle.
 
