@@ -1,13 +1,13 @@
 # Chapitre 12 : L'Interrogatoire
 *Juin, J-10, dix jours avant l'élection*
 
-La pierre était froide sous ses cuisses. Gabriel restait assis sur le muret, les mains à plat sur la roche, les yeux fixés sur la ligne sombre des collines. La lumière baissait. Les criquets commençaient leur chœur.
+Gabriel restait assis sur le muret, les mains à plat sur la roche, les yeux fixés sur la ligne sombre des collines. La lumière baissait. Les criquets commençaient leur chœur.
 
 Il n'avait rien fait de la journée. Pas de discours. Pas de rencontre. Pas de stratégie. Il était resté là, assis, à regarder les nuages glisser sur les crêtes. Les autres avaient travaillé : Étienne à réparer une antenne, Solène à consulter des cartes, Marianne à préparer des sacs. Le bébé avait pleuré, s'était endormi, avait pleuré encore. Le temps avait passé.
 
 Gabriel n'avait pas bougé.
 
-Les premières étoiles apparurent. Une. Puis une autre. Puis un semis. Il ne savait pas leurs noms. Son père les connaissait, les montrait du doigt, racontait des histoires de constellations et de navigateurs. Gabriel n'avait jamais retenu. Il regardait juste leur lumière voyager des années-lumière jusqu'à ses yeux.
+Les premières étoiles apparurent. Une. Puis une autre. Il ne savait pas leurs noms. Son père les connaissait, les montrait du doigt, racontait des histoires de constellations et de navigateurs. Gabriel n'avait jamais retenu. Il regardait juste leur lumière voyager des années-lumière jusqu'à ses yeux.
 
 Des pas derrière lui. Des graviers qui roulent.
 
@@ -27,9 +27,9 @@ Zara souffla lentement. Elle tourna son regard vers l'horizon.
 
 — Je travaillais pour Capgemini.
 
-Le nom lui disait quelque chose. Une de ces entreprises dont on voyait les logos sur les bâtiments, les salons professionnels, les rapports annuels.
+— Ah oui c'est vrai, dit Gabriel, tu me l'avais dit la dernière fois.
 
-— Qu'est-ce que tu y faisais ?
+— Qu'est-ce que tu y faisais déjà ?
 
 — Des algorithmes de recommandation.
 
@@ -161,7 +161,7 @@ Elle le regarda.
 
 Gabriel but son thé. Il était chaud, un peu amer, avec un goût de plantes qu'il ne reconnaissait pas.
 
-— Je veux que ça ait un sens, dit-il. Tout ce qu'on fait. Tout ce qui s'est passé. La mort de Malik. Le sacrifice de mon père. Ma vie qui a déraillé. Je veux que ça serve à quelque chose.
+— Je veux que ça ait un sens, dit-il. Tout ce qu'on fait. Tout ce qui s'est passé. Le sacrifice de mon père. Ma vie qui a déraillé. Je veux que ça serve à quelque chose.
 
 — Et si ça ne sert à rien ?
 
@@ -192,8 +192,6 @@ Son grand-père y avait passé quarante ans. Quarante ans à composer des textes
 Gabriel se souvenait de ses mains. Les doigts tachés d'encre, les ongles noirs, les callosités aux endroits où le métal appuyait. Des mains qui avaient touché chaque mot avant qu'il devienne public.
 
 Il avait montré à Gabriel comment faire. Comment tenir le composteur. Comment justifier une ligne. Comment répartir l'espace entre les mots pour que le texte soit équilibré.
-
-« Chaque lettre a sa place, disait son grand-père. Si tu la mets au mauvais endroit, le sens change. Tu écris "pain" au lieu de "pin". Tu écris "guerre" au lieu de "paix". Le métier, c'est de mettre les bonnes lettres dans le bon ordre. »
 
 Gabriel n'avait jamais été doué. Ses doigts étaient trop jeunes, trop impatients. Il renversait les casiers. Il mélangeait les caractères. Son grand-père soupirait, ramassait les lettres, recommençait.
 
