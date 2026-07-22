@@ -113,17 +113,15 @@ Un bruit de pas. Des talons sur le béton. Un rythme régulier, professionnel.
 
 Une femme sortit de derrière le pilier où Gabriel s'était adossé.
 
-Elle était grande. Cheveux gris coupés court. Costume bleu foncé, bien taillé. Elle tenait une tablette dans une main, un stylo dans l'autre. Ses yeux étaient gris aussi, de la même couleur que ses cheveux, et ils ne souriaient pas.
+Elle était grande. Cheveux gris coupés court. Costume bleu foncé, bien taillé. Elle tenait une tablette dans une main, un stylo dans l'autre. Ses yeux étaient gris aussi, de la même couleur que ses cheveux.
 
 Elle s'arrêta à trois mètres de lui.
 
 — Bonsoir, Monsieur Moreau.
 
-Sa voix était basse. Elle portait l'accent de Paris, celui des bureaux climatisés et des réunions qui durent jusqu'à minuit.
+Sa voix était basse. Gabriel la regarda.
 
-Gabriel la regarda.
-
-Il l'avait vue en photo. Dans les dossiers qu'Amélie lui avait montrés. Sur les écrans de l'Archipel. Mais la photo ne rendait pas compte de sa présence, de cette façon qu'elle avait de remplir l'espace sans bouger.
+Il l'avait vue en photo. Sur les écrans de l'Archipel. Mais la photo ne rendait pas compte de sa présence, de cette façon qu'elle avait de remplir l'espace sans bouger.
 
 — Hélène Roussel, dit-il.
 
@@ -181,7 +179,7 @@ Les clés.
 
 Le fouilleur sortit le livre de la poche intérieure de Gabriel. Il le regarda un instant, le tourna entre ses mains.
 
-— *Pour une critique de la société de contrôle*, lut-il à voix haute. Jacques Ellul.
+— *La Technique ou l'Enjeu du siècle*, lut-il à voix haute. Jacques Ellul.
 
 Hélène sourit. Un sourire mince, sans chaleur.
 
@@ -349,7 +347,7 @@ Il avait mené le système directement à eux.
 
 Tous.
 
-Étienne. Zara. Amélie. Les visages qu'il avait vus dans l'abattoir. Les noms qu'il avait retenus. Les adresses qu'il avait mémorisées.
+Étienne. Zara. Amélie. Les visages qu'il avait vus Les noms qu'il avait retenus. Les adresses qu'il avait mémorisées.
 
 Tout.
 
