@@ -41,7 +41,7 @@ Il était ailleurs.
 
 Gabriel se pencha en avant. La lumière du studio lui chauffait le visage. Il sentait la sueur perler sous la poudre que la maquilleuse avait appliquée.
 
-— L'écart entre les 1% les plus riches et le reste de ce pays a augmenté de 40% au cours des dix dernières années. Ce n'est pas une opinion. C'est un fait. Les données viennent de l'INSEE, de la Banque de France, de—
+— L'écart entre les 1% les plus riches et le reste de ce pays a augmenté de 40% au cours des dix dernières années. Ce n'est pas une opinion. C'est un fait. Les données viennent de l'INSEE, de la Banque de France, de...
 
 Il s'arrêta.
 
@@ -61,13 +61,13 @@ Le sourire du présentateur ne bougea pas. C'était un sourire en plâtre, un so
 
 Le bandeau changea. Il lisait maintenant : « Moreau contredit notre équipe graphique. »
 
-Gabriel sentit ses mâchoires se serrer. Il ouvrit la bouche pour répondre, pour expliquer, pour dire que ce n'était pas une contradiction, que c'était une correction, que les mots n'étaient pas interchangeables, que le langage n'était pas une décoration —
+Gabriel sentit ses mâchoires se serrer. Il ouvrit la bouche pour répondre, pour expliquer, pour dire que ce n'était pas une contradiction, que c'était une correction, que les mots n'étaient pas interchangeables, que le langage n'était pas une décoration.
 
 — Et sur la question des retraites, dit le présentateur, Madame Vernet, vous avez proposé un report de l'âge légal à soixante-sept ans. Pouvez-vous nous expliquer votre raisonnement ?
 
-Vernet parla. Sa voix était calme, posée, raisonnable. Elle expliqua que les comptes ne tenaient pas, que les chiffres étaient ce qu'ils étaient, que des choix difficiles devaient être faits. Elle avait l'air de quelqu'un qui annonçait une mauvaise nouvelle à un ami : désolée, mais sincère.
+Élisabeth Vernet parla. Sa voix était calme, posée, raisonnable. Elle expliqua que les comptes ne tenaient pas, que les chiffres étaient ce qu'ils étaient, que des choix difficiles devaient être faits. Elle avait l'air de quelqu'un qui annonçait une mauvaise nouvelle à un ami : désolée, mais sincère.
 
-Gabriel écoutait. Il voyait le bandeau sous le visage de Vernet : « Vernet : « Des choix difficiles » : une dirigeante qui assume ses responsabilités. »
+Gabriel écoutait. Il voyait le bandeau sous le visage d'Élisabeth Vernet : « Vernet : « Des choix difficiles » : une dirigeante qui assume ses responsabilités. »
 
 Il regarda ses mains. Elles étaient posées sur la table, les doigts écartés, les jointures blanches. Il les ouvrit. Laissa le sang revenir.
 
@@ -129,7 +129,7 @@ La voiture roulait vers le sud. Gabriel était assis à l'arrière, la vitre ouv
 
 Gabriel regardait défiler les panneaux autoroutiers. Les noms des villes. Les distances. Le nombre de kilomètres qui le séparaient de quelque chose qu'il ne savait pas nommer.
 
-Il avait pris la décision sans y penser. À la sortie du studio, il avait dit au chauffeur : « Pas l'hôtel. Je vais dans l'Ardèche. » Le chauffeur avait haussé les épaules, tapé l'adresse dans le GPS, et la voiture était partie.
+Il avait pris la décision sans y penser. À la sortie du studio, il était monté à l'arrière du taxi et avait donné une adresse : « Le hameau de Sartre, à Antraigues-sur-Volane. Dans l'Ardèche. » Le chauffeur avait haussé les sourcils : « Cinq cent quatre-vingts bornes, monsieur. » Gabriel avait sorti sa carte. Le chauffeur avait tapé l'adresse dans le GPS — la route nationale, la D104, les virages de la vallée de la Volane — et la voiture était partie.
 
 Son portable sonnait dans sa poche. Marianne. Il regarda l'écran, vit son nom, rangea le téléphone. Elle sonnait dix-sept fois. Il ne répondit pas.
 
