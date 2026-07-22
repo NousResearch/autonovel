@@ -9,7 +9,7 @@ Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait �
 
 Il resta là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
 
-Il n'avait pas de téléphone. Il l'avait laissé dans la voiture, éteint, dans la boîte à gants. Il n'avait pas de montre. Il n'avait rien que les vêtements qu'il portait, un couteau suisse trouvé dans un tiroir, et la mémoire des derniers jours qui lui battait dans la tête comme un cœur malade.
+Il n'avait pas de téléphone. Il l'avait laissé dans la vieille 205 de son grand-père, garée dans la grange, éteint, dans la boîte à gants. Il n'avait pas de montre. Il n'avait rien que les vêtements qu'il portait, un couteau suisse trouvé dans un tiroir, et la mémoire des derniers jours qui lui battait dans la tête comme un cœur malade.
 
 Le deuxième jour, il lut.
 
@@ -21,13 +21,13 @@ Gabriel s'assit dans le fauteuil près de la fenêtre. Il lut les premières pag
 
 Son grand-père avait écrit dans la marge, d'une écriture fine et serrée : *Oui. C'est exactement ça. 1939.*
 
-Gabrell referma le livre. Il regarda la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
+Gabriel referma le livre. Il regarda la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
 
 Il se demanda si son grand-père aurait su quoi faire.
 
 Le troisième jour, il n'eut plus de pain.
 
-Il avait fini le fromage la veille, le jambon le matin même. Il ne restait que du café, du riz, et une boîte de conserve de cassoulet dont l'étiquette datait de 2018. Il fallait aller au village.
+Il avait trouvé les premières provisions dans le congélateur de son grand-père : un pain de campagne, un morceau de fromage, un paquet de jambon sous vide. La veille, il avait fini le fromage. Ce matin, il avait fini le jambon. Il ne restait que du café, du riz, et une boîte de conserve de cassoulet dont l'étiquette datait de 2018. Il fallait aller au village.
 
 Il hésita.
 
