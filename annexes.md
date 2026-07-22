@@ -78,6 +78,24 @@ Classés par ordre d'apparition.
 **Arc :** Elle envoie des messages à Gabriel (« Je te regarde »), orchestre l'Opération Crépuscule. Immortelle, insaisissable, elle est le véritable cerveau du Diléviathan.
 **Symbolique :** Le pouvoir invisible. La main qui tire les fils.
 
+### 13. Léa
+**Première apparition :** Chapitre 9 (J-18)
+**Rôle :** Assistante de campagne de Gabriel
+**Arc :** Membre de l'équipe de campagne, elle est présente au QG lors des nuits de travail. Sans rôle central, elle incarne la fidélité du petit personnel politique, ceux qui tiennent la permanence et répondent aux appels quand tout s'effondre.
+**Symbolique :** La discrétion. Les invisibles de la campagne.
+
+### 14. Bastien
+**Première apparition :** Chapitre 9 (J-18)
+**Rôle :** Collaborateur de campagne
+**Arc :** Membre de l'équipe, présent dans les échanges internes et les réunions. Comme Léa, il fait partie de ceux qui continuent à travailler pendant que la machine se détraque. Sa loyauté silencieuse est la preuve que l'engagement politique ne se limite pas aux projecteurs.
+**Symbolique :** La permanence. Ceux qui restent.
+
+### 15. Amélie Fontaine
+**Première apparition :** Chapitre 16 (J-5)
+**Rôle :** Professeure de théorie de l'information, contact universitaire de l'Archipel
+**Arc :** Rencontre Gabriel dans son bureau universitaire pour discuter de Jacques Ellul et de la technique comme logique autonome. Elle fournit une grille de lecture théorique au combat de Gabriel, l'aidant à comprendre que le Diléviathan n'est pas une anomalie mais l'accomplissement d'une trajectoire entamée bien avant le numérique.
+**Symbolique :** La théorie. La clé de lecture.
+
 ---
 
 ## Annexe 2 — Sources citées
