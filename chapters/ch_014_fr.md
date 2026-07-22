@@ -1,7 +1,7 @@
 # Chapitre 14 : Le prix de l'attention
 *Juin, J-9, neuf jours avant l'élection*
 
-Le cabinet d'avocats sentait le papier neuf et le désinfectant. Gabriel attendait dans une salle aux murs gris, une fenêtre unique donnant sur une cour intérieure où personne ne marchait. L'avocate s'appelait Delphine Moreau. Elle était venue du bureau que l'Archipel avait à Lyon : une femme d'une cinquantaine d'années, les cheveux courts, les lunettes posées bas sur le nez.
+Le cabinet d'avocats sentait le papier neuf et le désinfectant. Gabriel attendait dans une salle aux murs gris, une fenêtre unique donnant sur une cour intérieure où personne ne marchait. L'avocate s'appelait Delphine Chassagne. Elle était venue du bureau que l'Archipel avait à Lyon : une femme d'une cinquantaine d'années, les cheveux courts, les lunettes posées bas sur le nez.
 
 — J'ai obtenu le droit de visite, dit-elle sans préambule. Mais il y a des conditions.
 
