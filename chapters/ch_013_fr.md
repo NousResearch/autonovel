@@ -1,7 +1,7 @@
 # Chapitre 13 : La Diffusion
 *Juin, J-10, dix jours avant l'élection*
 
-Le chapiteau puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied déniché dans un placard de lycée.
+Le chapiteau puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied .
 
 Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaient, recommençaient. Ses yeux étaient rouges.
 
@@ -39,7 +39,7 @@ Il regarda le mot. *Libre.* Il le barra.
 
 *La voici :*
 
-*Il n'y a pas eu d'élection. Il n'y a pas eu de campagne. Il n'y a eu qu'un algorithme qui a pris des milliards de données : vos données : et qui a construit un monde dans lequel vous deviez voter d'une certaine façon. Un monde dans lequel vous ne pouviez pas ne pas voter comme on le voulait.*
+*Il n'y a pas eu d'élection. Il n'y a pas eu de campagne. Il n'y a eu qu'un algorithme qui a pris des milliards de données : vos données : et qui a construit un monde dans lequel vous deviez voter d'une certaine façon.*
 
 
 *Écoutez. Pas moi. Écoutez les bruits que vous n'entendez pas. Les silences. Les informations qui disparaissent. Les gens qui disparaissent. Les questions qu'on ne pose plus.*
@@ -149,7 +149,7 @@ Ils ne sonnaient pas.
 
 À 21 heures 12, le premier téléphone sonna.
 
-Zara décrocha. Elle écouta. Elle dit :
+Zara décrocha. Elle écouta.
 
 
 Elle raccrocha. Elle regarda Gabriel.
@@ -185,7 +185,7 @@ Gabriel était seul dans le chapiteau. Les autres étaient partis boire du café
 
 Il décrocha.
 
-— Gabriel. C'est Kenza. Ils l'ont arrêtée.
+— Gabriel. C'est Zara. Ils ont arrêté Kenza.
 
 Il ne répondit pas.
 
