@@ -104,6 +104,10 @@ Classés par ordre d'apparition.
 **Citations :** Chapitre 6
 **Importance :** Gabriel lit ce livre pendant les trois jours où il se retire du monde. Le récit de George Orwell sur la guerre d'Espagne et la trahison des idéaux révolutionnaires résonne avec sa propre désillusion politique.
 
+#### Jacques Ellul — *La Technique ou l'Enjeu du siècle* (1954)
+**Citations :** Chapitre 16
+**Importance :** Ellul y analyse la technique non comme un outil mais comme une logique autonome qui transforme les moyens en fins. Amélie cite son œuvre dans le chapitre 16 pour expliquer que le Diléviathan n'est pas un complot mais l'accomplissement d'une logique entamée bien avant le numérique : l'efficacité pour l'efficacité, l'optimisation sans question.
+
 ### Concepts clés
 
 #### Le Diléviathan
