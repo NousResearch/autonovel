@@ -5,7 +5,7 @@ Le marché de Saint-Étienne sentait le café brûlé et les croissants réchauf
 Gabriel Moreau serrait des mains depuis deux heures, la paume moite sous la toile bleue du chapiteau. Le boulanger du stand huit lui parlait des prix de l'électricité : trente pour cent d'augmentation en un an, ses factures qui doublaient, son fils qui cherchait du travail à Lyon.
 
 
-Il disait ça à tout le monde. *Je vous écoute.* Pas les promesses. Les promesses creusaient des tombes électorales.
+Il disait ça à tout le monde. *Je vous écoute.* Pas de promesses. Les promesses creusaient des tombes électorales.
 
 Roussel secoua la tête, les doigts encore enfarinés.
 
@@ -13,10 +13,17 @@ Roussel secoua la tête, les doigts encore enfarinés.
 
 Roussel sourit malgré lui.
 
-La fille du boulanger, six ou sept ans, tirait sur la manche de son père. Ses doigts collaient de confiture de fraise. Gabriel s'accroupit devant elle.
+La fille du boulanger, six ou sept ans, tirait sur la manche de son père, ses doigts collés de confitures de fraise. Gabriel s'accroupit devant elle.
 
+— Tu aides ton papa, aujourd'hui ?
 
 La fille enfouit son visage dans le tablier de Roussel. Le boulanger rit.
+
+— Elle est timide. Mais elle reconnaît les visages. Elle vous a vu à la télévision, hier soir.
+
+— Et qu'est-ce qu'elle a pensé ?
+
+— Elle a dit que vous aviez l'air fatigué.
 
 
 
@@ -70,10 +77,31 @@ Marianne haussa les épaules.
 
 Gabriel regarda les chiffres. Le discours était décomposé en segments : *ouverture* (durée : 47 secondes, score : 68), *corps* (durée : 3 minutes 12, score : 74), *conclusion* (durée : 55 secondes, score : 71). Chaque mot analysé, classé, jugé.
 
+— Soixante-douze. C'était mieux que la semaine dernière, dit Marianne.
 
+Gabriel ne répondit pas.
 
+— La semaine dernière, t'as fait soixante-sept. Le logiciel disait que tu manquais de « vulnérabilité calibrée ».
 
-Il n'avait pas voulu le dire comme ça. Ça sortit tout seul.
+— La vulnérabilité calibrée.
+
+— Ouais. Faut que tu parles de ta mère. Des moments difficiles. Ça augmente le score.
+
+— Ma mère est morte, Marianne.
+
+— Je sais. C'est pour ça que ça marche.
+
+Il la regarda. Elle ne souriait pas.
+
+— Je ne vais pas faire mon deuil pour un algorithme, dit Gabriel.
+
+— Bien sûr que non. Mais si tu pouvais, tu sais, en parler un peu plus dans les discours... Le logiciel dit que les électeurs aiment quand tu es vulnérable. Ça crée de la confiance.
+
+— Le logiciel dit ça.
+
+— Oui.
+
+Gabriel se tourna vers la fenêtre.
 
 Elle baissa les yeux.
 
@@ -128,8 +156,6 @@ Il s'assit sur le lit. Il sortit son téléphone, chercha la vidéo modifiée.
 Il regarda les commentaires. La colère montait, vague après vague. Des gens qu'il ne connaissait pas, qui ne l'avaient jamais rencontré, qui le haïssaient maintenant pour des mots qu'il n'avait jamais prononcés.
 
 Il essaya de poster une nouvelle fois. Un fil, long, détaillé, avec des captures d'écran du discours original. Il mit dix minutes à l'écrire. Il le relut deux fois. Il publia.
-
-Rien.
 
 Il posa le téléphone sur la table de nuit. La chambre était silencieuse. Le panneau publicitaire continuait de briller à travers le rideau, projetant l'ombre d'Élisabeth Vernet sur le mur, immobile et souriante.
 
