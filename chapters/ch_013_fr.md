@@ -185,7 +185,7 @@ Gabriel était seul dans le chapiteau. Les autres étaient partis boire du café
 
 Il décrocha.
 
-— Gabriel. C'est Zara. Ils ont arrêté Kenza.
+— Gabriel. C'est Étienne. Ils ont arrêté Kenza.
 
 Il ne répondit pas.
 
