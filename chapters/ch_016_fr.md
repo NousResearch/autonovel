@@ -181,11 +181,11 @@ Gabriel resta silencieux un long moment.
 
 Les mots tournaient dans sa tête. Migration. Parallèle. Inutile.
 
-— Ça prend des générations, dit-il enfin.
+— Cela prendra des générations, dit-il enfin.
 
 — Oui.
 
-— On n’a pas des générations. Le système nous écrase maintenant. Les gens souffrent maintenant. Si je dis aux gens d’attendre, ils vont perdre espoir.
+— On n’a pas le temps d'attendre des générations. Le système nous écrase maintenant. Les gens souffrent maintenant. Si je dis aux gens d’attendre, ils vont perdre espoir.
 
 Amélie le regarda sans ciller.
 
