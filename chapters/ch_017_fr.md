@@ -15,7 +15,7 @@ Mais il savait que ça ne voulait rien dire.
 
 Les caméras visibles n'étaient jamais les vraies.
 
-Il s'adossa à un pilier de béton. Le froid traversait sa veste. Il posa la main sur sa poche intérieure, sentit le livre plat contre sa poitrine. Les graines dans un sachet plastique, à côté. Il ne savait pas pourquoi il les avait gardées. Un réflexe. Une superstition.
+Il s'adossa à un pilier de béton. Le froid traversait sa veste. Il posa la main sur sa poche intérieure, sentit le livre plat contre sa poitrine. Les graines dans un sachet plastique, à côté. Amélie les lui avait glissées en partant. « Pour que vous n'oubliiez pas. » Il ne savait pas pourquoi il les avait gardées. Un réflexe. Une superstition.
 
 Il regarda sa montre.
 
