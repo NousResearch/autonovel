@@ -286,9 +286,7 @@ Et s'il n'y avait pas de règles, alors tout était permis.
 
 Il regarda le téléphone.
 
-Il ne pressa pas le bouton.
-
-Mais il le garda dans sa main, sentant le plastique chauffer contre sa paume, sentant le poids de la décision qu'il n'avait pas encore prise, sentant la ligne qu'il n'avait pas encore franchie.
+Il le garda dans sa main, sentant le plastique chauffer contre sa paume, sentant le poids de la décision qu'il n'avait pas encore prise, sentant la ligne qu'il n'avait pas encore franchie.
 
 Les néons bourdonnaient.
 
