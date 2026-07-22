@@ -1,17 +1,17 @@
 # Chapitre 3 : La Cathédrale de Verre
-*Avril, J-55, deux mois avant l'election*
+*Avril, J-55, deux mois avant l'élection*
 
-Gabriel avait téléphoné le matin, depuis la cabine du tabac rue de Rennes — un geste vieux de vingt ans, le combiné collé à l'oreille, la pièce qui glissait dans la fente. Il avait demandé à parler à la Division des Affaires Publiques de VIVRE. Il avait dit s'appeler Gabriel Moreau, conseiller municipal, intéressé par un partenariat public-privé pour l'infrastructure numérique du 14e arrondissement.
+Gabriel avait téléphoné le matin, depuis la cabine du tabac rue de Rennes. Un geste vieux de vingt ans : le combiné collé à l'oreille, la pièce qui glissait dans la fente. Il avait demandé à parler à la Division des Affaires Publiques de VIVRE. Il avait dit s'appeler Gabriel Moreau, conseiller municipal, intéressé par un partenariat public-privé pour l'infrastructure numérique du 14e arrondissement.
 
 On lui avait donné un rendez-vous pour seize heures.
 
-Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le métal chaud et le passage des corps. Il monta l'escalier mécanique, cligna des yeux dans la lumière du jour, et la tour était là — quarante étages de verre miroir, si propre qu'elle semblait absorber le ciel plutôt que le refléter.
+Il arriva à La Défense à quinze heures quarante-cinq. La station sentait le métal chaud et le passage des corps. Il monta l'escalier mécanique, cligna des yeux dans la lumière du jour, et la tour était là, quarante étages de verre miroir, si propre qu'elle semblait absorber le ciel plutôt que le refléter.
 
 Il avait mis un costume qu'il ne portait plus depuis la campagne. Gris foncé. La chemise blanche repassée deux fois. La cravate qu'il détestait.
 
 La porte vitrée s'ouvrit sans qu'il la touche.
 
-L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les murs étaient des écrans — des publicités pour VivreSanté, VivreFinance, VivreConnect. Une femme souriait, les mains ouvertes, pendant qu'un texte défilait sous elle : *VIVRE vous accompagne dans chaque instant de votre vie.*
+L'intérieur était un atrium de marbre blanc et de lumière tamisée. Les murs étaient des écrans : des publicités pour VivreSanté, VivreFinance, VivreConnect. Une femme souriait, les mains ouvertes, pendant qu'un texte défilait sous elle : *VIVRE vous accompagne dans chaque instant de votre vie.*
 
 Gabriel s'approcha de la réception. La femme derrière le comptoir avait les cheveux tirés en arrière, un badge électronique qui clignotait doucement.
 
@@ -25,7 +25,7 @@ Il posa la main. La machine émit un son bref.
 
 — Vous êtes attendu au vingt-troisième étage. Prenez les ascenseurs à droite. Monsieur Delaunay viendra vous chercher.
 
-Le hall d'attente était un cercle de fauteuils blancs, disposés autour d'une table basse en verre. Pas d'horloges. Rien qui indiquait l'heure. Les écrans muraux diffusaient en boucle les mêmes publicités — un homme qui courait dans un parc, une femme qui consultait son compte bancaire sur son téléphone, une famille qui riait autour d'une table, la lumière dorée, les dents parfaites.
+Le hall d'attente était un cercle de fauteuils blancs, disposés autour d'une table basse en verre. Pas d'horloges. Rien qui indiquait l'heure. Les écrans muraux diffusaient en boucle les mêmes publicités : un homme qui courait dans un parc, une femme qui consultait son compte bancaire sur son téléphone, une famille qui riait autour d'une table, la lumière dorée, les dents parfaites.
 
 Gabriel compta les secondes entre chaque répétition.
 
@@ -63,7 +63,7 @@ Delaunay hochait la tête, les yeux fixés sur les chiffres qui montaient.
 
 — Passionnant.
 
-L'ascenseur s'arrêta. Les portes s'ouvrirent sur un couloir de verre et d'acier. Les murs étaient transparents — on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des jeunes hommes en chemise blanche. Des femmes en tailleur. Des badges qui brillaient.
+L'ascenseur s'arrêta. Les portes s'ouvrirent sur un couloir de verre et d'acier. Les murs étaient transparents : on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des jeunes hommes en chemise blanche. Des femmes en tailleur. Des badges qui brillaient.
 
 Delaunay le guida vers une salle de réunion. Une table ovale. Huit chaises. Un carafe d'eau sur un plateau d'argent.
 
@@ -73,7 +73,7 @@ Gabriel s'assit. Delaunay prit la chaise en face de lui, ouvrit un dossier vide,
 
 — Alors, parlez-moi de votre projet.
 
-Gabriel parla. Il décrivit des besoins, des budgets, des échéances. Il utilisa les mots qu'il avait appris dans les réunions municipales — *synergie*, *feuille de route*, *livrables*. Des mots qui ne voulaient rien dire et qui voulaient tout dire à la fois.
+Gabriel parla. Il décrivit des besoins, des budgets, des échéances. Il utilisa les mots qu'il avait appris dans les réunions municipales : *synergie*, *feuille de route*, *livrables*. Des mots qui ne voulaient rien dire et qui voulaient tout dire à la fois.
 
 Delaunay écoutait. Il prenait des notes que Gabriel ne pouvait pas lire. Il hochait la tête aux moments appropriés.
 
@@ -107,7 +107,7 @@ Il parlait comme s'il lisait un script. Les mots venaient trop facilement. La su
 
 — Je note quand même. On ne sait jamais.
 
-Il écrivit quelque chose dans son dossier. Le stylo bougeait avec précision. Gabriel regarda ses mains — pas de tremblement, pas de sueur.
+Il écrivit quelque chose dans son dossier. Le stylo bougeait avec précision. Gabriel regarda ses mains : pas de tremblement, pas de sueur.
 
 La conversation continua. Delaunay parla de *partenariats public-privé*, de *numérique responsable*, de *confiance des citoyens*. Les mots étaient lisses, polis, sans aspérités. On aurait dit un discours écrit par un comité, révisé par un avocat, approuvé par un directeur de la communication.
 
@@ -115,7 +115,7 @@ Gabriel écoutait en hochant la tête. Il regardait la carafe d'eau. Il regardai
 
 Il pensait à ce que Kenza avait dit. *Ils ne font pas de fautes.*
 
-Delaunay parlait encore. Sa bouche bougeait. Les mots sortaient. Gabriel les voyait comme des objets — des petites boules de verre qui roulaient sur la table, sans rien toucher, sans rien changer.
+Delaunay parlait encore. Sa bouche bougeait. Les mots sortaient. Gabriel les voyait comme des objets : des petites boules de verre qui roulaient sur la table, sans rien toucher, sans rien changer.
 
 — ...et c'est pour cela que nous sommes convaincus que notre solution peut vous aider.
 
@@ -153,7 +153,7 @@ Il regarda à droite. Un autre couloir. D'autres bureaux. Une porte ouverte.
 
 Il prit à droite.
 
-Le couloir était identique au précédent — verre, lumière, silence. Les mêmes bureaux, les mêmes écrans, les mêmes têtes penchées. Personne ne le regarda. Personne ne lui parla.
+Le couloir était identique au précédent : verre, lumière, silence. Les mêmes bureaux, les mêmes écrans, les mêmes têtes penchées. Personne ne le regarda. Personne ne lui parla.
 
 Il tourna à gauche. Puis à droite. Il passa devant une machine à café. Devant une plante verte dans un pot blanc. Devant une porte fermée avec un badge électronique.
 
@@ -313,7 +313,7 @@ Son nom.
 
 *0.92.*
 
-Il pensa à ce que ça voulait dire. *Probabilité de radicalisation.* Le mot était technique, clinique, mais il sentait la peur en dessous — la peur de ceux qui avaient inventé ce système, la peur de ceux qui l'avaient construit, la peur de ceux qui l'utilisaient.
+Il pensa à ce que ça voulait dire. *Probabilité de radicalisation.* Le mot était technique, clinique, mais il sentait la peur en dessous. La peur de ceux qui avaient inventé ce système, la peur de ceux qui l'avaient construit, la peur de ceux qui l'utilisaient.
 
 Ils avaient peur de lui.
 
