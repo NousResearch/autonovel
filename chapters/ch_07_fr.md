@@ -81,7 +81,7 @@ Gabriel vit d'abord une forme. Un réseau de points lumineux, comme une constell
 
 Gabriel regarda.
 
-Son nom. Gabriel Vasseur. Date de naissance. Lieu de naissance. Adresse actuelle. Adresses précédentes. Numéro de sécurité sociale. Numéro de passeport. Numéro de carte vitale. Numéro de compte bancaire. Numéro de téléphone. Opérateur téléphonique. Modèle de téléphone. Version du système d'exploitation.
+Son nom. Gabriel Moreau. Date de naissance. Lieu de naissance. Adresse actuelle. Adresses précédentes. Numéro de sécurité sociale. Numéro de passeport. Numéro de carte vitale. Numéro de compte bancaire. Numéro de téléphone. Opérateur téléphonique. Modèle de téléphone. Version du système d'exploitation.
 
 — Ça, ce sont les données qu'on trouve dans les fichiers publics, dit Zara. Ce que l'État sait de vous. Mais regardez.
 
@@ -231,7 +231,7 @@ Solène s'approcha. Elle posa une main sur l'épaule de Gabriel.
 
 Elle se dirigea vers un autre écran. Un ordinateur portable, ouvert, posé sur une caisse en plastique.
 
-— Pas les infrastructures. C'est trop dur à réparer. On sabote le modèle. On injecte du bruit. On crée des contradictions dans les données d'entraînement. On fait douter l'algorithme de ses propres prédictions.
+— Pas les infrastructures. On sabote le modèle. On injecte du bruit. On crée des contradictions dans les données d'entraînement. On fait douter l'algorithme de ses propres prédictions.
 
 Elle montra l'écran.
 
