@@ -1,5 +1,5 @@
 # Chapitre 18 : La nuit noire
-*Juin, J-1, veille de l'élection*
+*Juin, J-2, deux jours avant l'élection*
 
 > **Note de l'auteur.** La « nuit noire de l'âme » est un concept issu de la mystique chrétienne, popularisé par saint Jean de la Croix dans son poème *La Nuit obscure*. Il décrit le moment où le croyant, dépouillé de tout soutien extérieur et intérieur, fait l'expérience d'un vide absolu — et c'est dans ce vide que peut naître une foi qui ne dépend plus de rien.
 
@@ -21,7 +21,7 @@ Il regarda ses mains.
 
 Elles tremblaient.
 
-Pas de froid. De faim. Il n'avait pas mangé depuis le matin. Le sandwich qu'Amélie lui avait donné dans l'appartement. Cela lui semblait appartenir à une autre vie. À un autre homme.
+Pas de froid. De faim. Il n'avait pas mangé depuis le matin.
 
 Il remit ses mains dans ses poches.
 
@@ -147,7 +147,7 @@ Mais pour la première fois depuis des heures, Gabriel ne se sentit pas seul.
 
 Il n'était pas avec elle. Il ne la connaissait pas. Il ne saurait jamais son nom, ni ce qu'elle faisait dans cette gare, ni où elle allait.
 
-Mais pendant un instant, ils étaient deux êtres humains, assis dans le même espace, lisant le même livre, partageant la même nuit.
+Mais pendant un instant, ils étaient deux êtres humains, assis dans le même espace, ayant lu le même livre, partageant la même nuit.
 
 C'était assez.
 
@@ -257,15 +257,9 @@ La tonalité était forte, régulière. Un son qu'il n'avait pas entendu depuis 
 
 Il composa le numéro.
 
-Un. Deux. Trois.
-
 Ses doigts tournaient le cadran. Le mécanisme cliquetait sous son pouce.
 
-Quatre. Cinq. Six.
-
 Il entendit la sonnerie à l'autre bout du fil.
-
-Sept. Huit. Neuf.
 
 Une sonnerie. Deux.
 
