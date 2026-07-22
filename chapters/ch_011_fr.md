@@ -53,9 +53,9 @@ Zara leva les yeux. La flamme de la bougie dansait dans ses pupilles.
 
 ---
 
-Le jour se leva gris. La lumière filtrait par les fissures du toit, dessinait des rayons dans la poussière. Gabriel n'avait pas dormi. Il était resté assis, le dos contre le mur de pierre, à écouter les bruits de la nuit : le vent dans les arbres, les pas de Zara qui faisait le tour de la ferme toutes les heures, le grattement d'un animal dans le grenier.
+Le jour se leva, gris. La lumière filtrait par les fissures du toit, dessinait des rayons dans la poussière. Gabriel n'avait pas dormi. Il était resté assis, le dos contre le mur de pierre, à écouter les bruits de la nuit : le vent dans les arbres, les pas de Zara qui faisait le tour de la ferme toutes les heures, le grattement d'un animal dans le grenier.
 
-Les autres arrivèrent à l'aube. Étienne entra le premier, les épaules rentrées, les yeux rouges. Il portait un sac de sport et un talkie-walkie mort. Derrière lui, Solène, les cheveux en bataille, les mains tachées de cambouis. Et deux autres que Gabriel ne connaissait pas : un homme âgé, la soixantaine, avec une barbe grise, et une femme plus jeune, peut-être trente ans, qui portait un bébé dans un porte-bébé.
+Les autres arrivèrent à l'aube. Étienne entra le premier, les épaules rentrées, les yeux rouges. Il portait un sac de sport et un talkie-walkie. Derrière lui, Solène, les cheveux en bataille, les mains tachées de cambouis. Et deux autres que Gabriel ne connaissait pas : un homme âgé, la soixantaine, avec une barbe grise, et une femme plus jeune, peut-être trente ans, qui portait un bébé dans un porte-bébé.
 
 Le bébé pleurait. Un son aigu, régulier, comme une alarme.
 
@@ -131,7 +131,7 @@ Solène et Zara se disputaient. Leurs voix montaient, se croisaient, se heurtaie
 
 — On est déjà aveugles.
 
-Étienne n'intervenait pas. Il regardait le talkie-walkie mort. Il le tournait entre ses doigts. Il le posait. Le reprenait.
+Étienne n'intervenait pas. Il regardait le talkie-walkie. Il le tournait entre ses doigts. Il le posait. Le reprenait.
 
 — On peut pas décider maintenant, dit-il enfin. Pas comme ça. Pas à jeun. Il faut manger. Il faut dormir. Ensuite, on décide.
 
@@ -163,7 +163,7 @@ Gabriel regarda ses mains. Elles tremblaient un peu.
 
 ---
 
-Il trouva Étienne dehors, assis sur un muret de pierre sèche. Le vieil homme fumait une cigarette : la première que Gabriel lui voyait.
+Il trouva Étienne dehors, assis sur un muret de pierre sèche. Le vieil homme fumait une cigarette.
 
 — Je croyais que tu avais arrêté, dit Gabriel.
 
@@ -293,7 +293,7 @@ Elle marqua une pause.
 
 — Ça veut dire que je faisais acheter des choses aux gens. Je faisais regarder des choses aux gens. Je faisais voter pour des gens aux gens. Et j'étais douée. Très douée.
 
-Sa voix était plate, sans émotion. Comme si elle lisait un rapport.
+Sa voix était plate, sans émotion.
 
 — Je pouvais prédire ce que tu allais acheter dans les trois prochains jours. Je pouvais prédire ce que tu allais regarder. Je pouvais prédire pour qui tu allais voter. Avec une marge d'erreur de moins de cinq pour cent.
 
