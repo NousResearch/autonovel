@@ -1,7 +1,7 @@
 # Chapitre 13 : La Diffusion
 *Juin, J-10, dix jours avant l'élection*
 
-Le barn puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied déniché dans un placard de lycée.
+Le chapiteau puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied déniché dans un placard de lycée.
 
 Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaient, recommençaient. Ses yeux étaient rouges.
 
@@ -9,7 +9,7 @@ Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaien
 
 
 
-Zara entra dans le barn. Elle tenait une carte imprimée pliée en deux. Elle la déplia sur la table. Des cercles tracés au feutre rouge.
+Zara entra dans le chapiteau. Elle tenait une carte imprimée pliée en deux. Elle la déplia sur la table. Des cercles tracés au feutre rouge.
 
 
 Gabriel regarda les cercles.
@@ -67,7 +67,7 @@ Il serra les poings. La peau moite. Les jointures blanchies.
 
 ---
 
-Ils travaillèrent toute la journée. Solène testait le signal, montait sur le toit du barn, ajustait une antenne, redescendait. Le signal grésillait, faiblissait, revenait.
+Ils travaillèrent toute la journée. Solène testait le signal, montait sur le toit du chapiteau, ajustait une antenne, redescendait. Le signal grésillait, faiblissait, revenait.
 
 Gabriel répétait son texte. Dans sa tête. Il voulait que les mots deviennent une partie de lui.
 
@@ -126,7 +126,7 @@ Il regarda ses mains.
 
 Solène coupa le micro.
 
-Le barn était silencieux.
+Le chapiteau était silencieux.
 
 Puis quelqu'un applaudit. Une seule personne. Puis une autre. Puis plusieurs.
 
@@ -141,7 +141,7 @@ Gabriel se leva. Ses jambes tremblaient. Il s'appuya sur la table.
 
 L'attente dura une heure.
 
-Ils étaient assis dans le barn, autour des tables pliantes. Quelqu'un avait apporté du pain et du fromage. Gabriel mangea sans avoir faim. Il buvait de l'eau. Il regardait les téléphones posés sur la table.
+Ils étaient assis dans le chapiteau, autour des tables pliantes. Quelqu'un avait apporté du pain et du fromage. Gabriel mangea sans avoir faim. Il buvait de l'eau. Il regardait les téléphones posés sur la table.
 
 Ils ne sonnaient pas.
 
@@ -181,7 +181,7 @@ Gabriel regarda les téléphones. Ils continuaient de sonner.
 
 Le téléphone sonna à 23 heures 14.
 
-Gabriel était seul dans le barn. Les autres étaient partis boire du café dans la cuisine de la ferme. Il avait dit qu'il voulait rester. Le téléphone sonna.
+Gabriel était seul dans le chapiteau. Les autres étaient partis boire du café dans la cuisine de la ferme. Il avait dit qu'il voulait rester. Le téléphone sonna.
 
 Il décrocha.
 
@@ -215,7 +215,7 @@ Gabriel s'assit. La chaise craqua sous son poids.
 
 Il raccrocha.
 
-Le barn était silencieux. Les téléphones ne sonnaient plus. La nuit était noire derrière les fenêtres.
+Le chapiteau était silencieux. Les téléphones ne sonnaient plus. La nuit était noire derrière les fenêtres.
 
 Gabriel resta assis. Il regarda ses mains. Le broadcast avait fonctionné. Il avait parlé. Des gens l'avaient entendu. Des gens l'avaient cru. Mais ils avaient frappé en premier. Parce qu'elle avait trouvé, parce qu'elle avait copié, parce qu'elle avait envoyé avant qu'ils ne la prennent.
 
@@ -225,7 +225,7 @@ Il pensa à Kenza. À sa cellule. Au fichier qu'elle avait eu le temps de transm
 
 Il se leva.
 
-Il traversa le barn. Il ouvrit la porte.
+Il traversa le chapiteau. Il ouvrit la porte.
 
 L'air était froid. Les étoiles brillaient.
 
@@ -235,6 +235,6 @@ Le système avait frappé. Mais il avait frappé le vide. Kenza était en prison
 
 Gabriel respira.
 
-Il rentra dans le barn.
+Il rentra dans le chapiteau.
 
 Les téléphones sonnaient de nouveau.
