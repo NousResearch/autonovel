@@ -67,7 +67,7 @@ Le tabac était vide. Un vieux comptoir en formica, des paquets alignés derriè
 
 Gabriel prit un paquet de Gauloises, le posa sur le comptoir.
 
-— Ça fera huit cinquante.
+— Ça fera 13,80 €.
 
 Gabriel sortit un billet. La télévision changea d'image. Un visage apparut.
 
@@ -177,7 +177,6 @@ Il le posa sur le tableau de bord. Le regarda.
 
 Il attendit.
 
-Rien ne se passa. Le boîtier ne bougea pas. La voiture ne s'alluma pas. Les murs ne s'ouvrirent pas.
 
 Il n'y avait pas de réponse à attendre. Il n'y avait que lui, le boîtier, et la route vide.
 
@@ -191,7 +190,7 @@ Rien.
 
 Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'assit, regarda les collines.
 
-Il alluma la cigarette avec le briquet de la voiture. Toussa. La fumée était amère, chaude, désagréable. Il tira une deuxième fois, une troisième. Ses poumons protestaient. Il continua.
+Il alluma la cigarette avec l'allume-cigare de la voiture. Toussa. La fumée était amère, chaude, désagréable. Il tira une deuxième fois, une troisième. Ses poumons protestaient. Il continua.
 
 Cinquante-trois minutes plus tard, une camionnette blanche apparut au bout de la route.
 
@@ -289,11 +288,11 @@ La jeune femme s'assit à côté de lui. Elle posa ses mains à plat sur la tabl
 
 Les présentations furent brèves, mécaniques, comme si les mots étaient une formalité qu'il fallait expédier.
 
-La jeune femme s'appelait Zara. Elle était data scientist. Ancienne de Capgemini. Elle avait démissionné il y a deux ans, sans explication. Elle parlait d'une voix plate, les yeux fixes, comme si elle récitait un rapport.
+La jeune femme s'appelait Zara. Elle était data scientist. Ex Capgemini. Elle avait démissionné il y a deux ans, sans explication. Elle parlait d'une voix plate, les yeux fixes, comme si elle récitait un rapport.
 
 L'homme au sweat à capuche s'appelait Malik. Ingénieur réseau. Il avait travaillé sur la base de données nationale des identités. Il savait comment les fichiers étaient structurés, où étaient les failles, ce qu'on pouvait en tirer.
 
-La femme au stylo s'appelait Solène. Philosophe. Elle écrivait des textes que personne ne lisait, des manifestes que personne ne publiait. Elle les montra à Gabriel : des feuilles A4 couvertes d'une écriture serrée, des phrases barrées, des notes dans les marges.
+La femme au stylo s'appelait Solène. Philosophe. Elle écrivait des textes que personne ne lisait, des manifestes que personne ne publiait.
 
 — C'est nous, dit Zara. C'est tout ce qu'il reste.
 
