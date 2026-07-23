@@ -1,7 +1,7 @@
 # Chapitre 20 : La Préparation
 *Juin, J+1, lendemain de l'élection*
 
-> **Note de l'auteur.** Le concept de « couche de sécurité » dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
+> **Note de l'auteur.** Le concept de — couche de sécurité dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
 
 ---
 
@@ -9,37 +9,37 @@ La cave sentait le ciment humide et la poussière de plâtre.
 
 Zara poussa la porte en métal. La lumière du plafonnier vacilla, révélant trois visages tournés vers eux. Gabriel resta sur le seuil, la main sur le cadre, les doigts crispés sur la peinture écaillée.
 
-« C'est lui », dit Zara.
+— C'est lui, dit Zara.
 
 Un homme d'une quarantaine d'années se leva. Il portait des lunettes cerclées de métal et un sweat-shirt gris troué au coude. Ses mains étaient tachées de graisse : des ongles noirs, des cuticules abîmées.
 
-« Yannick », dit-il en tendant la main.
+— Yannick, dit-il en tendant la main.
 
 Gabriel la serra. La peau était calleuse, les doigts épais.
 
-« Fatima. »
+— Fatima.
 
 La femme qui parlait était assise dans un coin, sur un tabouret pliant. Elle avait un visage carré, des cheveux gris coupés court, et des yeux qui ne cillaient pas. Elle portait l'uniforme bleu foncé des agents de sécurité VIVRE : ou ce qui en restait. Le badge était retiré. Une tache plus claire sur le tissu marquait l'emplacement.
 
-« Elias. »
+— Elias.
 
 Le garçon était assis par terre, entouré de câbles et d'écrans. Il avait peut-être quinze ans. Peut-être seize. Impossible de savoir. Il leva la tête une seconde, hocha la direction de Gabriel, puis replongea dans ses écrans.
 
-« Il travaille toujours comme ça », dit Yannick. « Si tu veux son attention, il faut lui poser une question sur le protocole IP. »
+— Il travaille toujours comme ça, dit Yannick. — Si tu veux son attention, il faut lui poser une question sur le protocole IP.
 
 Gabriel regarda le garçon. Les doigts bougeaient sur le clavier, rapides, précis, comme ceux d'un pianiste.
 
-« Il est bon ? »
+— Il est bon ?
 
-« Le meilleur que j'aie jamais vu », dit Yannick. « Et j'ai formé des ingénieurs réseau pendant vingt ans. »
+— Le meilleur que j'aie jamais vu, dit Yannick. — Et j'ai formé des ingénieurs réseau pendant vingt ans.
 
 Zara ferma la porte derrière Gabriel. Le verrou claqua. Le bruit résonna dans la pièce, se répercuta sur les murs de parpaing.
 
-« On n'a pas beaucoup de temps », dit-elle.
+— On n'a pas beaucoup de temps, dit-elle.
 
 Elle s'assit à une table en bois, posa ses mains à plat sur la surface. Gabriel remarqua qu'elle avait les jointures blanches.
 
-« Explique-leur ce que tu as vu. »
+— Explique-leur ce que tu as vu.
 
 Gabriel parla.
 
@@ -53,119 +53,119 @@ Quand il eut fini, personne ne parla pendant un long moment.
 
 Yannick enleva ses lunettes, les essuya sur son sweat-shirt.
 
-« Merde », dit-il.
+— Merde, dit-il.
 
 Fatima ne dit rien. Elle regardait Gabriel avec ses yeux qui ne cillaient pas.
 
 Elias leva la tête.
 
-« La clé cryptographique, dit-il. Elle change toutes les douze heures. »
+— La clé cryptographique, dit-il. Elle change toutes les douze heures.
 
 Gabriel le regarda.
 
-« Tu es au courant ? »
+— Tu es au courant ?
 
-« Je surveille le trafic depuis six mois. Le générateur de nombres aléatoires a un biais. »
+— Je surveille le trafic depuis six mois. Le générateur de nombres aléatoires a un biais.
 
 Il tapota sur son clavier. Un graphique apparut sur l'écran : une courbe qui montait, descendait, montait encore, avec des pics irréguliers.
 
-« Regarde. La distribution n'est pas uniforme. Elle favorise les nombres pairs entre 3 heures et 15 heures. »
+— Regarde. La distribution n'est pas uniforme. Elle favorise les nombres pairs entre 3 heures et 15 heures.
 
-« Pourquoi ? » demanda Gabriel.
+— Pourquoi ? demanda Gabriel.
 
 Elias haussa les épaules.
 
-« Mauvaise implémentation. Peut-être une bibliothèque open source modifiée. Peut-être une contrainte matérielle. Peut-être une backdoor intentionnelle. »
+— Mauvaise implémentation. Peut-être une bibliothèque open source modifiée. Peut-être une contrainte matérielle. Peut-être une backdoor intentionnelle.
 
-« Une backdoor ? »
+— Une backdoor ?
 
-« Quelqu'un qui a laissé une porte ouverte pour lui-même. »
+— Quelqu'un qui a laissé une porte ouverte pour lui-même.
 
 Zara se pencha.
 
-« Tu peux prédire la clé ? »
+— Tu peux prédire la clé ?
 
-« Pour une fenêtre de douze heures, oui. »
+— Pour une fenêtre de douze heures, oui.
 
-« Laquelle ? »
+— Laquelle ?
 
-« Dimanche. 3 heures du matin à 15 heures. »
+— Dimanche. 3 heures du matin à 15 heures.
 
 Elle regarda Yannick.
 
-« On peut le faire à ce moment-là ? »
+— On peut le faire à ce moment-là ?
 
 Il compta sur ses doigts.
 
-« La sécurité est réduite le dimanche. Les gardes sont moins nombreux. Les rotations sont plus longues. »
+— La sécurité est réduite le dimanche. Les gardes sont moins nombreux. Les rotations sont plus longues.
 
-« Pourquoi ? »
+— Pourquoi ?
 
-« Parce que VIVRE croit que Dieu se repose le dimanche. »
+— Parce que VIVRE croit que Dieu se repose le dimanche.
 
 Fatima parla pour la première fois depuis que Gabriel était entré.
 
-« Le système biométrique, dit-elle. Je peux le contourner. »
+— Le système biométrique, dit-elle. Je peux le contourner.
 
 Tout le monde se tourna vers elle.
 
-« J'ai gardé mes accréditations. »
+— J'ai gardé mes accréditations.
 
 Zara plissa les yeux.
 
-« Depuis combien de temps tu es partie ? »
+— Depuis combien de temps tu es partie ?
 
-« Deux ans. »
+— Deux ans.
 
-« Et ils n'ont pas désactivé tes identifiants ? »
+— Et ils n'ont pas désactivé tes identifiants ?
 
 Fatima sourit. C'était un sourire qui ne touchait pas ses yeux.
 
-« VIVRE ne désactive jamais les anciens employés. Trop de paperasse. Trop de procédures. Trop de coûts. »
+— VIVRE ne désactive jamais les anciens employés. Trop de paperasse. Trop de procédures. Trop de coûts.
 
-« Et si quelqu'un vérifie ? »
+— Et si quelqu'un vérifie ?
 
-« Ils vérifient une fois par an. Le dernier audit date de trois mois. »
+— Ils vérifient une fois par an. Le dernier audit date de trois mois.
 
 Gabriel regarda ses mains. Les doigts tremblaient légèrement. Il les serra en poings.
 
-« La couche comportementale », dit-il. « Comment on la contourne ? »
+— La couche comportementale, dit-il. — Comment on la contourne ?
 
 Yannick se leva, alla dans un coin de la pièce, souleva une bâche. En dessous, il y avait un appareil métallique de la taille d'un boîtier de disque dur, avec des câbles qui pendaient de tous les côtés.
 
-« J'ai construit ça, dit-il. Ça imite le schéma comportemental d'un cadre VIVRE. »
+— J'ai construit ça, dit-il. Ça imite le schéma comportemental d'un cadre VIVRE.
 
-« Qu'est-ce que ça veut dire ? »
+— Qu'est-ce que ça veut dire ?
 
-« Ça veut dire que les capteurs de la tour détectent la façon dont tu marches, dont tu respires, dont ton cœur bat. Ils comparent ça à une base de données de profils autorisés. »
+— Ça veut dire que les capteurs de la tour détectent la façon dont tu marches, dont tu respires, dont ton cœur bat. Ils comparent ça à une base de données de profils autorisés.
 
 Il tapota l'appareil.
 
-« Celui-ci émet un signal qui imite le profil d'un vice-président. »
+— Celui-ci émet un signal qui imite le profil d'un vice-président.
 
-« Lequel ? »
+— Lequel ?
 
-« Jacques Moreau. Division des opérations. »
+— Jacques Moreau. Division des opérations.
 
-« Il est mort ? »
+— Il est mort ?
 
 Yannick hésita.
 
-« Pas encore. »
+— Pas encore.
 
 Gabriel comprit.
 
-« Tu veux que je porte ce truc ? »
+— Tu veux que je porte ce truc ?
 
-« Oui. »
+— Oui.
 
-« Et si ça ne marche pas ? »
+— Et si ça ne marche pas ?
 
 Yannick regarda Zara.
 
 Zara regarda Gabriel.
 
-« Alors tu seras seul », dit-elle.
+— Alors tu seras seul, dit-elle.
 
 ---
 
@@ -199,59 +199,59 @@ Il ne savait pas si c'était la peur ou autre chose.
 
 Yannick vint s'asseoir à côté de lui. Il tendit une tasse de café.
 
-« Tiens. »
+— Tiens.
 
 Gabriel prit la tasse. Le métal était chaud. Il but une gorgée. Le café était amer, trop fort, avec un goût de brûlé.
 
-« C'est dégueulasse », dit Gabriel.
+— C'est dégueulasse, dit Gabriel.
 
-« Oui », dit Yannick. « C'est fait exprès. Comme ça tu ne bois pas trop et tu restes éveillé. »
+— Oui, dit Yannick. — C'est fait exprès. Comme ça tu ne bois pas trop et tu restes éveillé.
 
 Ils restèrent silencieux un moment.
 
-« Tu as peur ? » demanda Yannick.
+— Tu as peur ? demanda Yannick.
 
 Gabriel regarda le café.
 
-« Oui. »
+— Oui.
 
-« Bien. »
+— Bien.
 
-« Pourquoi ? »
+— Pourquoi ?
 
 Yannick haussa les épaules.
 
-« Parce que les gens qui n'ont pas peur font des erreurs. Les gens qui ont peur font attention. »
+— Parce que les gens qui n'ont pas peur font des erreurs. Les gens qui ont peur font attention.
 
 Il but une gorgée de son café.
 
-« Et parce que la peur, c'est le signe que tu sais ce que tu risques. »
+— Et parce que la peur, c'est le signe que tu sais ce que tu risques.
 
 Gabriel le regarda.
 
-« Et toi ? »
+— Et toi ?
 
-« Quoi, moi ? »
+— Quoi, moi ?
 
-« Tu as peur ? »
+— Tu as peur ?
 
 Yannick regarda ses mains. Les doigts tachés de graisse. Les cicatrices sur les phalanges.
 
-« Tous les jours. »
+— Tous les jours.
 
-« Et tu continues quand même ? »
+— Et tu continues quand même ?
 
-« Oui. »
+— Oui.
 
-« Pourquoi ? »
+— Pourquoi ?
 
 Yannick vida sa tasse.
 
-« Parce que j'ai une fille. Et parce que je ne veux pas qu'elle grandisse dans un monde où son avenir est écrit par un algorithme. »
+— Parce que j'ai une fille. Et parce que je ne veux pas qu'elle grandisse dans un monde où son avenir est écrit par un algorithme.
 
 Il se leva.
 
-« Et toi, Gabriel ? »
+— Et toi, Gabriel ?
 
 Gabriel ne répondit pas.
 
@@ -263,29 +263,29 @@ Fatima vint le voir une heure plus tard.
 
 Elle tenait un badge dans sa main. Un badge VIVRE, avec une photo, un nom, un code-barres.
 
-« Tiens. »
+— Tiens.
 
 Gabriel prit le badge. La photo était la sienne. Le nom était un nom qu'il ne connaissait pas.
 
-« Qui est-ce ? »
+— Qui est-ce ?
 
-« Un employé de la maintenance. Il travaille le dimanche. Il a accès à tous les étages. »
+— Un employé de la maintenance. Il travaille le dimanche. Il a accès à tous les étages.
 
-« Et lui ? »
+— Et lui ?
 
-« Il est en vacances. Il ne le saura pas. »
+— Il est en vacances. Il ne le saura pas.
 
 Gabriel regarda la photo. Il avait l'air plus jeune sur l'image. Plus propre. Plus innocent.
 
-« Ça va marcher ? »
+— Ça va marcher ?
 
 Fatima le regarda avec ses yeux qui ne cillaient pas.
 
-« Le système biométrique, oui. Le système comportemental, peut-être. Le système cryptographique, on verra. »
+— Le système biométrique, oui. Le système comportemental, peut-être. Le système cryptographique, on verra.
 
-« Et si ça ne marche pas ? »
+— Et si ça ne marche pas ?
 
-« Alors tu seras seul. »
+— Alors tu seras seul.
 
 C'était la même phrase que Zara avait dite.
 
@@ -299,51 +299,51 @@ Il resta assis par terre, entouré de câbles et d'écrans, les doigts sur le cl
 
 Gabriel s'approcha de lui.
 
-« Elias. »
+— Elias.
 
 Le garçon leva la tête.
 
-« Quoi ? »
+— Quoi ?
 
-« Tu es sûr pour la clé ? »
+— Tu es sûr pour la clé ?
 
 Elias le regarda comme s'il venait de lui demander si le ciel était bleu.
 
-« Oui. »
+— Oui.
 
-« Comment tu peux être sûr ? »
+— Comment tu peux être sûr ?
 
 Elias soupira. Il se tourna vers son écran, tapota quelques touches. Un graphique apparut : une série de points qui formaient une courbe parfaitement régulière.
 
-« Regarde. Le générateur produit des nombres pseudo-aléatoires. Mais il y a un pattern. Un biais statistique. Une préférence pour certaines valeurs. »
+— Regarde. Le générateur produit des nombres pseudo-aléatoires. Mais il y a un pattern. Un biais statistique. Une préférence pour certaines valeurs.
 
-« Et tu peux exploiter ça ? »
+— Et tu peux exploiter ça ?
 
-« Oui. »
+— Oui.
 
-« Pourquoi VIVRE n'a pas corrigé le bogue ? »
+— Pourquoi VIVRE n'a pas corrigé le bogue ?
 
 Elias haussa les épaules.
 
-« Peut-être qu'ils ne l'ont pas vu. Peut-être qu'ils l'ont vu et qu'ils s'en fichent. Peut-être que c'est intentionnel. »
+— Peut-être qu'ils ne l'ont pas vu. Peut-être qu'ils l'ont vu et qu'ils s'en fichent. Peut-être que c'est intentionnel.
 
-« Qu'est-ce que tu veux dire ? »
+— Qu'est-ce que tu veux dire ?
 
 Elias le regarda.
 
-« Peut-être que quelqu'un a laissé une porte ouverte. Pour lui-même. Pour pouvoir entrer quand il veut. »
+— Peut-être que quelqu'un a laissé une porte ouverte. Pour lui-même. Pour pouvoir entrer quand il veut.
 
 Gabriel sentit un frisson lui parcourir le dos.
 
-« Qui ? »
+— Qui ?
 
 Elias haussa les épaules.
 
-« Je ne sais pas. Mais si je peux le voir, d'autres peuvent le voir aussi. »
+— Je ne sais pas. Mais si je peux le voir, d'autres peuvent le voir aussi.
 
 Il se tourna vers son écran.
 
-« Maintenant, laisse-moi travailler. J'ai besoin de calculer la clé exacte. »
+— Maintenant, laisse-moi travailler. J'ai besoin de calculer la clé exacte.
 
 Gabriel recula.
 
@@ -441,147 +441,147 @@ Il ne savait pas si ça marcherait.
 
 Mais il savait qu'il allait essayer.
 
-« Gabriel. »
+— Gabriel.
 
 La voix de Zara, basse, à peine un murmure.
 
-« Quoi ? »
+— Quoi ?
 
-« Tu as peur ? »
+— Tu as peur ?
 
 Il resta silencieux un moment.
 
-« Oui. »
+— Oui.
 
 Elle bougea dans l'obscurité. Il entendit le frottement de ses vêtements contre le mur.
 
-« Bien. »
+— Bien.
 
-« Pourquoi ? »
+— Pourquoi ?
 
-« Parce que les gens qui ont peur font attention. »
+— Parce que les gens qui ont peur font attention.
 
 Il pensa à ce que Yannick avait dit.
 
-« Zara. »
+— Zara.
 
-« Quoi ? »
+— Quoi ?
 
-« Tu as peur ? »
+— Tu as peur ?
 
 Silence.
 
-« Oui. »
+— Oui.
 
-« Et tu continues quand même ? »
+— Et tu continues quand même ?
 
 Elle bougea.
 
-« Oui. »
+— Oui.
 
-« Pourquoi ? »
+— Pourquoi ?
 
 Il l'entendit prendre une inspiration.
 
-« Parce que quelqu'un doit le faire. »
+— Parce que quelqu'un doit le faire.
 
-« Ce n'est pas une réponse. »
+— Ce n'est pas une réponse.
 
 Elle rit doucement, un bruit sec, sans joie.
 
-« Non. »
+— Non.
 
-« Alors ? »
+— Alors ?
 
 Silence.
 
-« Parce que j'ai vu ce que VIVRE fait aux gens. »
+— Parce que j'ai vu ce que VIVRE fait aux gens.
 
-« Tu l'as déjà dit. »
+— Tu l'as déjà dit.
 
-« Oui. »
+— Oui.
 
-« Et ? »
+— Et ?
 
 Elle se tourna vers lui. Dans l'obscurité, il voyait juste la forme de son visage, la ligne de son épaule.
 
-« Parce que j'ai vu ce que ça fait à une personne de savoir que son avenir est déjà écrit. »
+— Parce que j'ai vu ce que ça fait à une personne de savoir que son avenir est déjà écrit.
 
-« Tu l'as déjà dit aussi. »
+— Tu l'as déjà dit aussi.
 
-« Oui. »
+— Oui.
 
-« Alors pourquoi tu le répètes ? »
+— Alors pourquoi tu le répètes ?
 
 Elle resta silencieuse un moment.
 
-« Parce que je ne sais pas comment le dire autrement. »
+— Parce que je ne sais pas comment le dire autrement.
 
 Gabriel regarda le plafond.
 
 Les ombres dansaient sur le ciment.
 
-« Zara. »
+— Zara.
 
-« Quoi ? »
+— Quoi ?
 
-« Est-ce que tu crois qu'on va réussir ? »
+— Est-ce que tu crois qu'on va réussir ?
 
 Silence.
 
-« Je ne sais pas. »
+— Je ne sais pas.
 
-« Mais tu continues quand même ? »
+— Mais tu continues quand même ?
 
-« Oui. »
+— Oui.
 
-« Pourquoi ? »
+— Pourquoi ?
 
 Elle se leva. Il entendit ses pas sur le ciment. Elle s'approcha de son lit de camp.
 
-« Parce que si on ne continue pas, alors ils ont gagné. »
+— Parce que si on ne continue pas, alors ils ont gagné.
 
 Elle s'accroupit à côté de lui.
 
-« Et parce que j'ai promis à Solène que je le ferais. »
+— Et parce que j'ai promis à Solène que je le ferais.
 
 Gabriel la regarda.
 
-« Elle t'a demandé de le faire ? »
+— Elle t'a demandé de le faire ?
 
-« Oui. »
+— Oui.
 
-« Quand ? »
+— Quand ?
 
-« Avant qu'elle disparaisse. »
+— Avant qu'elle disparaisse.
 
-« Qu'est-ce qu'elle t'a dit ? »
+— Qu'est-ce qu'elle t'a dit ?
 
 Zara resta silencieuse un moment.
 
-« Elle m'a dit : "Prends soin de lui." »
+— Elle m'a dit : "Prends soin de lui."
 
 Gabriel sentit quelque chose se serrer dans sa poitrine.
 
-« Elle parlait de moi ? »
+— Elle parlait de moi ?
 
-« Oui. »
+— Oui.
 
-« Pourquoi ? »
+— Pourquoi ?
 
-« Parce que tu es important. »
+— Parce que tu es important.
 
-« Pourquoi ? »
+— Pourquoi ?
 
 Zara soupira.
 
-« Parce que tu es le seul qui peut entrer. »
+— Parce que tu es le seul qui peut entrer.
 
 Gabriel la regarda.
 
-« Pourquoi moi ? »
+— Pourquoi moi ?
 
-« Parce que tu n'as rien à perdre. »
+— Parce que tu n'as rien à perdre.
 
 Il pensa à sa mère.
 
@@ -589,25 +589,25 @@ Il pensa à la maison.
 
 Il pensa à tout ce qu'il avait déjà perdu.
 
-« Ce n'est pas vrai », dit-il.
+— Ce n'est pas vrai, dit-il.
 
-« Quoi ? »
+— Quoi ?
 
-« J'ai des choses à perdre. »
+— J'ai des choses à perdre.
 
-« Quoi ? »
+— Quoi ?
 
 Il réfléchit.
 
-« Je ne sais pas. »
+— Je ne sais pas.
 
 Elle posa sa main sur son bras.
 
-« Alors trouve-le. Parce que c'est la seule chose qui te permettra de continuer. »
+— Alors trouve-le. Parce que c'est la seule chose qui te permettra de continuer.
 
 Elle se leva.
 
-« Maintenant, dors. Demain, on commence. »
+— Maintenant, dors. Demain, on commence.
 
 Elle retourna dans son coin.
 
