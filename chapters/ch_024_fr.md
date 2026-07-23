@@ -3,7 +3,7 @@
 
 La première semaine passa comme une respiration.
 
-Gabriel avait cessé de compter les jours. Il avait cessé de regarder l'écran. Il avait cessé d'attendre quelque chose — un procès, un transfert, une libération. Il s'était installé dans la cellule comme on s'installe dans une chambre d'hôpital. Le corps accepte l'espace qu'on lui donne.
+Gabriel avait cessé de compter les jours. Il avait cessé de regarder l'écran. Il avait cessé d'attendre quelque chose : un procès, un transfert, une libération. Il s'était installé dans la cellule comme on s'installe dans une chambre d'hôpital. Le corps accepte l'espace qu'on lui donne.
 
 Les gardiens ne parlaient pas. Ils glissaient les plateaux par la fente. Ils vérifiaient le judas. Ils faisaient leur ronde comme des poissons dans un aquarium. Parfois, l'un d'eux s'attardait une seconde de plus devant la porte. Gabriel sentait le regard à travers le métal. Il ne savait pas si c'était de la curiosité ou de la haine.
 
@@ -43,7 +43,7 @@ Elle était assise.
 
 Dr. Amélie Fontaine.
 
-Elle portait un manteau gris, une écharpe rouge. Ses mains étaient posées sur la table, l'une sur l'autre, calmes. Elle avait l'air fatiguée — des cernes sous les yeux, une ride entre les sourcils — mais elle souriait.
+Elle portait un manteau gris, une écharpe rouge. Ses mains étaient posées sur la table, l'une sur l'autre, calmes. Elle avait l'air fatiguée, des cernes sous les yeux, une ride entre les sourcils, mais elle souriait.
 
 Gabriel s'assit en face d'elle.
 
@@ -109,7 +109,7 @@ Gabriel regarda le téléphone. Il pensa à Solène. Il pensa à la salle des se
 
 — Assez pour que les graines prennent racine.
 
-Elle ouvrit son sac. Elle en sortit un objet — un carré de papier brun, épais, noué avec une ficelle. Elle le poussa vers lui.
+Elle ouvrit son sac. Elle en sortit un objet, un carré de papier brun, épais, noué avec une ficelle. Elle le poussa vers lui.
 
 — C'est pour vous.
 
@@ -191,7 +191,7 @@ Il écrivit la nuit entière.
 
 Les jours suivants, il écrivit.
 
-Il écrivit pendant les repas. Il écrivit pendant les rondes. Il écrivit quand l'écran montrait les nouvelles — les premières mesures du nouveau gouvernement, l'élection de Vernet confirmée, la promesse d'un *— retour à l'ordre*.
+Il écrivit pendant les repas. Il écrivit pendant les rondes. Il écrivit quand l'écran montrait les nouvelles ; les premières mesures du nouveau gouvernement, l'élection de Vernet confirmée, la promesse d'un *— retour à l'ordre*.
 
 Il n'écoutait pas.
 
