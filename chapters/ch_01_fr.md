@@ -32,7 +32,9 @@ Gabriel se releva. La fatigue, il la sentait dans les os, dans le creux des geno
 
 — Elle a raison.
 
-Il acheta trois pains au chocolat, serra encore la main de Roussel, et continua sa route entre les stands. Les tentes claquaient sous le vent d'octobre. Quelqu'un criait le prix des pommes, deux euros cinquante le kilo, et une vieille femme avec un cabas à roulettes comptait ses pièces une par une. Le micro était froid. Gabriel monta sur l'estrade aménagée entre le stand de fromages et celui de la poissonnerie. Derrière lui, la banderole annonçait:
+Il acheta trois pains au chocolat, serra encore la main de Roussel, et continua sa route entre les stands. Les tentes claquaient sous le vent d'octobre. Quelqu'un criait le prix des pommes, deux euros cinquante le kilo, et une vieille femme avec un cabas à roulettes comptait ses pièces une par une.
+
+Le micro était froid. Gabriel monta sur l'estrade aménagée entre le stand de fromages et celui de la poissonnerie. Derrière lui, la banderole annonçait:
 **MOREAU — LA FRANCE A BESOIN DE RESPIRER**. Les lettres bleues commençaient à s'écailler au niveau du *R*.
 
 Il attendit que la foule se tasse. Cinquante personnes, peut-être soixante. Pas mal pour un mardi matin dans la Loire.
@@ -159,13 +161,27 @@ Le van s'arrêta à un feu rouge. Dehors, un homme traversait la rue avec un cad
 
 — Soixante-douze, répéta Marianne. Pas mal.
 
-L'hôtel s'appelait Le Terminus. C'était un bâtiment des années soixante-dix, avec une façade en béton brut et un hall qui sentait la moquette humide et le café instantané. La réceptionniste lui tendit la clé sans lever les yeux de son écran. Il monta au troisième étage, poussa la porte de la chambre 312. La fenêtre donnait sur un parking. Et au-dessus du parking, un panneau publicitaire. Élisabeth Vernet souriait dans la lumière artificielle. Ses cheveux blonds, son tailleur bleu marine, ses dents parfaites. À côté d'elle, le logo de VIVRE: deux lettres entrelacées, un V et un V, qui formaient une sorte d'infini.
+L'hôtel s'appelait Le Terminus. C'était un bâtiment des années soixante-dix, avec une façade en béton brut et un hall qui sentait la moquette humide et le café instantané. La réceptionniste lui tendit la clé sans lever les yeux de son écran. Il monta au troisième étage, poussa la porte de la chambre 312.
+
+La fenêtre donnait sur un parking.
+
+Et au-dessus du parking, un panneau publicitaire. Élisabeth Vernet souriait dans la lumière artificielle. Ses cheveux blonds, son tailleur bleu marine, ses dents parfaites. À côté d'elle, le logo de VIVRE: deux lettres entrelacées, un V et un V, qui formaient une sorte d'infini.
 *VIVRE. La technologie au service de la France.*
 
-Gabriel tira les rideaux. Le tissu était trop fin. La lumière du néon traversait le coton, projetant l'ombre du panneau sur le mur de la chambre: le visage de son adversaire, agrandi, déformé, qui bougeait à peine quand le vent secouait le store. Il s'assit sur le lit. Le matelas était trop mou. Il sortit son téléphone, chercha la vidéo modifiée. Il la regarda en entier. Son visage. Sa voix. Ses mots, tordus. Il regarda les commentaires. La colère montait, vague après vague. Des gens qu'il ne connaissait pas, qui ne l'avaient jamais rencontré, qui le haïssaient maintenant pour des mots qu'il n'avait jamais prononcés. Il essaya de poster une nouvelle fois. Un fil, long, détaillé, avec des captures d'écran du discours original. Il mit dix minutes à l'écrire. Il le relut deux fois. Il publia. Rien. Un like. Deux likes. Puis plus rien. Il rafraîchit. La publication était toujours là, mais les algorithmes ne la montraient pas. Elle existait sans exister. Comme un cri dans une pièce vide. Il posa le téléphone sur la table de nuit. La chambre était silencieuse. Le radiateur cliquetait. Dehors, une voiture passait, ses phares balayant le plafond. Le panneau publicitaire continuait de briller à travers le rideau, projetant l'ombre d'Élisabeth Vernet sur le mur, immobile et souriante. Gabriel éteignit la lumière. L'ombre ne disparut pas. Elle resta là, sur le plâtre blanc, plus nette que dans le jour. Le néon traversait le tissu, dessinait les contours du visage, des épaules, du logo VIVRE qui pulsait doucement: une respiration artificielle, régulière, infinie. Il resta allongé dans le noir à regarder l'ombre. La femme du marché. Ses lèvres qui bougeaient avant les siennes. Les mots qu'il n'avait pas dits. Le score. Soixante-douze.
+Gabriel tira les rideaux. Le tissu était trop fin. La lumière du néon traversait le coton, projetant l'ombre du panneau sur le mur de la chambre: le visage de son adversaire, agrandi, déformé, qui bougeait à peine quand le vent secouait le store.
+
+Il s'assit sur le lit. Le matelas était trop mou. Il sortit son téléphone, chercha la vidéo modifiée. Il la regarda en entier. Son visage. Sa voix. Ses mots, tordus. Il regarda les commentaires. La colère montait, vague après vague. Des gens qu'il ne connaissait pas, qui ne l'avaient jamais rencontré, qui le haïssaient maintenant pour des mots qu'il n'avait jamais prononcés.
+
+Il essaya de poster une nouvelle fois. Un fil, long, détaillé, avec des captures d'écran du discours original. Il mit dix minutes à l'écrire. Il le relut deux fois. Il publia. Rien. Un like. Deux likes. Puis plus rien. Il rafraîchit. La publication était toujours là, mais les algorithmes ne la montraient pas. Elle existait sans exister. Comme un cri dans une pièce vide.
+
+Il posa le téléphone sur la table de nuit. La chambre était silencieuse. Le radiateur cliquetait. Dehors, une voiture passait, ses phares balayant le plafond. Le panneau publicitaire continuait de briller à travers le rideau, projetant l'ombre d'Élisabeth Vernet sur le mur, immobile et souriante.
+
+Gabriel éteignit la lumière. L'ombre ne disparut pas. Elle resta là, sur le plâtre blanc, plus nette que dans le jour. Le néon traversait le tissu, dessinait les contours du visage, des épaules, du logo VIVRE qui pulsait doucement: une respiration artificielle, régulière, infinie. Il resta allongé dans le noir à regarder l'ombre. La femme du marché. Ses lèvres qui bougeaient avant les siennes. Les mots qu'il n'avait pas dits. Le score. Soixante-douze.
 *Pas mal pour un mardi.*
 
-Quelque chose clochait. Il ne savait pas quoi. Mais ça clochait. Le plafond était fissuré. Une longue craquelure partait du coin de la fenêtre et serpentait jusqu'au milieu de la pièce, comme une carte de rivière sur un territoire inconnu. Il la suivit des yeux jusqu'à ce que ses paupières deviennent lourdes. L'ombre d'Élisabeth Vernet souriait toujours. Il ferma les yeux. Le discours recommença dans sa tête, les mots en boucle, trente et une fois, trente-deux fois, jusqu'à ce qu'il ne sache plus s'il les avait vraiment dits ou s'ils avaient toujours été là, écrits par quelqu'un d'autre, attendant qu'il les prononce.
+Quelque chose clochait. Il ne savait pas quoi. Mais ça clochait. Le plafond était fissuré. Une longue craquelure partait du coin de la fenêtre et serpentait jusqu'au milieu de la pièce, comme une carte de rivière sur un territoire inconnu.
+
+Il la suivit des yeux jusqu'à ce que ses paupières deviennent lourdes. L'ombre d'Élisabeth Vernet souriait toujours. Il ferma les yeux. Le discours recommença dans sa tête, les mots en boucle, trente et une fois, trente-deux fois, jusqu'à ce qu'il ne sache plus s'il les avait vraiment dits ou s'ils avaient toujours été là, écrits par quelqu'un d'autre, attendant qu'il les prononce.
 *La France a besoin de respirer.*
 
 Il ouvrit les yeux.
@@ -174,7 +190,15 @@ L'ombre avait bougé.
 
 Un frisson lui parcourut l'échine. La chair de poule. Il savait que c'était impossible. Il savait que le panneau était fixe, que le rideau ne bougeait pas. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: était plus grande qu'avant. Plus proche.
 
-Non. Impossible. Le panneau était fixe. Le rideau était immobile. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: semblait différente. Plus grande. Plus proche. Il se leva, écarta le rideau d'un geste sec. Le panneau était normal. Élisabeth Vernet souriait, figée dans sa pose, le logo VIVRE à côté d'elle. Rien n'avait changé. Il laissa retomber le rideau. L'ombre revint. Il resta debout devant la fenêtre à la regarder. Le néon bourdonnait. Le radiateur cliquetait. Quelque part dans l'hôtel, une porte claquait, des voix étouffées, le rire de quelqu'un qui ne savait pas encore que demain serait pareil. Il retourna s'asseoir sur le lit. Le téléphone vibra. Un message de Marianne.
+Non. Impossible. Le panneau était fixe. Le rideau était immobile. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: semblait différente. Plus grande. Plus proche.
+
+Il se leva, écarta le rideau d'un geste sec. Le panneau était normal. Élisabeth Vernet souriait, figée dans sa pose, le logo VIVRE à côté d'elle. Rien n'avait changé.
+
+Il laissa retomber le rideau. L'ombre revint.
+
+Il resta debout devant la fenêtre à la regarder. Le néon bourdonnait. Le radiateur cliquetait. Quelque part dans l'hôtel, une porte claquait, des voix étouffées, le rire de quelqu'un qui ne savait pas encore que demain serait pareil.
+
+Il retourna s'asseoir sur le lit. Le téléphone vibra. Un message de Marianne.
 *Demain, 7h. Réunion stratégique. Lucien veut parler de la vidéo.*
 
 Il ne répondit pas. Il regarda l'ombre jusqu'à ce que ses yeux le brûlent. Puis il regarda le plafond. La fissure. La rivière.
