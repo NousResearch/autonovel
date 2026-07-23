@@ -46,7 +46,13 @@ La foule rit. Ils savaient que c'était faux. Les discours n'étaient jamais cou
 Les mots sortaient tout seuls maintenant. Trente et unième fois. Il les avait prononcés dans une salle des fêtes à Chambéry, sur un parking à Valence, devant trois retraités et un chien à Privas. Les phrases s'enchaînaient avec une précision mécanique: l'asphyxie administrative, l'étouffement fiscal, le souffle coupé des classes moyennes.
 *La France étouffe. Je veux qu'elle respire.*
 
-La métaphore fonctionnait. Les gens hochaient la tête. Un homme dans le public applaudit au mauvais moment: il avait une demi-seconde d'avance sur la phrase. Gabriel le nota mentalement. C'était un partisan, quelqu'un qui connaissait le texte. Il continua. Trois minutes. Les points clés: le pouvoir d'achat, la souveraineté industrielle, la fin du mépris technocratique. Rien qu'il n'ait dit cent fois. Rien que ses adversaires ne puissent contredire sans paraître défendre le système. Puis il la vit. Troisième rang, côté gauche. Une femme d'une cinquantaine d'années, manteau gris, cheveux courts. Elle le regardait fixement. Ses lèvres bougeaient. Elle récitait son discours. Pas les mots d'approbation: les mots exacts. Elle les prononçait en même temps que lui, avec une synchronisation parfaite. Quand il dit *« nos campagnes qu'on assassine »*, elle dit *« nos campagnes qu'on assassine »*, une fraction de seconde avant qu'il finisse la phrase. Gabriel marqua une pause.
+La métaphore fonctionnait. Les gens hochaient la tête. Un homme dans le public applaudit au mauvais moment: il avait une demi-seconde d'avance sur la phrase. Gabriel le nota mentalement. C'était un partisan, quelqu'un qui connaissait le texte.
+
+Il continua. Trois minutes. Les points clés: le pouvoir d'achat, la souveraineté industrielle, la fin du mépris technocratique. Rien qu'il n'ait dit cent fois. Rien que ses adversaires ne puissent contredire sans paraître défendre le système.
+
+Puis il la vit. Troisième rang, côté gauche. Une femme d'une cinquantaine d'années, manteau gris, cheveux courts. Elle le regardait fixement. Ses lèvres bougeaient. Elle récitait son discours. Pas les mots d'approbation: les mots exacts.
+
+Elle les prononçait en même temps que lui, avec une synchronisation parfaite. Quand il dit *« nos campagnes qu'on assassine »*, elle dit *« nos campagnes qu'on assassine »*, une fraction de seconde avant qu'il finisse la phrase. Gabriel marqua une pause.
 
 Un vide. Dans sa tête. Dans sa poitrine. Les mots qu'il s'apprêtait à dire: déjà dans la bouche: il les voyait sortir d'elle, comme si elle les avait pris avant lui. Une fraction de seconde où il ne sut plus qui parlait. Qui écoutait. Qui écrivait ce texte.
 
