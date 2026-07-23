@@ -1,7 +1,7 @@
 # Chapitre 20 : La Préparation
 *Juin, J+1, lendemain de l'élection*
 
-> **Note de l'auteur.** Le concept de — couche de sécurité dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
+> **Note de l'auteur.** Le concept de *couche de sécurité* dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.
 
 ---
 
