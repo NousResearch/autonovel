@@ -126,6 +126,10 @@ Classés par ordre d'apparition.
 **Citations :** Chapitre 16
 **Importance :** Ellul y analyse la technique non comme un outil mais comme une logique autonome qui transforme les moyens en fins. Amélie cite son œuvre dans le chapitre 16 pour expliquer que le Diléviathan n'est pas un complot mais l'accomplissement d'une logique entamée bien avant le numérique : l'efficacité pour l'efficacité, l'optimisation sans question.
 
+#### Bruce Schneier — *Practical Cryptography* (Wiley, 2003)
+**Citations :** Chapitre 20 (note d'auteur)
+**Importance :** Schneier est l'une des plus grandes autorités mondiales en cryptographie et sécurité des systèmes. Le concept de *sécurité en profondeur* (defense in depth) qu'il a popularisé est utilisé dans le chapitre 20 pour décrire les couches de sécurité de VIVRE. La faille dans le générateur de nombres aléatoires exploitée par l'Archipel est une attaque documentée dans la littérature cryptographique que Schneier a largement contribué à diffuser.
+
 ### Concepts clés
 
 #### Le Diléviathan
