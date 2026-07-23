@@ -173,7 +173,7 @@ Elle hocha la tête. Ses yeux étaient rouges. Fatigués. Mais elle souriait.
 
 — Et toi ?
 
-— Moi non plus, je n'avais pas de dossier solide. Juste des soupçons. Des — anomalies de comportement. Rien de concret.
+— Moi non plus, je n'avais pas de dossier solide. Juste des soupçons. Des anomalies de comportement. Rien de concret.
 
 Elle s'assit sur le bord du lit. Il s'assit à côté d'elle. Leurs épaules se touchaient. Il sentait la chaleur de son corps à travers le tissu gris de sa veste.
 
@@ -185,11 +185,11 @@ Elle s'assit sur le bord du lit. Il s'assit à côté d'elle. Leurs épaules se 
 
 Elle le regarda.
 
-— Personne n'avait jamais fait ça avant. Personne n'avait jamais réussi à faire taire la machine, même pour une heure. Toi, tu l'as fait pour sept jours.
+— Personne n'avait jamais fait ça avant. Personne n'avait jamais réussi à faire taire la machine, même pour une heure. Toi, tu l'as fait pour sept jours, ou plus, on verra...
 
-— Ce n'est pas assez.
+— Cela ne sera jamais assez.
 
-— C'est plus que ce qu'on pensait possible.
+— C'est déjà plus que ce qu'on pensait possible.
 
 Il regarda ses mains. Les ongles sales. Les jointures blanches. Il les serra l'une contre l'autre.
 
