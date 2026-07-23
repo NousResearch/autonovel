@@ -294,7 +294,7 @@
 
 ---
 
-### Ch 12: The Interrogation (Quiet Chapter)
+### Ch 12: La Lettre (Quiet Chapter)
 - **POV:** Gabriel
 - **Location:** Farmhouse, Cévennes — same day, evening
 - **Save the Cat beat:** Fun and Games (continued) / B Story deepening

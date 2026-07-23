@@ -1,4 +1,4 @@
-# Chapitre 12 : L'Interrogatoire
+# Chapitre 12 : La Lettre
 *Juin, J-10, dix jours avant l'élection*
 
 Gabriel restait assis sur le muret, les mains à plat sur la roche, les yeux fixés sur la ligne sombre des collines. La lumière baissait. Les criquets commençaient leur chœur.
