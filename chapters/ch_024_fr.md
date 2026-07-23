@@ -23,9 +23,9 @@ Il le sentait dans la manière dont les gardiens le regardaient. Il le sentait d
 
 Les mots n'étaient pas les mêmes.
 
-Avant, on disait *— le système*. Maintenant, on disait *— la machine*.
+Avant, on disait *le système*. Maintenant, on disait *la machine*.
 
-Avant, on disait *— la maintenance*. Maintenant, on disait *— l'aveuglement*.
+Avant, on disait *la maintenance*. Maintenant, on disait *le silence*.
 
 Les mots glissaient. Ils échappaient aux gardiens. Ils prenaient vie.
 
