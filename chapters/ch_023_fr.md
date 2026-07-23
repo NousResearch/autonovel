@@ -169,7 +169,7 @@ Elle entra dans la cellule. Le garde referma la porte derrière elle. Ils restè
 
 Elle hocha la tête. Ses yeux étaient rouges. Fatigués. Mais elle souriait.
 
-— Le système s'est effondré, dit-elle. Ils ont dû revoir tous les cas de — détention préventive. Ils ne savaient plus qui était dangereux, qui ne l'était pas. Alors ils ont relâché ceux qui n'avaient pas de dossier solide.
+— Le système s'est effondré, dit-elle. Ils ont dû revoir tous les cas de, disons, détention préventive. Ils ne savaient plus qui était dangereux, qui ne l'était pas. Alors ils ont relâché ceux qui n'avaient pas de dossier solide.
 
 — Et toi ?
 
