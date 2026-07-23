@@ -927,95 +927,6 @@ Il s'allongea sur le lit.
 
 Il ferma les yeux.
 
-Il entendit des pas dans le couloir.
-
-Ils s'arrêtèrent devant sa cellule.
-
-Il ouvrit les yeux.
-
-Un garde se tenait là.
-
-— Vous avez un autre visiteur, dit-il.
-
-Gabriel se leva.
-
-— Qui ?
-
-— Suivez-moi.
-
-Il suivit le garde.
-
-Ils traversèrent le couloir.
-
-Ils arrivèrent à la même pièce.
-
-La même table.
-
-Les mêmes chaises.
-
-Et une femme.
-
-Assise.
-
-Elle avait les cheveux blonds. Des yeux bleus. Elle portait un manteau noir.
-
-Il ne la reconnut pas.
-
-— Qui êtes-vous ?
-
-Elle sourit.
-
-— Je suis quelqu'un qui a vu ce que vous avez fait, dit-elle.
-
-— Qu'est-ce que vous voulez ?
-
-— Je veux vous remercier.
-
-— Me remercier ?
-
-— Oui.
-
-Elle se leva.
-
-Elle s'approcha de lui.
-
-— Vous avez changé des choses, dit-elle.
-
-— J'espère.
-
-— Vous avez changé des vies.
-
-— C'est ce que j'espère.
-
-Elle le regarda.
-
-— Vous êtes un héros, dit-elle.
-
-— Non.
-
-— Si.
-
-— Je suis juste quelqu'un qui a fait ce qu'il devait faire.
-
-Elle sourit.
-
-— C'est ça, un héros.
-
-Elle lui tendit la main.
-
-Il la prit.
-
-Elle serra sa main.
-
-— Merci, dit-elle.
-
-— De rien.
-
-Elle partit.
-
-Il resta seul.
-
-Il regarda la porte.
 
 *Les graines sont plantées.*
 
@@ -1025,11 +936,7 @@ Il sourit.
 
 *Mais ça a déjà commencé.*
 
-*Ça a déjà commencé.*
-
-Il retourna dans sa cellule.
-
-Il s'assit sur le lit.
+*Le processus est déjà lancé.*
 
 Il regarda l'écran.
 
