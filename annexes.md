@@ -96,6 +96,24 @@ Classés par ordre d'apparition.
 **Arc :** Rencontre Gabriel dans son bureau universitaire pour discuter de Jacques Ellul et de la technique comme logique autonome. Elle fournit une grille de lecture théorique au combat de Gabriel, l'aidant à comprendre que le Diléviathan n'est pas une anomalie mais l'accomplissement d'une trajectoire entamée bien avant le numérique.
 **Symbolique :** La théorie. La clé de lecture.
 
+### 16. Yannick
+**Première apparition :** Chapitre 20 (J+1)
+**Rôle :** Ingénieur réseau, expert en sécurité
+**Arc :** Ancien formateur réseau, il rejoint l'Archipel pour préparer l'infiltration du centre de données de VIVRE. Calme, compétent, il supervise la préparation technique de l'opération.
+**Symbolique :** L'expertise discrète. La compétence sans ego.
+
+### 17. Fatima
+**Première apparition :** Chapitre 20 (J+1)
+**Rôle :** Experte en sécurité physique
+**Arc :** Silencieuse et redoutable, elle connaît chaque couche de sécurité du siège de VIVRE. Elle conduit Gabriel lors de l'infiltration, précise et méthodique. Son regard ne cille jamais.
+**Symbolique :** L'exactitude. La main qui ne tremble pas.
+
+### 18. Elias
+**Première apparition :** Chapitre 20 (J+1)
+**Rôle :** Spécialiste en protocoles réseau
+**Arc :** Jeune ingénieur taciturne, obsédé par le protocole IP. Il est le meilleur que Yannick ait jamais formé. Sa connaissance intime des infrastructures réseau est cruciale pour l'opération.
+**Symbolique :** La maîtrise technique absolue.
+
 ---
 
 ## Annexe 2 — Sources citées
