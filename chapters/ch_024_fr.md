@@ -19,7 +19,7 @@ Gabriel regardait les nouvelles sans les voir. Il les entendait comme on entend 
 
 Mais quelque chose avait changé.
 
-Il le sentait dans la manière dont les gardiens le regardaient. Il le sentait dans le silence entre leurs questions. Il le sentait dans les émissions de radio que la cellule captait par intermittence — des voix qui parlaient de *— l'incident*, de *— la panne*, de *— la semaine sans filet*.
+Il le sentait dans la manière dont les gardiens le regardaient. Il le sentait dans le silence entre leurs questions. Il le sentait dans les émissions de radio que la cellule captait par intermittence : des voix qui parlaient de l'incident, de la panne, de la semaine sans filet.
 
 Les mots n'étaient pas les mêmes.
 
