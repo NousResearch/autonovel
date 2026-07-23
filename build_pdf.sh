@@ -8,23 +8,36 @@ mkdir -p "$BUILD"
 # Build markdown header
 cat > "$BUILD/novel.md" << 'HEADER'
 ---
-title: "0.92"
-subtitle: "Le Diléviathan"
 author: "Christophe Wiest"
 date: "Juillet 2026"
 geometry: margin=2.5cm
 fontsize: 11pt
-toc: true
+mainfont: "DejaVu Serif"
+sansfont: "DejaVu Sans"
+monofont: "DejaVu Sans Mono"
 toc-depth: 1
 figureTitle: " "
 figCapLocation: ""
+header-includes:
+  - \usepackage{graphicx}
+  - \usepackage{fancyhdr}
+  - \pagestyle{fancy}
+  - \fancyhead[L]{}
+  - \fancyhead[R]{}
+  - \fancyfoot[C]{\thepage}
 ---
 
 HEADER
 
 # Cover page
-echo '![Cover](/root/autonovel/covers/cover.png){ width=100% }' >> "$BUILD/novel.md"
-echo '' >> "$BUILD/novel.md"
+echo '\begin{titlepage}' >> "$BUILD/novel.md"
+echo '\begin{center}' >> "$BUILD/novel.md"
+echo '\includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{/root/autonovel/covers/cover.png}' >> "$BUILD/novel.md"
+echo '\end{center}' >> "$BUILD/novel.md"
+echo '\end{titlepage}' >> "$BUILD/novel.md"
+
+# Table of contents
+echo '\tableofcontents' >> "$BUILD/novel.md"
 echo '\newpage' >> "$BUILD/novel.md"
 
 # Process each chapter
@@ -80,7 +93,7 @@ cd "$BUILD"
 echo "Generation PDF..."
 pandoc novel.md -o "0.92_Le_Dileviathan.pdf" \
     --pdf-engine=pdflatex \
-    --toc \
+    --from markdown+raw_tex \
     -V toc-title:"Table des matieres" \
     -V colorlinks=true \
     2>&1
