@@ -5,6 +5,8 @@
 
 ---
 
+Vernet avait gagné. Les résultats étaient tombés la veille au soir : une vague bleue, nette, sans appel. Gabriel avait regardé les chiffres défiler sur l'écran du QG jusqu'à ce que Marianne éteigne la télévision. Personne n'avait rien dit. Les volontaires étaient partis un par un, sans bruit, comme une salle qui se vide après l'enterrement.
+
 La cave sentait le ciment humide et la poussière de plâtre.
 
 Zara poussa la porte en métal. La lumière du plafonnier vacilla, révélant trois visages tournés vers eux. Gabriel resta sur le seuil, la main sur le cadre, les doigts crispés sur la peinture écaillée.
