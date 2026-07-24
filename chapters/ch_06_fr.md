@@ -3,7 +3,7 @@
 
 Les trois premiers jours, Gabriel ne fit rien.
 
-Il dormit dans le lit de son grand-père, sous une couverture imprégnée de naphtaline et de poussière. Le jour était déjà haut quand il s'extirpa des draps. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
+Il dormit dans le lit de son grand-père, sous une couverture imprégnée de naphtaline et de poussière. Le jour était déjà haut quand il s'extirpa des draps. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches virer autour de la corbeille à pain.
 
 Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent mêlait le thym à la pierre chaude.
 
@@ -27,15 +27,15 @@ Il se demanda si son grand-père aurait su quoi faire.
 
 Le troisième jour, il n'eut plus de pain.
 
-Il avait trouvé les premières provisions dans le congélateur de son grand-père : un pain de campagne, un morceau de fromage, un paquet de jambon sous vide. La veille, il avait fini le fromage. Ce matin, il avait fini le jambon. Il ne restait que du café, du riz, et une boîte de conserve de cassoulet dont l'étiquette datait de 2018. Il fallait aller au village.
+Il avait trouvé les premières provisions dans le congélateur de son grand-père : un pain de campagne, un morceau de fromage, un paquet de jambon sous vide. La veille, il avait fini le fromage. Ce matin, il avait fini le jambon. Il ne subsistait que du café, du riz, et une boîte de conserve de cassoulet dont l'étiquette datait de 2018. Il fallait aller au village.
 
 Il hésita.
 
-Il resta assis à la table, à fixer la boîte de conserve, à peser le risque. Le village était à huit kilomètres. Il y avait une épicerie, un tabac-presse, une boulangerie qui ouvrait le matin. Des gens qu'il connaissait de vue, des voisins, des vieux qui l'avaient vu grandir.
+Il demeura assis à la table, à fixer la boîte de conserve, à peser le risque. Le village était à huit kilomètres. Il y avait une épicerie, un tabac-presse, une boulangerie qui ouvrait le matin. Des gens qu'il reconnaissait de vue, des voisins, des vieux qui l'avaient vu grandir.
 
 Ils ne sauraient pas. Ils ne suivaient pas les informations. Ils s'en fichaient.
 
-Il prit les clés de la voiture.
+Il saisit les clés de la voiture.
 
 ---
 
@@ -47,9 +47,9 @@ Un mélange de savon et de légumes qui tournaient flottait dans l'épicerie. La
 
 — Je vois.
 
-Elle ne posa pas de questions. C'était une femme qui connaissait l'art de se taire. Elle avait connu son grand-père. Elle mesurait que les hommes de cette famille ne parlaient pas beaucoup.
+Elle ne fit pas de questions. C'était une femme qui maîtrisait l'art de se taire. Elle avait connu son grand-père. Elle mesurait que les hommes de cette famille ne parlaient pas beaucoup.
 
-Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans quitter la caisse des yeux.
+Gabriel attrapa du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans quitter la caisse des yeux.
 
 — Tu veux un journal ?
 
@@ -65,7 +65,7 @@ Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, d
 
 Le tabac était vide. Un vieux comptoir en formica, des paquets alignés derrière la vitrine, une télévision accrochée au mur qui diffusait BFM en continu. Le patron lisait *Le Dauphiné Libéré* derrière le comptoir, des lunettes demi-lune sur le nez.
 
-Gabriel prit un paquet de Gauloises, le déposa sur le comptoir.
+Gabriel saisit un paquet de Gauloises, le déposa sur le comptoir.
 
 — Ça fera 13,80 €.
 
@@ -81,7 +81,7 @@ Gabriel fixa l'écran. Le journaliste parlait, la bouche remuait, les mots arriv
 
 — ...selon un communiqué officiel publié ce matin, Gabriel Moreau, candidat surprise de la dernière présidentielle, a retiré sa candidature pour raisons médicales. Des proches évoquent un épuisement nerveux. Le parti n'a pas encore désigné de remplaçant...
 
-L'image changea. Une conférence de presse. Un homme en costume gris parlait devant un micro. Gabriel ne le connaissait pas. Il ne l'avait jamais vu.
+L'image changea. Une conférence de presse. Un homme en costume gris parlait devant un micro. Gabriel ne l'identifiait pas. Il ne l'avait jamais vu.
 
 — ...nous remercions Gabriel pour son engagement. Nous respectons sa décision. Nous lui souhaitons un prompt rétablissement. La campagne continue...
 
@@ -91,19 +91,19 @@ Le patron du tabac sortit de sa lecture. Il observa Gabriel, fixa l'écran, dév
 
 Ce n'était pas une question.
 
-Gabriel ne répondit pas. Il prit le paquet de cigarettes, laissa le billet sur le comptoir, s'en alla.
+Gabriel ne répondit pas. Il saisit le paquet de cigarettes, laissa le billet sur le comptoir, s'en alla.
 
-Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du corps, à contempler la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
+Dehors, le soleil l'aveugla. Il demeura immobile un instant, les bras le long du corps, à contempler la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
 
-Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il déclencha la portière, prit place, referma.
+Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il déclencha la portière, s'installa, referma.
 
 Une odeur de poussière et de chaleur accumulée imprégnait l'habitacle. Il cala le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
 Elles tremblaient.
 
-Il prit son téléphone dans la boîte à gants. L'alluma.
+Il sortit son téléphone de la boîte à gants. L'alluma.
 
-Dix-sept appels manqués de Marianne. Trois de son attachée de presse. Un d'un numéro qu'il ne connaissait pas. Quarante-deux messages.
+Dix-sept appels manqués de Marianne. Trois de son attachée de presse. Un d'un numéro inconnu. Quarante-deux messages.
 
 Il rappela Marianne.
 
@@ -117,7 +117,7 @@ Sa voix était tendue, lasse. Pas en colère. Trop fatiguée pour la colère.
 
 — Quoi ?
 
-— La maison de mon grand-père. Je suis venu me poser.
+— La maison de mon grand-père. Je suis venu m'installer.
 
 Un silence. Il entendit sa respiration, un bruit de clavier, quelqu'un qui parlait dans le fond.
 
@@ -159,21 +159,21 @@ Il scruta à travers le pare-brise. La rue était toujours vide. Le chat s'étai
 
 Il raccrocha.
 
-Il resta immobile, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
+Il demeura immobile, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
 
-Il prit le paquet de cigarettes. Le déchira. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
+Il attrapa le paquet de cigarettes. Le déchira. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
 
 Il mit la cigarette derrière son oreille. C'était un geste qu'il avait vu faire à son grand-père, mille fois. Il n'avait jamais compris pourquoi.
 
 Il fixa la boîte à gants.
 
-Le boîtier noir était là. Il l'avait pris. Il ne se souvenait pas de l'avoir pris. Il se souvenait de l'avoir laissé dans la chambre d'hôtel. Mais il était là, dans la boîte à gants, à côté du manuel d'utilisation de la voiture.
+Le boîtier noir était là. Il l'avait emporté. Il ne se souvenait pas de l'avoir pris. Il se souvenait de l'avoir laissé dans la chambre d'hôtel. Mais il était là, dans la boîte à gants, à côté du manuel d'utilisation de la voiture.
 
 Il le tira.
 
 Le métal était froid. Lisse. La surface mate ne réfléchissait pas la lumière.
 
-Il le posa sur le tableau de bord. l'examina.
+Il le cala sur le tableau de bord. l'examina.
 
 Il attendit.
 
@@ -194,7 +194,7 @@ Il alluma la cigarette avec l'allume-cigare de la voiture. Toussa. La fumée ét
 
 Cinquante-trois minutes plus tard, une camionnette blanche apparut au bout de la route.
 
-Elle roulait lentement, sans se presser. S'arrêta à sa hauteur. Le moteur tournait au ralenti.
+Elle roulait lentement, sans se presser. S'arrêta à sa hauteur. Le moteur ronronnait au ralenti.
 
 La portière coulissa.
 
@@ -248,9 +248,9 @@ Kenza était à côté de lui. Elle avait les coudes sur la table, les doigts en
 
 Les deux autres, Gabriel ne les avait jamais vus.
 
-Un homme d'une trentaine d'années, barbu, des lunettes épaisses, un sweat à capuche orné du logo d'une entreprise qu'il ne connaissait pas. Il tapait sur un ordinateur portable, les yeux fixés sur l'écran.
+Un homme d'une trentaine d'années, barbu, des lunettes épaisses, un sweat à capuche orné du logo d'une entreprise qu'il ne reconnaissait pas. Il tapait sur un ordinateur portable, les yeux fixés sur l'écran.
 
-Une femme plus âgée, la cinquantaine, les cheveux gris coupés court, des mains abîmées, des ongles rongés. Elle tenait un stylo, le faisait tourner entre ses doigts.
+Une femme plus âgée, la cinquantaine, les cheveux gris coupés court, des mains abîmées, des ongles rongés. Elle tenait un stylo, le faisait pivoter entre ses doigts.
 
 La jeune femme le suivit dans la pièce. Referma la porte blindée.
 
@@ -258,7 +258,7 @@ La jeune femme le suivit dans la pièce. Referma la porte blindée.
 
 Gabriel s'assit.
 
-Quatre visages se relevèrent vers lui. L'homme au sweat à capuche abandonna son écran des yeux. La femme cessa de faire tourner son stylo.
+Quatre visages se relevèrent vers lui. L'homme au sweat à capuche abandonna son écran des yeux. La femme cessa de pivoter son stylo.
 
 Étienne parla le premier.
 
@@ -294,7 +294,7 @@ L'homme au sweat à capuche s'appelait Malik. Ingénieur réseau. Il avait trava
 
 La femme au stylo s'appelait Solène. Philosophe. Elle écrivait des textes que personne ne lisait, des manifestes que personne ne publiait.
 
-— C'est nous, dit Zara. C'est tout ce qu'il reste.
+— C'est nous, dit Zara. C'est tout ce qui demeure.
 
 Gabriel inspecta autour de lui. Les murs nus, les lampes à batterie, le tableau blanc couvert de schémas.
 
@@ -324,7 +324,7 @@ Le nom tomba dans le silence. Personne ne broncha.
 
 — Zara, montre-lui.
 
-Zara déplia un ordinateur portable. Brancha un câble sur un boîtier posé par terre. L'écran s'alluma.
+Zara déplia un ordinateur portable. Brancha un câble sur un boîtier déposé par terre. L'écran s'alluma.
 
 Gabriel vit son visage.
 
@@ -408,7 +408,7 @@ Gabriel écoutait sans bouger. Les mots tombaient, lourds.
 
 Le silence tomba.
 
-Zara consultait l'écran. Malik tapait sur son clavier. Solène faisait tourner son stylo.
+Zara consultait l'écran. Malik tapait sur son clavier. Solène faisait pivoter son stylo.
 
 — Pourquoi vous me dites ça ? demanda Gabriel.
 
@@ -420,7 +420,7 @@ Il tendit le bras vers l'écran.
 
 Il marqua une pause.
 
-— À moins que tu choisisses de rester.
+— À moins que tu choisisses de demeurer.
 
 Gabriel parcourut les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
 
@@ -452,7 +452,7 @@ Gabriel suivit la ligne blanche sur le tableau noir.
 
 Il pensa à son grand-père. À la photographie. À la presse qui disait la vérité.
 
-Il pensa à la machine qui connaissait tout.
+Il pensa à la machine qui enregistrait tout.
 
 Il pensa au bouton qu'il avait pressé.
 
