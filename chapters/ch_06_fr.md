@@ -3,9 +3,9 @@
 
 Les trois premiers jours, Gabriel ne fit rien.
 
-Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
+Il dormit dans le lit de son grand-père, sous une couverture imprégnée de naphtaline et de poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
 
-Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent sentait le thym et la pierre chaude.
+Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent mêlait le thym à la pierre chaude.
 
 Il demeura là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
 
@@ -39,7 +39,7 @@ Il prit les clés de la voiture.
 
 ---
 
-L'épicerie sentait le savon et les légumes qui commençaient à tourner. La patronne, une femme d'une soixantaine d'années avec des cheveux gris attachés en queue de cheval, le vit entrer, hocha la tête, continua de ranger des boîtes de conserve sur une étagère.
+Un mélange de savon et de légumes qui tournaient flottait dans l'épicerie. La patronne, une femme d'une soixantaine d'années avec des cheveux gris attachés en queue de cheval, le vit entrer, hocha la tête, continua de ranger des boîtes de conserve sur une étagère.
 
 — Ça faisait longtemps, Gabriel.
 
@@ -61,7 +61,7 @@ Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il
 
 Il sortit. Le soleil était haut, la chaleur sèche. Il mit les courses dans le coffre. Puis il traversa la rue pour aller au tabac.
 
-Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, de les sentir, de les allumer et de les voir brûler entre ses doigts.
+Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, de les respirer, de les allumer et de les voir brûler entre ses doigts.
 
 Le tabac était vide. Un vieux comptoir en formica, des paquets alignés derrière la vitrine, une télévision accrochée au mur qui diffusait BFM en continu. Le patron lisait *Le Dauphiné Libéré* derrière le comptoir, des lunettes demi-lune sur le nez.
 
@@ -97,7 +97,7 @@ Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du c
 
 Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, prit place, referma.
 
-L'habitacle sentait la poussière et la chaleur accumulée. Il cala le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
+Une odeur de poussière et de chaleur accumulée imprégnait l'habitacle. Il cala le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
 Elles tremblaient.
 
@@ -224,7 +224,7 @@ Ils s'arrêtèrent devant une tour métallique. Une antenne rouillée, des câbl
 
 Elle coupa le moteur. Le silence tomba, lourd, immédiat.
 
-Gabriel descendit. L'air sentait le métal chaud et la résine de pin. Le vent faisait grincer l'antenne au-dessus de lui.
+Gabriel descendit. Des effluves de métal chaud et de résine de pin montaient dans l'air. Le vent faisait grincer l'antenne au-dessus de lui.
 
 La jeune femme le précéda vers la porte. Elle sortit une lampe torche, alluma. Le faisceau éclaira un escalier métallique qui descendait.
 
