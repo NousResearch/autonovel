@@ -35,7 +35,7 @@ Gabriel hésita. Il ne pouvait pas dire la vérité. Il ne pouvait pas dire qu'i
 
 — Les deux, dit-il. Parfois, c'est la même chose.
 
-Un murmure dans la salle. Les journalistes se regardaient.
+Un murmure dans la salle. Les journalistes échangèrent des coups d'œil.
 
 Gabriel sentit la sueur couler entre ses omoplates.
 
@@ -55,7 +55,7 @@ L'homme griffonna quelque chose. Ne leva pas les yeux.
 
 — Et comment on fait ça, selon vous ?
 
-Gabriel regarda la salle. Les visages éreintés. Les écrans allumés. Les doigts qui tapaient déjà les dépêches.
+Gabriel scruta la salle. Les visages éreintés. Les écrans allumés. Les doigts qui tapaient déjà les dépêches.
 
 — On commence par dire la vérité, dit-il. Même quand personne ne veut l'entendre.
 
@@ -103,7 +103,7 @@ Il passa une main sur son visage. Sa peau était collante, les doigts tremblaien
 
 — Je serai là.
 
-Il la regarda. Elle avait les yeux rouges, les cernes creusés comme des coulées de crayon. Elle n'avait pas dormi depuis trois nuits.
+Elle avait les yeux rouges, les cernes creusés comme des coulées de crayon. Elle n'avait pas dormi depuis trois nuits.
 
 — Je serai là, répéta-t-il. Je te promets.
 
@@ -205,7 +205,7 @@ Malik se tourna. Ses yeux étaient éteints, mais il souriait.
 
 — De vivre dans une machine qui sait tout sur eux.
 
-Gabriel regarda les points. Des centaines. Et chacun, un risque. Chacun, une vie qui pouvait basculer.
+Gabriel fixa les points lumineux. Des centaines. Et chacun, un risque. Chacun, une vie qui pouvait basculer.
 
 — On commence par les bases, dit Zara. Asseyez-vous.
 
@@ -233,7 +233,7 @@ Elle alluma une autre cigarette.
 
 — Ce que vous dites. Ce que vous écrivez. Ce que vous laissez voir sur votre visage. Les fantômes ne montrent rien.
 
-Gabriel regarda le téléphone dans ses mains.
+Gabriel soupesa le téléphone.
 
 — Et si je me trompe ?
 
@@ -267,7 +267,7 @@ Malik se tourna vers l'écran. Ses doigts coururent sur le clavier.
 
 — Regardez. Je vais vous montrer comment on repère une attaque de phishing.
 
-Gabriel regarda. L'écran montrait un courriel, banal, avec le logo d'une banque.
+Gabriel se pencha. L'écran montrait un courriel, banal, avec le logo d'une banque.
 
 — Qu'est-ce que vous voyez ?
 
@@ -291,7 +291,7 @@ Malik cliqua sur un bouton. Une autre adresse apparut, en dessous : support@banq
 
 Gabriel hocha la tête. Mais il savait qu'il oublierait. Que dans la précipitation, dans le stress, il cliquerait sur le mauvais lien, qu'il ouvrirait la porte à la machine.
 
-Il regarda ses mains. Elles tremblaient.
+Ses mains tremblaient.
 
 — Vous voulez savoir ce que je pense ? dit Zara.
 
@@ -309,7 +309,7 @@ Il regarda ses mains. Elles tremblaient.
 
 — Je n'ai personne.
 
-Zara le regarda. Longtemps.
+Zara ne dit rien. Longtemps.
 
 — Si, dit-elle. Vous avez nous. Mais on veut quelque chose de vous.
 
@@ -329,7 +329,7 @@ Il répondit aux messages de Marianne. Ignora les journalistes.
 
 Puis il ouvrit le dossier des discours. Il devait préparer le meeting de l'après-midi.
 
-Il regarda les notes. Des phrases. Des promesses. Des chiffres.
+Il parcourut les notes. Des phrases. Des promesses. Des chiffres.
 
 Rien ne lui semblait vrai.
 
@@ -373,7 +373,7 @@ Elle tenait une pancarte en carton, écrite à la main. Les lettres étaient mal
 
 Elle n'était pas seule. Derrière elle, d'autres pancartes se levèrent. Des mots simples. *La vérité.* *La confiance.* *Résiste.*
 
-Gabriel regarda ces pancartes. Du carton. De la peinture. Des mains qui avaient écrit, qui avaient choisi de venir, qui avaient pris le risque de croire.
+Gabriel déchiffra ces pancartes. Du carton. De la peinture. Des mains qui avaient écrit, qui avaient choisi de venir, qui avaient pris le risque de croire.
 
 Il ne savait pas quoi dire.
 
@@ -405,11 +405,11 @@ Elle ferma la porte. Resta debout, les bras croisés.
 
 — La sécurité, c'est ça. La sécurité, c'est de ne pas être surveillé. De ne pas être manipulé. De ne pas être un produit.
 
-Marianne le regarda. Ses yeux étaient fixes, les paupières lourdes.
+Marianne le dévisagea. Ses yeux étaient fixes, les paupières lourdes.
 
 — Tu changes, répéta-t-elle. Tu parles comme si t'avais renoncé à gagner.
 
-Gabriel la regarda. Il voulait lui dire la vérité. Lui dire qu'il avait vu la machine. Qu'il avait pressé le bouton. Que le monde était plus grand, plus dangereux, plus étrange qu'elle ne pouvait l'imaginer.
+Gabriel encaissa. Il voulait lui dire la vérité. Lui dire qu'il avait vu la machine. Qu'il avait pressé le bouton. Que le monde était plus grand, plus dangereux, plus étrange qu'elle ne pouvait l'imaginer.
 
 Mais il ne pouvait pas.
 
@@ -425,7 +425,7 @@ Gabriel ne répondit pas.
 
 Cette nuit-là, son téléphone sonna.
 
-Il était assis dans le noir, dans l'appartement vide. Il regarda l'écran. Sa mère.
+Il était assis dans le noir, dans l'appartement vide. L'écran affichait un nom. Sa mère.
 
 Il décrocha.
 
