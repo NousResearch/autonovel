@@ -63,7 +63,7 @@ Delaunay hochait la tête, les yeux fixés sur les chiffres qui montaient.
 
 — Passionnant.
 
-L'ascenseur s'arrêta. Les portes s'ouvrirent sur un couloir de verre et d'acier. Les murs étaient transparents : on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des jeunes hommes en chemise blanche. Des femmes en tailleur. Des badges qui brillaient.
+L'ascenseur s'arrêta. Les portes coulissèrent sur un couloir de verre et d'acier. Les murs étaient transparents : on voyait les open-spaces, les bureaux alignés, les écrans allumés, les têtes penchées sur le travail. Des jeunes hommes en chemise blanche. Des femmes en tailleur. Des badges qui brillaient.
 
 Delaunay le guida vers une salle de réunion. Une table ovale. Huit chaises. Un carafe d'eau sur un plateau d'argent.
 
@@ -229,7 +229,7 @@ Gabriel suivit l'homme dans le couloir. Ils tournèrent à droite. Puis à gauch
 
 Personne ne parlait. Les chaussures de l'homme claquaient sur le sol. Les écrans défilaient. Les publicités recommençaient.
 
-Ils arrivèrent devant les ascenseurs. L'homme appuya sur le bouton. La porte s'ouvrit immédiatement.
+Ils arrivèrent devant les ascenseurs. L'homme appuya sur le bouton. La porte céda immédiatement.
 
 — Veuillez descendre au rez-de-chaussée, Monsieur Moreau.
 
@@ -247,11 +247,11 @@ Mais il avait vu quelque chose.
 
 *0.92.*
 
-Les portes s'ouvrirent sur l'atrium. Les publicités tournaient en boucle. La femme souriait toujours.
+Les portes se déployèrent sur l'atrium. Les publicités tournaient en boucle. La femme souriait toujours.
 
 Gabriel traversa le hall. La porte vitrée pivota. Il émergea dans la lumière du jour.
 
-Il marcha jusqu'à la station de métro. Il descendit les escaliers. Il extirpa son téléphone, l'approcha de la borne : le lecteur NFC cligna vert, le portillon s'ouvrit. Il monta sur le quai.
+Il marcha jusqu'à la station de métro. Il descendit les escaliers. Il extirpa son téléphone, l'approcha de la borne : le lecteur NFC cligna vert. Il monta sur le quai.
 
 Le métro arriva. Il monta. Il s'assit. Les gens autour de lui étaient absorbés par leurs téléphones. Personne ne lui prêtait attention.
 
@@ -327,7 +327,7 @@ Ils savaient où il était.
 
 Et ils l'attendaient.
 
-Le métro s'arrêta. Les portes s'ouvrirent. Une voix enregistrée annonça le nom de la station.
+Le métro s'arrêta. Les portes glissèrent. Une voix enregistrée annonça le nom de la station.
 
 Gabriel se leva.
 
