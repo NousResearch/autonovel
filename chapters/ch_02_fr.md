@@ -13,7 +13,7 @@ Les chiffres s'affichaient sur l'écran mural. Un graphique en baisse, une ligne
 
 — Chez les vingt-cinq-trente-quatre ans, c'est pire, continua Marianne. On perd sept points. Sept points en un mois.
 
-Lucien, le responsable de la communication, se leva de sa chaise. Il avait trente-cinq ans, des costumes trop chers pour la campagne, et une façon de parler qui ressemblait à une vente.
+Lucien, le responsable de la communication, se redressa sur sa chaise. Il avait trente-cinq ans, des costumes trop chers pour la campagne, et une façon de parler qui ressemblait à une vente.
 
 — Il faut jouer leur jeu, dit-il. On ne peut pas laisser VIVRE contrôler le récit.
 
@@ -21,7 +21,7 @@ Lucien, le responsable de la communication, se leva de sa chaise. Il avait trent
 
 — Alors on fait mieux. On produit du contenu plus vite. On inonde les réseaux. On les bat sur le volume.
 
-Gabriel regarda Lucien. Il voulait dire quelque chose, mais les mots ne venaient pas. Il se souvint de la sensation de parler sans savoir ce qu'il allait dire, la voix qui sortait de sa bouche comme celle d'un autre.
+Gabriel dévisagea Lucien. Il voulait dire quelque chose, mais les mots ne venaient pas. Il se souvint de la sensation de parler sans savoir ce qu'il allait dire, la voix qui sortait de sa bouche comme celle d'un autre.
 
 — Le problème n'est pas le volume, dit-il enfin.
 
@@ -61,11 +61,11 @@ Sa main se serra autour du téléphone. Les mots dansaient devant ses yeux. *150
 
 — Gabriel? dit Marianne. Qu'est-ce que tu regardes?
 
-Il leva les yeux. Tout le monde le regardait.
+Il releva le regard. Tout le monde l'observait.
 
 — Rien.
 
-Il se leva. La chaise recula contre le sol en béton.
+Il se mit debout. La chaise recula contre le sol en béton.
 
 — Il faut que je passe un coup de fil.
 
@@ -115,7 +115,7 @@ Il ferma les yeux. La rue était floue derrière ses paupières. Sa mâchoire se
 
 Il raccrocha.
 
-Ses mains tremblaient. Il les regarda, les poings serrés, les jointures blanches.
+Ses mains tremblaient. Il les observa, les poings serrés, les jointures blanches.
 
 Il retourna dans la salle de réunion. Marianne était seule, assise à la table, les yeux fixés sur son ordinateur.
 
@@ -153,7 +153,7 @@ Elle avait vingt-cinq ans, peut-être vingt-six, les cheveux courts, des lunette
 
 — Il faut que tu regardes quelque chose.
 
-Elle tourna la tête, le regarda une seconde, puis se leva sans un mot.
+Elle tourna la tête, le fixa une seconde, puis, sans rompre le silence, elle se redressa.
 
 Il lui montra l'email sur son téléphone. Elle prit l'appareil, le retourna, le pencha, puis ouvrit son propre ordinateur.
 
@@ -209,7 +209,7 @@ Gabriel s'assit sur une chaise à côté d'elle. La pièce était petite, sans f
 
 — Ça ne suffira jamais.
 
-Il la regarda. Elle avait les yeux fixés sur l'écran, les doigts toujours posés sur le clavier, prête à taper, à analyser, à déconstruire.
+Il l'observa. Elle avait les yeux fixés sur l'écran, les doigts toujours posés sur le clavier, prête à taper, à analyser, à déconstruire.
 
 — Tu travailles pour la campagne depuis combien de temps? demanda-t-il.
 
@@ -225,13 +225,13 @@ Il la regarda. Elle avait les yeux fixés sur l'écran, les doigts toujours pos�
 
 Il resta silencieux.
 
-Kenza se leva, retourna devant ses écrans.
+Kenza s'arracha à sa chaise, retourna devant ses écrans.
 
 — Je vais chercher plus d'informations sur Sémaphore. Mais je te préviens, ils sont discrets.
 
 — Merci.
 
-Elle ne répondit pas. Ses doigts commencèrent à taper, rapides, précis, et Gabriel se leva, sortit de la pièce, traversa l'entrepôt.
+Elle ne répondit pas. Ses doigts commencèrent à taper, rapides, précis, et Gabriel sortit de la pièce, traversa l'entrepôt.
 
 Marianne était toujours à la table. Lucien était revenu avec les croissants, mais personne n'y touchait.
 
@@ -249,7 +249,7 @@ Marianne était toujours à la table. Lucien était revenu avec les croissants, 
 
 — Peut-être. Je vérifierai.
 
-Gabriel s'assit. Il prit un croissant, le regarda, le reposa.
+Gabriel s'assit. Il prit un croissant, l'examina, le reposa.
 
 La réunion continua. Chiffres, stratégies, plans de communication. Les mots passaient au-dessus de sa tête comme des oiseaux qu'il ne pouvait pas attraper.
 
@@ -269,7 +269,7 @@ Hélène Roussel.
 
 Il cliqua sur son profil LinkedIn. Une femme d'environ quarante-cinq ans, cheveux blonds, tailleur bleu marine, sourire professionnel. Son parcours: directrice de "l'innovation public-privé" au ministère de l'Intérieur, puis fondatrice de Sémaphore.
 
-Il regarda la photo. Il avait vu ce visage quelque part. Pas dans sa vie : dans un film, peut-être. Ou dans un rêve. C'était ça, l'impression la plus étrange : elle lui semblait familière, comme si elle avait toujours été là, dans l'ombre de son existence, attendant qu'il la découvre.
+Il étudia la photo. Il avait vu ce visage quelque part. Pas dans sa vie : dans un film, peut-être. Ou dans un rêve. C'était ça, l'impression la plus étrange : elle lui semblait familière, comme si elle avait toujours été là, dans l'ombre de son existence, attendant qu'il la découvre.
 
 Elle souriait.
 
@@ -279,7 +279,7 @@ Il ferma l'ordinateur.
 
 La pièce était sombre. La lampe éclairait juste assez pour voir les contours des meubles, les livres sur l'étagère, la photo de ses enfants sur la cheminée.
 
-Il se leva, alla dans la cuisine, but un verre d'eau.
+Il alla dans la cuisine, but un verre d'eau.
 
 Le robinet gouttait. *Ploc. Ploc. Ploc.*
 
@@ -289,9 +289,9 @@ Il retourna dans le salon, rouvrit l'ordinateur.
 
 Il chercha Hélène Roussel sur d'autres sites. Des articles. Des interviews. Une conférence TEDx sur "l'éthique de l'intelligence artificielle".
 
-Il la regarda parler. Elle était élégante, mesurée, convaincante. Elle disait des choses qu'il aurait pu dire lui-même: la technologie est un outil, il faut la réguler, nous avons besoin de transparence.
+Il l'écouta parler. Elle était élégante, mesurée, convaincante. Elle disait des choses qu'il aurait pu dire lui-même: la technologie est un outil, il faut la réguler, nous avons besoin de transparence.
 
-Il regarda les commentaires. Des centaines. La plupart positifs. Quelques-uns critiques. Rien qui sorte de l'ordinaire.
+Il fit défiler les commentaires. Des centaines. La plupart positifs. Quelques-uns critiques. Rien qui sorte de l'ordinaire.
 
 Il chercha Sémaphore dans les actualités.
 
@@ -313,21 +313,21 @@ Hélène Roussel souriait toujours dans sa tête.
 
 *Ploc.*
 
-Il ne savait pas pourquoi elle souriait. Il ne savait pas ce qu'elle voulait. Il ne savait pas si elle savait qui il était.
+Il ignorait pourquoi elle souriait. Il ignorait ce qu'elle voulait. Il ignorait si elle savait qui il était.
 
 *Ploc.*
 
-Mais il savait une chose.
+Mais une chose était sûre.
 
-Il savait que quelqu'un avait payé cher pour le détruire.
+Il comprenait que quelqu'un avait payé cher pour le détruire.
 
-Et il savait que cette femme, quelque part dans un bureau à Paris, était la clé.
+Et il mesurait que cette femme, quelque part dans un bureau à Paris, était la clé.
 
-Il se leva, alla à la fenêtre, écarta le rideau.
+Il alla à la fenêtre, écarta le rideau.
 
 La rue était vide. Les lampadaires éclairaient le trottoir mouillé. Une voiture passa lentement, ses phares balayant la façade.
 
-Il regarda son reflet dans la vitre.
+Il chercha son reflet dans la vitre.
 
 Le même visage que sur les affiches. Le même sourire. Les mêmes yeux.
 
