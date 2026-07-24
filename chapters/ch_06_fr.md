@@ -65,7 +65,7 @@ Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, d
 
 Le tabac était vide. Un vieux comptoir en formica, des paquets alignés derrière la vitrine, une télévision accrochée au mur qui diffusait BFM en continu. Le patron lisait *Le Dauphiné Libéré* derrière le comptoir, des lunettes demi-lune sur le nez.
 
-Gabriel prit un paquet de Gauloises, le posa sur le comptoir.
+Gabriel prit un paquet de Gauloises, le déposa sur le comptoir.
 
 — Ça fera 13,80 €.
 
@@ -97,7 +97,7 @@ Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du c
 
 Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, prit place, referma.
 
-L'habitacle sentait la poussière et la chaleur accumulée. Il posa le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
+L'habitacle sentait la poussière et la chaleur accumulée. Il cala le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
 Elles tremblaient.
 
@@ -184,7 +184,7 @@ Il pressa le bouton.
 
 Le clic fut sec, précis. Le boîtier vibra une fraction de seconde, puis redevint silencieux.
 
-Gabriel le reposa sur le tableau de bord. Il attendit.
+Gabriel le remit sur le tableau de bord. Il attendit.
 
 Rien.
 
@@ -280,7 +280,7 @@ Gabriel dévisagea Étienne. Le vieil homme avait les yeux rouges, la peau grise
 
 — Qu'est-ce que c'est que tout ça ? demanda Gabriel.
 
-La jeune femme vint s'installer à côté de lui. Elle posa ses mains à plat sur la table.
+La jeune femme vint s'installer à côté de lui. Elle aplatit ses mains sur la table.
 
 — Bienvenue dans l'Archipel, dit-elle. On n'a pas beaucoup de temps.
 
