@@ -21,7 +21,7 @@ Gabriel se cala dans le fauteuil près de la fenêtre. Il lut les premières pag
 
 Son grand-père avait écrit dans la marge, d'une écriture fine et serrée : *Oui. C'est exactement ça. 1939.*
 
-Gabriel referma le livre. Il suivit la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
+Gabriel referma le livre. Il suivit la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui enregistraient tout, des hommes qui ne décidaient plus rien.
 
 Il se demanda si son grand-père aurait su quoi faire.
 
@@ -47,7 +47,7 @@ L'épicerie sentait le savon et les légumes qui commençaient à tourner. La pa
 
 — Je vois.
 
-Elle ne posa pas de questions. C'était une femme qui savait quand se taire. Elle avait connu son grand-père. Elle savait que les hommes de cette famille ne parlaient pas beaucoup.
+Elle ne posa pas de questions. C'était une femme qui connaissait l'art de se taire. Elle avait connu son grand-père. Elle mesurait que les hommes de cette famille ne parlaient pas beaucoup.
 
 Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans lever les yeux.
 
@@ -452,7 +452,7 @@ Gabriel suivit la ligne blanche sur le tableau noir.
 
 Il pensa à son grand-père. À la photographie. À la presse qui disait la vérité.
 
-Il pensa à la machine qui savait tout.
+Il pensa à la machine qui connaissait tout.
 
 Il pensa au bouton qu'il avait pressé.
 
