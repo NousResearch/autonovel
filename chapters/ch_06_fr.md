@@ -3,9 +3,9 @@
 
 Les trois premiers jours, Gabriel ne fit rien.
 
-Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait assis à la table de la cuisine, les coudes sur le bois éraflé, à regarder les mouches tourner autour de la corbeille à pain.
+Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait assis à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
 
-Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, regarda la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent sentait le thym et la pierre chaude.
+Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent sentait le thym et la pierre chaude.
 
 Il resta là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
 
@@ -21,7 +21,7 @@ Gabriel s'assit dans le fauteuil près de la fenêtre. Il lut les premières pag
 
 Son grand-père avait écrit dans la marge, d'une écriture fine et serrée : *Oui. C'est exactement ça. 1939.*
 
-Gabriel referma le livre. Il regarda la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
+Gabriel referma le livre. Il suivit la poussière danser dans la lumière. Il se demanda ce que son grand-père aurait pensé de tout ça : des algorithmes, des machines qui savaient tout, des hommes qui ne décidaient plus rien.
 
 Il se demanda si son grand-père aurait su quoi faire.
 
@@ -31,15 +31,15 @@ Il avait trouvé les premières provisions dans le congélateur de son grand-pè
 
 Il hésita.
 
-Il resta assis à la table, à regarder la boîte de conserve, à peser le risque. Le village était à huit kilomètres. Il y avait une épicerie, un tabac-presse, une boulangerie qui ouvrait le matin. Des gens qu'il connaissait de vue, des voisins, des vieux qui l'avaient vu grandir.
+Il resta assis à la table, à fixer la boîte de conserve, à peser le risque. Le village était à huit kilomètres. Il y avait une épicerie, un tabac-presse, une boulangerie qui ouvrait le matin. Des gens qu'il connaissait de vue, des voisins, des vieux qui l'avaient vu grandir.
 
-Ils ne sauraient pas. Ils ne regardaient pas les informations. Ils s'en fichaient.
+Ils ne sauraient pas. Ils ne suivaient pas les informations. Ils s'en fichaient.
 
 Il prit les clés de la voiture.
 
 ---
 
-L'épicerie sentait le savon et les légumes qui commençaient à tourner. La patronne, une femme d'une soixantaine d'années avec des cheveux gris attachés en queue de cheval, le regarda entrer, hocha la tête, continua de ranger des boîtes de conserve sur une étagère.
+L'épicerie sentait le savon et les légumes qui commençaient à tourner. La patronne, une femme d'une soixantaine d'années avec des cheveux gris attachés en queue de cheval, le vit entrer, hocha la tête, continua de ranger des boîtes de conserve sur une étagère.
 
 — Ça faisait longtemps, Gabriel.
 
@@ -49,7 +49,7 @@ L'épicerie sentait le savon et les légumes qui commençaient à tourner. La pa
 
 Elle ne posa pas de questions. C'était une femme qui savait quand se taire. Elle avait connu son grand-père. Elle savait que les hommes de cette famille ne parlaient pas beaucoup.
 
-Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans le regarder.
+Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans lever les yeux.
 
 — Tu veux un journal ?
 
@@ -61,7 +61,7 @@ Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il
 
 Il sortit. Le soleil était haut, la chaleur sèche. Il mit les courses dans le coffre. Puis il traversa la rue pour aller au tabac.
 
-Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, de les sentir, de les allumer et de les regarder brûler entre ses doigts.
+Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, de les sentir, de les allumer et de les voir brûler entre ses doigts.
 
 Le tabac était vide. Un vieux comptoir en formica, des paquets alignés derrière la vitrine, une télévision accrochée au mur qui diffusait BFM en continu. Le patron lisait *Le Dauphiné Libéré* derrière le comptoir, des lunettes demi-lune sur le nez.
 
@@ -77,7 +77,7 @@ La photographie datait de cinq ans. Il était plus jeune, les cheveux plus longs
 
 > **BREAKING : MOREAU ABANDONNE LA CAMPAGNE. DES SOURCES CONFIRMENT UNE CRISE DE SANTÉ MENTALE.**
 
-Gabriel regarda l'écran. Le journaliste parlait, la bouche remuait, les mots arrivaient en retard, déformés par le décalage entre le son et l'image.
+Gabriel fixa l'écran. Le journaliste parlait, la bouche remuait, les mots arrivaient en retard, déformés par le décalage entre le son et l'image.
 
 — ...selon un communiqué officiel publié ce matin, Gabriel Moreau, candidat surprise de la dernière présidentielle, a retiré sa candidature pour raisons médicales. Des proches évoquent un épuisement nerveux. Le parti n'a pas encore désigné de remplaçant...
 
@@ -85,7 +85,7 @@ L'image changea. Une conférence de presse. Un homme en costume gris parlait dev
 
 — ...nous remercions Gabriel pour son engagement. Nous respectons sa décision. Nous lui souhaitons un prompt rétablissement. La campagne continue...
 
-Le patron du tabac leva les yeux. Il regarda Gabriel, regarda l'écran, regarda Gabriel à nouveau.
+Le patron du tabac leva les yeux. Il observa Gabriel, fixa l'écran, dévisagea Gabriel à nouveau.
 
 — C'est toi, dit-il.
 
@@ -93,11 +93,11 @@ Ce n'était pas une question.
 
 Gabriel ne répondit pas. Il prit le paquet de cigarettes, laissa le billet sur le comptoir, sortit.
 
-Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du corps, à regarder la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
+Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du corps, à contempler la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
 
 Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, s'assit, referma.
 
-L'habitacle sentait la poussière et la chaleur accumulée. Il posa le paquet de cigarettes sur le tableau de bord. Il regarda ses mains.
+L'habitacle sentait la poussière et la chaleur accumulée. Il posa le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
 Elles tremblaient.
 
@@ -141,7 +141,7 @@ Il ferma les yeux. La chaleur dans la voiture devenait étouffante.
 
 — Après, on verra.
 
-Il regarda à travers le pare-brise. La rue était toujours vide. Le chat s'était couché sur le trottoir, dans une tache de soleil.
+Il scruta à travers le pare-brise. La rue était toujours vide. Le chat s'était couché sur le trottoir, dans une tache de soleil.
 
 — Marianne. Est-ce que tu as déjà eu l'impression que tout était décidé d'avance ?
 
@@ -159,13 +159,13 @@ Il regarda à travers le pare-brise. La rue était toujours vide. Le chat s'éta
 
 Il raccrocha.
 
-Il resta assis, le téléphone à la main, à regarder l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
+Il resta assis, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
 
 Il prit le paquet de cigarettes. L'ouvrit. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
 
 Il mit la cigarette derrière son oreille. C'était un geste qu'il avait vu faire à son grand-père, mille fois. Il n'avait jamais compris pourquoi.
 
-Il regarda la boîte à gants.
+Il fixa la boîte à gants.
 
 Le boîtier noir était là. Il l'avait pris. Il ne se souvenait pas de l'avoir pris. Il se souvenait de l'avoir laissé dans la chambre d'hôtel. Mais il était là, dans la boîte à gants, à côté du manuel d'utilisation de la voiture.
 
@@ -173,7 +173,7 @@ Il le sortit.
 
 Le métal était froid. Lisse. La surface mate ne réfléchissait pas la lumière.
 
-Il le posa sur le tableau de bord. Le regarda.
+Il le posa sur le tableau de bord. l'examina.
 
 Il attendit.
 
@@ -188,7 +188,7 @@ Gabriel le reposa sur le tableau de bord. Il attendit.
 
 Rien.
 
-Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'assit, regarda les collines.
+Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'assit, parcourut les collines.
 
 Il alluma la cigarette avec l'allume-cigare de la voiture. Toussa. La fumée était amère, chaude, désagréable. Il tira une deuxième fois, une troisième. Ses poumons protestaient. Il continua.
 
@@ -198,19 +198,19 @@ Elle roulait lentement, sans se presser. S'arrêta à sa hauteur. Le moteur tour
 
 La portière coulissa.
 
-Une jeune femme en descendit. Elle avait les cheveux courts, un visage qui ne disait rien, des yeux qui regardaient sans ciller. Elle portait un jean et un sweat gris, des baskets usées.
+Une jeune femme en descendit. Elle avait les cheveux courts, un visage qui ne disait rien, des yeux qui fixaient sans ciller. Elle portait un jean et un sweat gris, des baskets usées.
 
 — Montez, dit-elle. Laissez votre téléphone dans la voiture.
 
-Gabriel la regarda.
+Gabriel la dévisagea.
 
 — Qui êtes-vous ?
 
 — Celle qui vous conduit. Vous avez une heure, pas plus. Après, on vous retrouve.
 
-Il regarda la camionnette. Les vitres teintées. La plaque d'immatriculation du Gard.
+Il examina la camionnette. Les vitres teintées. La plaque d'immatriculation du Gard.
 
-Il regarda sa voiture. Le téléphone sur le siège passager. Le boîtier noir sur le tableau de bord.
+Il détailla sa voiture. Le téléphone sur le siège passager. Le boîtier noir sur le tableau de bord.
 
 Il se leva. Jeta la cigarette dans la poussière. Monta dans la camionnette.
 
@@ -244,7 +244,7 @@ Quatre personnes étaient assises autour de la table.
 
 Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air abattu. Il leva les yeux quand Gabriel entra, hocha la tête.
 
-Kenza était à côté de lui. Elle avait les coudes sur la table, les doigts entrelacés. Elle ne sourit pas. Elle le regarda, simplement, comme si elle vérifiait qu'il était bien là.
+Kenza était à côté de lui. Elle avait les coudes sur la table, les doigts entrelacés. Elle ne sourit pas. Elle l'observa, simplement, comme si elle vérifiait qu'il était bien là.
 
 Les deux autres, Gabriel ne les avait jamais vus.
 
@@ -258,7 +258,7 @@ La jeune femme le suivit dans la pièce. Referma la porte blindée.
 
 Gabriel s'assit.
 
-Les quatre personnes le regardèrent. L'homme au sweat à capuche leva les yeux de son écran. La femme cessa de faire tourner son stylo.
+Les quatre personnes levèrent les yeux vers lui. L'homme au sweat à capuche leva les yeux de son écran. La femme cessa de faire tourner son stylo.
 
 Étienne parla le premier.
 
@@ -276,7 +276,7 @@ Les quatre personnes le regardèrent. L'homme au sweat à capuche leva les yeux 
 
 — C'est la même chose.
 
-Gabriel regarda Étienne. Le vieil homme avait les yeux rouges, la peau grise. Il avait l'air de ne pas avoir dormi depuis des jours.
+Gabriel dévisagea Étienne. Le vieil homme avait les yeux rouges, la peau grise. Il avait l'air de ne pas avoir dormi depuis des jours.
 
 — Qu'est-ce que c'est que tout ça ? demanda Gabriel.
 
@@ -296,7 +296,7 @@ La femme au stylo s'appelait Solène. Philosophe. Elle écrivait des textes que 
 
 — C'est nous, dit Zara. C'est tout ce qu'il reste.
 
-Gabriel regarda autour de lui. Les murs nus, les lampes à batterie, le tableau blanc couvert de schémas.
+Gabriel inspecta autour de lui. Les murs nus, les lampes à batterie, le tableau blanc couvert de schémas.
 
 — Vous êtes combien ?
 
@@ -332,7 +332,7 @@ Pas la photographie de la télévision. Une image en direct, granuleuse, filmée
 
 — C'était il y a vingt minutes, dit Zara. Caméra municipale, à l'entrée de la nationale. Vous avez été identifié, tracé, classé. Vous êtes dans le système.
 
-Gabriel regarda l'écran. Il se vit entrer dans la camionnette, la portière se refermer, le véhicule disparaître.
+Gabriel consulta l'écran. Il se vit entrer dans la camionnette, la portière se refermer, le véhicule disparaître.
 
 — On a une heure, dit Zara. Après, ils sauront où on est. Peut-être moins.
 
@@ -362,7 +362,7 @@ Elle marqua une pause.
 
 — Et on n'a même pas commencé à parler de ce qu'ils font avec les données.
 
-Gabriel regarda l'écran. Il vit sa vie réduite à des points, des lignes, des flux.
+Gabriel fixa l'écran. Il vit sa vie réduite à des points, des lignes, des flux.
 
 — Pourquoi vous me montrez ça ?
 
@@ -408,7 +408,7 @@ Gabriel resta immobile. Les mots tombaient, lourds.
 
 Le silence tomba.
 
-Zara regardait l'écran. Malik tapait sur son clavier. Solène faisait tourner son stylo.
+Zara consultait l'écran. Malik tapait sur son clavier. Solène faisait tourner son stylo.
 
 — Pourquoi vous me dites ça ? demanda Gabriel.
 
@@ -422,9 +422,9 @@ Il marqua une pause.
 
 — À moins que tu choisisses de rester.
 
-Gabriel regarda les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
+Gabriel parcourut les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
 
-Il regarda Étienne.
+Il se tourna vers Étienne.
 
 — Rester où ?
 
@@ -436,7 +436,7 @@ Il regarda Étienne.
 
 — Combattre qui ?
 
-Étienne le regarda longtemps.
+Étienne l'observa longtemps.
 
 — Tout le monde, dit-il. Et personne.
 
@@ -448,7 +448,7 @@ Elle traça une ligne au tableau.
 
 — Et après, tu choisiras.
 
-Gabriel regarda la ligne blanche sur le tableau noir.
+Gabriel suivit la ligne blanche sur le tableau noir.
 
 Il pensa à son grand-père. À la photographie. À la presse qui disait la vérité.
 
