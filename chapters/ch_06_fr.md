@@ -7,7 +7,7 @@ Il dormit dans le lit de son grand-père, sous une couverture qui sentait la nap
 
 Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent sentait le thym et la pierre chaude.
 
-Il resta là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
+Il demeura là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
 
 Il n'avait pas de téléphone. Il l'avait laissé dans la vieille 205 de son grand-père, garée dans la grange, éteint, dans la boîte à gants. Il n'avait pas de montre. Il n'avait rien que les vêtements qu'il portait, un couteau suisse trouvé dans un tiroir, et la mémoire des derniers jours qui lui battait dans la tête comme un cœur malade.
 
@@ -402,7 +402,7 @@ Gabriel cligna des yeux.
 
 — Ils t'ont choisi, Gabriel. Parce que tu étais parfait. Un candidat propre, sans passé, sans histoires, sans attaches. Quelqu'un qu'ils pouvaient présenter comme une alternative, pour donner l'impression que le système était ouvert. Pour montrer que n'importe qui pouvait y arriver. Pour que les gens continuent de croire.
 
-Gabriel resta immobile. Les mots tombaient, lourds.
+Gabriel demeura immobile. Les mots tombaient, lourds.
 
 — Tu n'as jamais été une menace, continua Étienne. Tu étais un décor. Une preuve que la démocratie fonctionnait. Et quand tu as commencé à poser les mauvaises questions, ils t'ont retiré. Comme on retire un pion.
 
