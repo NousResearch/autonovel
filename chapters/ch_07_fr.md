@@ -199,7 +199,7 @@ Il se leva et vint se placer devant l'écran.
 
 — Et vous croyez que vous pensez par vous-même, dit Solène. Mais vous pensez dans les limites de votre bulle. Vous ne voyez pas ce qui est en dehors.
 
-Gabriel pensa à ses parents. À ses amis. À ses collègues.
+L'image de ses parents s'imposa. Ses amis. Ses collègues. Pris dans la même nasse.
 
 — Et les gens ? Ils ne s'en rendent pas compte ?
 
@@ -285,9 +285,7 @@ Un autre. Un étudiant. 22 ans. En master de philosophie. Vit chez ses parents. 
 
 Les milliers de profils défilaient sur l'écran. Les milliers de vies.
 
-Il pensa à la campagne. Aux meetings. Aux discours. Aux promesses.
-
-Il pensa au système. À l'architecture. Au Diléviathan.
+La campagne. Les meetings. Les discours. Les promesses. Tout cela flottait maintenant derrière l'écran, comme une autre couche de données. Le système. L'architecture. Le Diléviathan.
 
 — C'est une guérilla, dit-il. Pas une guerre.
 
@@ -337,11 +335,7 @@ Gabriel fit face au vieil homme.
 
 L'écran. Les milliers de profils. Les milliers de vies.
 
-Il pensa à son grand-père. À la photographie. À la presse qui disait la vérité.
-
-Il pensa à la machine qui savait tout.
-
-Il pensa au bouton qu'il avait pressé.
+Il revit son grand-père. La photographie. La presse qui disait la vérité. Puis la machine qui savait tout. Le bouton qu'il avait pressé.
 
 — Je ne sais pas si je peux, dit-il.
 
@@ -377,10 +371,6 @@ Des gens qui n'existaient pas.
 
 Mais qui faisaient douter la machine.
 
-Il pensa à la campagne. Aux discours. Aux promesses.
-
-Il pensa à la machine qui savait tout.
-
-Il pensa à ce qu'il pourrait dire.
+Son reflet dans l'écran se superposa aux images. La campagne. Les discours. Les promesses. La machine qui savait tout. Ce qu'il pourrait dire.
 
 Et il demeura là, devant l'écran, tandis que les fantômes argumentaient.
