@@ -25,7 +25,7 @@ Gabriel détailla les visages autour de la table. Kenza, les bras croisés. Mali
 
 — On l'a vu, dit Malik. Les données. Les serveurs. Les connexions. Pas besoin de deviner quand on peut lire.
 
-Il tourna son écran vers Gabriel.
+Il fit pivoter son écran vers Gabriel.
 
 — Regardez.
 
@@ -53,7 +53,7 @@ Il cliqua sur un point rouge. Une fenêtre s'ouvrit. Des lignes de code, des adr
 
 — La loi dit que oui, dit Malik. Mais la loi est écrite par des gens qui comprennent pas la technologie.
 
-Il se leva.
+Il repoussa sa chaise.
 
 — Venez. On va vous montrer le miroir.
 
@@ -115,7 +115,7 @@ Il se souvint. Il avait oublié la Saint-Valentin. Il avait acheté les fleurs e
 
 — Vous avez oublié la Saint-Valentin, dit Zara. Et vous avez acheté les fleurs à 18h47. Juste avant que le magasin ferme.
 
-Gabriel se tourna vers elle.
+Gabriel lui fit face.
 
 — Vous lisez dans mes pensées ?
 
@@ -145,19 +145,19 @@ Données de localisation. GPS. Wi-Fi. Antennes relais. Trajets quotidiens. Lieux
 
 Sur l'écran, ses trajets. Sa maison. Son bureau. Le café où il allait le matin. La salle de sport où il allait le soir. Le supermarché où il faisait ses courses.
 
-Il vit le trajet qu'il avait fait la veille. De la gare de Valence à la colline.
+Le trajet de la veille apparut. De la gare de Valence à la colline.
 
 — Vous nous avez suivis, dit-il.
 
 — Non, dit Zara. On vous a retrouvé. Grâce à vos données. On savait que vous viendriez. On a juste attendu.
 
-Gabriel se leva.
+Gabriel se dressa.
 
 — C'est une démonstration de force, dit-il. Vous voulez me montrer que vous pouvez tout savoir sur moi. Que je suis transparent. Que je n'ai aucun secret.
 
 — Non, dit Zara. On veut vous montrer que vous n'avez aucun secret. Pas pour nous. Pour *eux*. Le système. L'architecture. Le Diléviathan.
 
-Elle se leva aussi.
+Zara l'imita.
 
 — Vous avez une douche intelligente, Gabriel. Elle mesure la durée de votre douche, la température de l'eau, la consommation. Ces données sont envoyées à votre fournisseur d'énergie, qui les revend à une entreprise de marketing, qui les croise avec vos données de santé pour déterminer votre niveau de stress.
 
@@ -185,7 +185,7 @@ Gabriel fixa l'écran. La constellation de points. Sa vie. Toute sa vie.
 
 — On appelle ça le steering, dit Malik. Le pilotage. Pas la manipulation. Pas la propagande. Le pilotage.
 
-Il se leva et vint se placer devant l'écran.
+Il vint se placer devant l'écran.
 
 — Imaginez un drone, dit-il. Pas un drone militaire. Un drone de livraison. Il a une destination. Il doit livrer un colis. Mais il ne suit pas une route fixe. Il s'adapte. Il évite les obstacles. Il prend les meilleurs chemins.
 
@@ -219,7 +219,7 @@ La douche qu'il avait prise la veille. Douze minutes. Trente-huit degrés.
 
 ---
 
-Solène s'approcha. Elle posa une main sur l'épaule de Gabriel.
+Solène s'approcha. Elle toucha l'épaule de Gabriel.
 
 — Ce n'est pas une fatalité, dit-elle. On peut résister.
 
@@ -257,7 +257,7 @@ L'écran montrait une interface. Des profils. Des photos. Des noms. Des biograph
 
 L'écran faisait défiler les profils. Des visages. Des noms. Des vies.
 
-Il vit un profil. Un homme. 45 ans. Marié. Deux enfants. Ingénieur à Lyon. Catholique pratiquant. Vote à droite.
+Un profil émergea. Un homme. Quarante-cinq ans. Marié. Deux enfants. Ingénieur à Lyon. Catholique pratiquant. Vote à droite.
 
 Un autre. Une femme. 32 ans. Célibataire. Sans enfant. Avocate à Paris. Athée. Vote à gauche.
 
@@ -303,7 +303,7 @@ Solène ne répondit pas tout de suite.
 
 ---
 
-Étienne s'approcha. Il posa une main sur l'épaule de Gabriel.
+Étienne s'approcha. Sa paume se referma sur l'épaule de Gabriel.
 
 — On a besoin de toi, dit-il.
 
@@ -347,7 +347,7 @@ Gabriel détailla les visages autour de la table. Zara, les yeux vides. Malik, l
 
 — Prends ton temps, dit Étienne. Mais n'attends pas trop.
 
-Il se tourna vers l'écran.
+L'écran l'aspira de nouveau.
 
 — Le Parlement des Fantômes ne va pas se construire tout seul.
 
