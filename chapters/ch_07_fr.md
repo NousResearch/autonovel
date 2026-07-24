@@ -19,7 +19,7 @@ Elle traça un cercle au tableau.
 
 — Le projet a été abandonné officiellement. Trop controversé. Mais les modèles étaient déjà entraînés. Les infrastructures déjà construites. Ils ont juste changé le nom et l'ont réparti entre plusieurs agences.
 
-Gabriel regarda les visages autour de la table. Kenza, les bras croisés. Malik, les doigts immobiles. Solène, le stylo levé.
+Gabriel détailla les visages autour de la table. Kenza, les bras croisés. Malik, les doigts immobiles. Solène, le stylo levé.
 
 — Vous en êtes sûrs ? demanda-t-il.
 
@@ -79,8 +79,6 @@ Gabriel vit d'abord une forme. Un réseau de points lumineux, comme une constell
 
 — C'est vous, dit Zara.
 
-Gabriel regarda.
-
 Son nom. Gabriel Moreau. Date de naissance. Lieu de naissance. Adresse actuelle. Adresses précédentes. Numéro de sécurité sociale. Numéro de passeport. Numéro de carte vitale. Numéro de compte bancaire. Numéro de téléphone. Opérateur téléphonique. Modèle de téléphone. Version du système d'exploitation.
 
 — Ça, ce sont les données qu'on trouve dans les fichiers publics, dit Zara. Ce que l'État sait de vous. Mais regardez.
@@ -93,9 +91,9 @@ Liste des appels entrants et sortants. Durée. Fréquence. Contacts. Lieux des a
 
 — Les opérateurs, dit Zara. Ils gardent tout. La loi impose une durée de conservation d'un an pour les métadonnées. Mais les opérateurs gardent les données plus longtemps. Pour la revente, la publicité, l'analyse.
 
-Gabriel regarda l'écran. Il voyait ses appels. Ses SMS. Ses emails.
+L'écran affichait ses appels. Ses SMS. Ses emails.
 
-Il vit un message qu'il avait envoyé à sa mère il y a trois ans. *Je suis fatigué. Je t'appelle demain.*
+Un message qu'il avait envoyé à sa mère il y a trois ans. *Je suis fatigué. Je t'appelle demain.*
 
 — Comment...
 
@@ -109,9 +107,9 @@ Achats. Tous les achats. Le pain à la boulangerie du coin. Les billets de train
 
 — Les cartes bancaires, dit Zara. Chaque transaction est enregistrée. Pas seulement le montant. Le lieu, l'heure, le type de commerce. Avec ça, on peut reconstruire votre vie. Ce que vous mangez. Ce que vous lisez. Ce que vous portez. Qui vous voyez. Où vous allez.
 
-Gabriel regarda l'écran. Il vit sa vie défilée. Mois après mois. Année après année.
+L'écran défila. Mois après mois. Année après année. Sa vie.
 
-Il vit le jour où il avait acheté un bouquet de fleurs. 14 février 2022. Chez un fleuriste près de la place Bellecour.
+Le jour où il avait acheté un bouquet de fleurs. 14 février 2022. Chez un fleuriste près de la place Bellecour.
 
 Il se souvint. Il avait oublié la Saint-Valentin. Il avait acheté les fleurs en courant, entre deux réunions.
 
@@ -131,7 +129,7 @@ Données médicales. Analyses de sang. Radiographies. Consultations chez le gén
 
 — L'hôpital, dit Zara. Votre dossier médical partagé. Connecté à la CPAM. Connecté à votre mutuelle. Connecté à votre pharmacie.
 
-Gabriel regarda l'écran. Il vit ses analyses de sang. Ses taux de cholestérol. Sa tension artérielle. Ses allergies aux antibiotiques.
+L'écran affichait ses analyses de sang. Ses taux de cholestérol. Sa tension artérielle. Ses allergies aux antibiotiques.
 
 — C'est... c'est illégal.
 
@@ -145,7 +143,7 @@ Données de localisation. GPS. Wi-Fi. Antennes relais. Trajets quotidiens. Lieux
 
 — Votre téléphone, dit Zara. Il envoie sa position toutes les quinze minutes. Même quand vous n'utilisez pas d'application. Même quand vous êtes chez vous. Même quand vous dormez.
 
-Gabriel regarda l'écran. Il vit ses trajets. Sa maison. Son bureau. Le café où il allait le matin. La salle de sport où il allait le soir. Le supermarché où il faisait ses courses.
+Sur l'écran, ses trajets. Sa maison. Son bureau. Le café où il allait le matin. La salle de sport où il allait le soir. Le supermarché où il faisait ses courses.
 
 Il vit le trajet qu'il avait fait la veille. De la gare de Valence à la colline.
 
@@ -175,7 +173,7 @@ Gabriel s'assit lentement.
 
 — Vous avez une voiture connectée. Elle envoie votre position, votre vitesse, votre consommation, vos freinages. Ces données sont envoyées à votre assureur auto. Qui les utilise pour calculer votre « score de conduite ». Si vous freinez trop fort, votre prime monte.
 
-Gabriel regarda l'écran. La constellation de points. Sa vie. Toute sa vie.
+Gabriel fixa l'écran. La constellation de points. Sa vie. Toute sa vie.
 
 — Il n'y a pas de complot, dit Zara. Pas de conspiration. Pas de réunion secrète où des hommes en costume décident de vous surveiller. C'est pire que ça.
 
@@ -209,13 +207,13 @@ Gabriel pensa à ses parents. À ses amis. À ses collègues.
 
 — Et quand on commence à voir, dit Malik, il est trop tard. Parce que le système a déjà modifié votre comportement. Vous avez déjà changé. Vous êtes déjà devenu la personne que le système voulait que vous soyez.
 
-Gabriel regarda l'écran. Sa vie. Toute sa vie.
+Gabriel fixa l'écran. Sa vie. Toute sa vie.
 
-Il regarda les points. Les lignes. Les zones de couleur.
+Les points. Les lignes. Les zones de couleur.
 
-Il regarda son nom. Sa date de naissance. Ses achats. Ses appels. Ses déplacements.
+Son nom. Sa date de naissance. Ses achats. Ses appels. Ses déplacements.
 
-Il regarda la douche qu'il avait prise la veille. 12 minutes. 38 degrés.
+La douche qu'il avait prise la veille. Douze minutes. Trente-huit degrés.
 
 — Vous avez raison, dit-il. Je n'ai plus de maison.
 
@@ -237,8 +235,6 @@ Elle montra l'écran.
 
 — On appelle ça le Parlement des Fantômes.
 
-Gabriel regarda.
-
 L'écran montrait une interface. Des profils. Des photos. Des noms. Des biographies. Des centaines. Des milliers.
 
 — Des faux profils, dit Solène. Créés par un code qu'on a écrit. Chacun a une histoire. Une famille. Un travail. Des hobbies. Des opinions politiques. Des croyances religieuses.
@@ -259,7 +255,7 @@ L'écran montrait une interface. Des profils. Des photos. Des noms. Des biograph
 
 — Un peu, dit Malik. Pas assez. Mais on s'améliore.
 
-Gabriel regarda l'écran. Les profils défilaient. Des visages. Des noms. Des vies.
+L'écran faisait défiler les profils. Des visages. Des noms. Des vies.
 
 Il vit un profil. Un homme. 45 ans. Marié. Deux enfants. Ingénieur à Lyon. Catholique pratiquant. Vote à droite.
 
@@ -287,7 +283,7 @@ Un autre. Un étudiant. 22 ans. En master de philosophie. Vit chez ses parents. 
 
 — Oui, dit Malik. Un peu. Juste assez pour que les prédictions soient moins précises. Juste assez pour que les gens aient une chance de penser par eux-mêmes.
 
-Gabriel regarda l'écran. Les milliers de profils. Les milliers de vies.
+Les milliers de profils défilaient sur l'écran. Les milliers de vies.
 
 Il pensa à la campagne. Aux meetings. Aux discours. Aux promesses.
 
@@ -303,7 +299,7 @@ Il pensa au système. À l'architecture. Au Diléviathan.
 
 — Et s'ils ne se réveillent pas ?
 
-Solène le regarda longtemps.
+Solène ne répondit pas tout de suite.
 
 — Alors on aura perdu. Mais au moins, on aura essayé.
 
@@ -325,7 +321,7 @@ Solène le regarda longtemps.
 
 — Justement. Tu n'as plus rien à perdre.
 
-Gabriel regarda le vieil homme.
+Gabriel fit face au vieil homme.
 
 — Tu veux que je devienne un fantôme, moi aussi.
 
@@ -339,7 +335,7 @@ Gabriel regarda le vieil homme.
 
 — Peut-être. Peut-être pas. Mais au moins, ils entendront.
 
-Gabriel regarda l'écran. Les milliers de profils. Les milliers de vies.
+L'écran. Les milliers de profils. Les milliers de vies.
 
 Il pensa à son grand-père. À la photographie. À la presse qui disait la vérité.
 
@@ -351,7 +347,7 @@ Il pensa au bouton qu'il avait pressé.
 
 — Personne ne sait, dit Étienne. Mais il faut essayer.
 
-Gabriel regarda les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
+Gabriel détailla les visages autour de la table. Zara, les yeux vides. Malik, les doigts sur le clavier. Solène, le stylo immobile. Kenza, qui n'avait pas dit un mot depuis son arrivée.
 
 — Je vais réfléchir, dit-il.
 
@@ -361,7 +357,7 @@ Il se tourna vers l'écran.
 
 — Le Parlement des Fantômes ne va pas se construire tout seul.
 
-Gabriel regarda les profils défiler.
+Les profils défilaient.
 
 Des visages. Des noms. Des vies.
 
@@ -387,4 +383,4 @@ Il pensa à la machine qui savait tout.
 
 Il pensa à ce qu'il pourrait dire.
 
-Et il resta là, devant l'écran, à regarder les fantômes argumenter.
+Et il demeura là, devant l'écran, tandis que les fantômes argumentaient.
