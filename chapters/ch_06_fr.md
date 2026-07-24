@@ -3,11 +3,11 @@
 
 Les trois premiers jours, Gabriel ne fit rien.
 
-Il dormit dans le lit de son grand-père, sous une couverture imprégnée de naphtaline et de poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
+Il dormit dans le lit de son grand-père, sous une couverture imprégnée de naphtaline et de poussière. Le jour était déjà haut quand il s'extirpa des draps. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
 
 Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent mêlait le thym à la pierre chaude.
 
-Il demeura là longtemps. Assez longtemps pour que l'ombre des arbres tourne autour de lui.
+Il fit une pause, assez longtemps pour que l'ombre des arbres tourne autour de lui.
 
 Il n'avait pas de téléphone. Il l'avait laissé dans la vieille 205 de son grand-père, garée dans la grange, éteint, dans la boîte à gants. Il n'avait pas de montre. Il n'avait rien que les vêtements qu'il portait, un couteau suisse trouvé dans un tiroir, et la mémoire des derniers jours qui lui battait dans la tête comme un cœur malade.
 
@@ -49,7 +49,7 @@ Un mélange de savon et de légumes qui tournaient flottait dans l'épicerie. La
 
 Elle ne posa pas de questions. C'était une femme qui connaissait l'art de se taire. Elle avait connu son grand-père. Elle mesurait que les hommes de cette famille ne parlaient pas beaucoup.
 
-Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans lever les yeux.
+Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il paya en espèces. La femme compta la monnaie sans quitter la caisse des yeux.
 
 — Tu veux un journal ?
 
@@ -59,7 +59,7 @@ Gabriel prit du pain, du fromage, des œufs, du jambon, une bouteille de vin. Il
 
 — D'accord.
 
-Il sortit. Le soleil était haut, la chaleur sèche. Il mit les courses dans le coffre. Puis il traversa la rue pour aller au tabac.
+Il quitta le magasin. Le soleil était haut, la chaleur sèche. Il mit les courses dans le coffre. Puis il traversa la rue pour aller au tabac.
 
 Il avait besoin de cigarettes. Il ne fumait pas. Il avait besoin de les tenir, de les respirer, de les allumer et de les voir brûler entre ses doigts.
 
@@ -69,7 +69,7 @@ Gabriel prit un paquet de Gauloises, le déposa sur le comptoir.
 
 — Ça fera 13,80 €.
 
-Gabriel sortit un billet. La télévision changea d'image. Un visage apparut.
+Gabriel tira un billet. La télévision changea d'image. Un visage apparut.
 
 Son visage.
 
@@ -85,17 +85,17 @@ L'image changea. Une conférence de presse. Un homme en costume gris parlait dev
 
 — ...nous remercions Gabriel pour son engagement. Nous respectons sa décision. Nous lui souhaitons un prompt rétablissement. La campagne continue...
 
-Le patron du tabac leva les yeux. Il observa Gabriel, fixa l'écran, dévisagea Gabriel à nouveau.
+Le patron du tabac sortit de sa lecture. Il observa Gabriel, fixa l'écran, dévisagea Gabriel à nouveau.
 
 — C'est toi, dit-il.
 
 Ce n'était pas une question.
 
-Gabriel ne répondit pas. Il prit le paquet de cigarettes, laissa le billet sur le comptoir, sortit.
+Gabriel ne répondit pas. Il prit le paquet de cigarettes, laissa le billet sur le comptoir, s'en alla.
 
 Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du corps, à contempler la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
 
-Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, prit place, referma.
+Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il déclencha la portière, prit place, referma.
 
 Une odeur de poussière et de chaleur accumulée imprégnait l'habitacle. Il cala le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
@@ -161,7 +161,7 @@ Il raccrocha.
 
 Il resta immobile, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
 
-Il prit le paquet de cigarettes. L'ouvrit. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
+Il prit le paquet de cigarettes. Le déchira. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
 
 Il mit la cigarette derrière son oreille. C'était un geste qu'il avait vu faire à son grand-père, mille fois. Il n'avait jamais compris pourquoi.
 
@@ -169,7 +169,7 @@ Il fixa la boîte à gants.
 
 Le boîtier noir était là. Il l'avait pris. Il ne se souvenait pas de l'avoir pris. Il se souvenait de l'avoir laissé dans la chambre d'hôtel. Mais il était là, dans la boîte à gants, à côté du manuel d'utilisation de la voiture.
 
-Il le sortit.
+Il le tira.
 
 Le métal était froid. Lisse. La surface mate ne réfléchissait pas la lumière.
 
@@ -188,7 +188,7 @@ Gabriel le remit sur le tableau de bord. Il attendit.
 
 Rien.
 
-Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'installa, parcourut les collines.
+Il poussa la portière, descendit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'installa, parcourut les collines.
 
 Il alluma la cigarette avec l'allume-cigare de la voiture. Toussa. La fumée était amère, chaude, désagréable. Il tira une deuxième fois, une troisième. Ses poumons protestaient. Il continua.
 
@@ -212,7 +212,7 @@ Il examina la camionnette. Les vitres teintées. La plaque d'immatriculation du 
 
 Il détailla sa voiture. Le téléphone sur le siège passager. Le boîtier noir sur le tableau de bord.
 
-Il se leva. Jeta la cigarette dans la poussière. Monta dans la camionnette.
+Il se hissa sur ses jambes. Jeta la cigarette dans la poussière. Monta dans la camionnette.
 
 La jeune femme referma la portière. S'installa au volant. La camionnette démarra sans bruit.
 
@@ -226,7 +226,7 @@ Elle coupa le moteur. Le silence tomba, lourd, immédiat.
 
 Gabriel descendit. Des effluves de métal chaud et de résine de pin montaient dans l'air. Le vent faisait grincer l'antenne au-dessus de lui.
 
-La jeune femme le précéda vers la porte. Elle sortit une lampe torche, alluma. Le faisceau éclaira un escalier métallique qui descendait.
+La jeune femme le précéda vers la porte. Elle dégaina une lampe torche, alluma. Le faisceau éclaira un escalier métallique qui descendait.
 
 — Attention aux marches. Elles sont branlantes.
 
@@ -242,7 +242,7 @@ La pièce était petite. Une table en plastique blanc, quatre chaises pliantes, 
 
 Quatre personnes étaient réunies autour de la table.
 
-Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air abattu. Il leva les yeux quand Gabriel entra, hocha la tête.
+Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air abattu. son regard rencontra celui de Gabriel quand il entra, hocha la tête.
 
 Kenza était à côté de lui. Elle avait les coudes sur la table, les doigts entrelacés. Elle ne sourit pas. Elle l'observa, simplement, comme si elle vérifiait qu'il était bien là.
 
@@ -258,7 +258,7 @@ La jeune femme le suivit dans la pièce. Referma la porte blindée.
 
 Gabriel s'assit.
 
-Les quatre personnes levèrent les yeux vers lui. L'homme au sweat à capuche leva les yeux de son écran. La femme cessa de faire tourner son stylo.
+Quatre visages se relevèrent vers lui. L'homme au sweat à capuche abandonna son écran des yeux. La femme cessa de faire tourner son stylo.
 
 Étienne parla le premier.
 
@@ -320,11 +320,11 @@ Le nom tomba dans le silence. Personne ne broncha.
 
 — Tu ne sais pas tout.
 
-Étienne se leva. Il marcha jusqu'au tableau blanc. Prit un feutre.
+Étienne quitta sa chaise. Il marcha jusqu'au tableau blanc. Prit un feutre.
 
 — Zara, montre-lui.
 
-Zara ouvrit un ordinateur portable. Brancha un câble sur un boîtier posé par terre. L'écran s'alluma.
+Zara déplia un ordinateur portable. Brancha un câble sur un boîtier posé par terre. L'écran s'alluma.
 
 Gabriel vit son visage.
 
@@ -372,7 +372,7 @@ Gabriel fixa l'écran. Il vit sa vie réduite à des points, des lignes, des flu
 
 — Tu as appuyé sur le bouton. C'est la même chose.
 
-Gabriel se leva. Il fit face au vieil homme.
+Gabriel se dressa face au vieil homme.
 
 — Vous m'avez tendu un piège. Vous saviez ce qui allait arriver. Vous saviez qu'ils me sortiraient du jeu. Vous avez attendu que je tombe.
 
@@ -402,7 +402,7 @@ Gabriel cligna des yeux.
 
 — Ils t'ont choisi, Gabriel. Parce que tu étais parfait. Un candidat propre, sans passé, sans histoires, sans attaches. Quelqu'un qu'ils pouvaient présenter comme une alternative, pour donner l'impression que le système était ouvert. Pour montrer que n'importe qui pouvait y arriver. Pour que les gens continuent de croire.
 
-Gabriel demeura immobile. Les mots tombaient, lourds.
+Gabriel écoutait sans bouger. Les mots tombaient, lourds.
 
 — Tu n'as jamais été une menace, continua Étienne. Tu étais un décor. Une preuve que la démocratie fonctionnait. Et quand tu as commencé à poser les mauvaises questions, ils t'ont retiré. Comme on retire un pion.
 
@@ -440,7 +440,7 @@ Il se tourna vers Étienne.
 
 — Tout le monde, dit-il. Et personne.
 
-Zara se leva. Elle s'approcha du tableau blanc. Prit un feutre.
+Zara s'extirpa de sa chaise. Elle s'approcha du tableau blanc. Prit un feutre.
 
 — On va te montrer quelque chose, dit-elle. Quelque chose que personne ne sait. Quelque chose qui va changer ta façon de voir le monde.
 
