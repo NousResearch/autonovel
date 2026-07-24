@@ -19,13 +19,13 @@ Dans la salle de bains, la veille, il avait parlé à voix basse avec son assist
 
 Il reposa le téléphone face contre la table.
 
-Il compta les fissures jusqu'à quarante-deux. Puis il se leva, enfila un jean, une veste, des chaussures sans lacets, quitta la chambre.
+Il compta les fissures jusqu'à quarante-deux. Puis il se mit debout, enfila un jean, une veste, des chaussures sans lacets, quitta la chambre.
 
 ---
 
 La rue était vide. Les lampadaires jetaient des flaques de lumière orange sur le trottoir. Un chat traversa, s'arrêta, le fixa, continua. Gabriel marcha vers la place Bellecour. Ses pas résonnaient contre les façades closes. Il croisa un homme qui promenait un chien, le visage baissé vers son téléphone. L'homme ne leva pas les yeux.
 
-Le tabac de la rue de la République était ouvert. C'était un de ces endroits qui ne ferment jamais, avec des vitrines sales et une odeur de café brûlé. La femme derrière le comptoir lisait un magazine à couverture rose. Elle leva la tête quand il entra.
+Le tabac de la rue de la République était ouvert. C'était un de ces endroits qui ne ferment jamais, avec des vitrines sales et une odeur de café brûlé. La femme derrière le comptoir lisait un magazine à couverture rose. Elle releva la tête quand il entra.
 
 — On ferme dans dix minutes.
 
@@ -161,7 +161,7 @@ Il rit. Un bruit sec, sans joie.
 
 — Bien sûr qu'il était dans les données. C'est le cœur du système. Le nom que personne ne prononce, mais que tout le monde connaît, en dessous. Le grand corps. La machine qui digère tout.
 
-Il se leva, fit quelques pas dans le noir. Gabriel l'entendait respirer, sentait l'odeur de sa veste : laine humide, tabac froid.
+Il se redressa, fit quelques pas dans le noir. Gabriel l'entendait respirer, sentait l'odeur de sa veste : laine humide, tabac froid.
 
 — Personne n'a planifié ça, Gabriel. C'est ça, le plus effrayant. Il n'y a pas de salle secrète avec des méchants en costume. Il n'y a pas de réunion où on a décidé : *transformons la France en prison numérique.* Non. C'est arrivé petit à petit. L'État avait besoin de surveillance. Les entreprises avaient besoin de données. Ils se sont nourris l'un l'autre jusqu'à fusionner. Maintenant, il n'y a plus de différence entre se connecter à sa banque et voter. C'est le même réseau. La même surface de contrôle.
 
@@ -217,7 +217,7 @@ Gabriel tourna l'objet dans ses mains. Il chercha une fente, une ouverture, une 
 
 — Vous avez des questions, Gabriel. Des vraies. Mais vous n'êtes pas encore prêt à les poser. Quand vous le serez, vous appuierez.
 
-Il se leva. La chaise gratta le sol. Gabriel se leva aussi.
+Il se redressa. La chaise gratta le sol. Gabriel l'imita.
 
 — Comment je sors ?
 
