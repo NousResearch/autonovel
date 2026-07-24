@@ -67,7 +67,7 @@ La pièce était petite. Six écrans disposés en arc de cercle. Des câbles par
 
 — Asseyez-vous, dit Zara.
 
-Gabriel s'assit. Les écrans étaient noirs.
+Gabriel se glissa dans le siège. Les écrans étaient noirs.
 
 — Le miroir, dit Zara, c'est une machine qu'on a construite pour visualiser ce que le Diléviathan sait de vous. Pas en théorie. En temps réel.
 
@@ -165,7 +165,7 @@ Elle se leva aussi.
 
 — Vous prenez des douches plus longues quand vous êtes stressé. C'est connu. Les assureurs le savent. Certains commencent à utiliser ces données pour ajuster les primes.
 
-Gabriel s'assit lentement.
+Gabriel agrippa l'accoudoir et se laissa tomber.
 
 — Vous avez un frigo connecté, continua Zara. Il envoie la liste de vos achats à votre supermarché. Qui les revend à des entreprises agroalimentaires. Qui les utilisent pour vous proposer des produits adaptés à votre profil nutritionnel.
 
