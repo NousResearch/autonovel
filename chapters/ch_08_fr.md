@@ -113,15 +113,15 @@ Il prit le train de vingt et une heures.
 
 Direction : sud. Ardèche. Un village qu'il ne connaissait pas, dont il avait mémorisé les coordonnées sur un bout de papier qu'il brûlerait après.
 
-Le wagon était presque vide. Un couple âgé, endormi. Un homme en costume, les yeux fixés sur son téléphone. Gabriel s'assit près de la fenêtre, la vitre froide contre sa tempe.
+Le wagon était presque vide. Un couple âgé, endormi. Un homme en costume, les yeux fixés sur son téléphone. Gabriel se cala contre la fenêtre, la vitre froide contre sa tempe.
 
 Les lumières de Lyon défilèrent. Les immeubles, les usines, les champs. Puis le noir.
 
-Il sortit son téléphone. Le posa sur la tablette. Les mots de Zara résonnèrent dans sa tête : *tu vérifies la batterie. Si elle chauffe, quelqu'un écoute. Tu regardes les applications qui tournent en fond. Si t'en vois une que t'as pas ouverte, c'est qu'elle est ouverte pour toi.*
+Il sortit son téléphone. Le déposa sur la tablette. Les mots de Zara résonnèrent dans sa tête : *tu vérifies la batterie. Si elle chauffe, quelqu'un écoute. Tu regardes les applications qui tournent en fond. Si t'en vois une que t'as pas ouverte, c'est qu'elle est ouverte pour toi.*
 
 Il vérifia la batterie. Normale. Les applications. Rien d'anormal.
 
-Il posa le téléphone face contre la tablette.
+Il retourna le téléphone face contre la tablette.
 
 Le train roulait dans la nuit.
 
@@ -197,7 +197,7 @@ Gabriel s'approcha de l'écran.
 
 — Pour l'instant ?
 
-Malik se tourna. Ses yeux étaient éteints, mais il souriait.
+Malik pivota. Ses yeux étaient éteints, mais il souriait.
 
 — On en ajoute tous les jours. Des gens qui nous prêtent leur connexion, leur toit, leur temps. Des gens qui en ont marre.
 
@@ -209,7 +209,7 @@ Gabriel fixa les points lumineux. Des centaines. Et chacun, un risque. Chacun, u
 
 — On commence par les bases, dit Zara. Asseyez-vous.
 
-Il s'assit. Elle posa un téléphone sur la table : un modèle basique, à clapet, l'écran fissuré.
+Il prit place. Elle déposa un téléphone sur la table : un modèle basique, à clapet, l'écran fissuré.
 
 — Ça, c'est votre nouveau téléphone. Il n'a pas de puce. Il communique par signal radio, chiffré. Personne ne peut l'écouter.
 
@@ -263,7 +263,7 @@ Gabriel écoutait, notait, posait des questions. Mais ses doigts étaient lents,
 
 — Je sais. C'est pour ça qu'on vous apprend.
 
-Malik se tourna vers l'écran. Ses doigts coururent sur le clavier.
+Malik pivota vers l'écran. Ses doigts coururent sur le clavier.
 
 — Regardez. Je vais vous montrer comment on repère une attaque de phishing.
 
@@ -377,7 +377,7 @@ Gabriel déchiffra ces pancartes. Du carton. De la peinture. Des mains qui avaie
 
 Il ne savait pas quoi dire.
 
-Il resta là, devant eux, les mains tremblantes, la gorge serrée.
+Il demeura là, devant eux, les mains tremblantes, la gorge serrée.
 
 — Merci, dit-il.
 
@@ -387,7 +387,7 @@ Et ce fut tout.
 
 Le soir, Marianne le retrouva dans son bureau.
 
-Elle ferma la porte. Resta debout, les bras croisés.
+Elle ferma la porte. Demeura debout, les bras croisés.
 
 — Tu changes, dit-elle.
 
@@ -465,7 +465,7 @@ Il raccrocha.
 
 ---
 
-Il resta assis dans le noir, le téléphone à la main.
+Il demeura dans le noir, le téléphone à la main.
 
 Sur la table, à côté de lui, le téléphone à clapet. Le téléphone des fantômes. Il ne l'avait pas utilisé depuis la première fois.
 
