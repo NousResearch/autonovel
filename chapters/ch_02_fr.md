@@ -273,7 +273,7 @@ Il étudia la photo. Il avait vu ce visage quelque part. Pas dans sa vie : dans 
 
 Elle souriait.
 
-Pas un sourire méchant. Pas un sourire de triomphe. Un sourire comme celui d'une femme qui avait réussi, qui avait construit quelque chose, qui regardait l'avenir avec confiance.
+Pas un sourire méchant. Pas un sourire de triomphe. Un sourire comme celui d'une femme qui avait réussi, qui avait construit quelque chose, qui envisageait l'avenir avec confiance.
 
 Il ferma l'ordinateur.
 
@@ -305,7 +305,7 @@ Ou plutôt, ils étaient visibles exactement là où ils voulaient l'être.
 
 Il éteignit l'ordinateur.
 
-Il resta assis dans le noir, à regarder la lumière de la rue qui filtrait à travers les rideaux, à écouter le silence de l'appartement, le frigo qui ronronnait, le robinet qui gouttait.
+Il resta assis dans le noir, à suivre la lumière de la rue qui filtrait à travers les rideaux, à écouter le silence de l'appartement, le frigo qui ronronnait, le robinet qui gouttait.
 
 *Ploc.*
 
@@ -335,7 +335,7 @@ Mais quelque chose avait changé.
 
 Quelque chose qu'il ne pouvait pas nommer, pas encore, mais qu'il sentait, comme on sent la pluie avant qu'elle ne tombe.
 
-Il resta là longtemps, à regarder la nuit, à écouter le silence, à sentir le poids de tout ce qui allait venir.
+Il resta là longtemps, à contempler la nuit, à écouter le silence, à sentir le poids de tout ce qui allait venir.
 
 Dehors, la ville dormait.
 
