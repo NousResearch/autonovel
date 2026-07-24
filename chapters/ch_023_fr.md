@@ -75,7 +75,7 @@ La tour radio. Ses mains sur la console. Sa voix, grave, lente, qui lisait le te
 
 *— Nous sommes les gardiens de nos propres vies.*
 
-Il regarda son visage sur l'écran. Il avait l'air fatigué. Les cernes sous ses yeux. La barbe de trois jours. Mais il avait l'air calme. Sûr de lui.
+Il regarda son visage sur l'écran. Il avait l'air à bout. Les cernes sous ses yeux. La barbe de trois jours. Mais il avait l'air calme. Sûr de lui.
 
 *— Personne ne peut décider pour nous ce que nous devons être.*
 
@@ -115,7 +115,7 @@ Il s'assit par terre, le dos contre le mur froid. Il regarda l'écran. Les image
 
 *— Les autorités appellent au calme.*
 
-Il rit. Un rire sec, fatigué, qui lui fit mal à la gorge.
+Il rit. Un rire sec, forcé, qui lui fit mal à la gorge.
 
 — Ils appellent au calme, répéta-t-il.
 
@@ -133,7 +133,7 @@ Il sourit.
 
 *Sept jours*, pensa-t-il. *Ils ont dit que ça durerait sept jours. Et ça n'a pas commencé il y a sept jours. Ça a commencé il y a trente heures. Il reste cinq jours et demi.*
 
-Il s'allongea sur le lit. Le matelas était dur, mais il était fatigué. Il ferma les yeux. Il écouta le bourdonnement des néons. Le bruit de l'air dans les gaines de ventilation. Le silence des autres cellules.
+Il s'allongea sur le lit. Le matelas était dur, mais il était las. Il ferma les yeux. Il écouta le bourdonnement des néons. Le bruit de l'air dans les gaines de ventilation. Le silence des autres cellules.
 
 Il entendit des pas.
 
@@ -167,7 +167,7 @@ Elle entra dans la cellule. Le garde referma la porte derrière elle. Ils restè
 
 — Relâchée ?
 
-Elle hocha la tête. Ses yeux étaient rouges. Fatigués. Mais elle souriait.
+Elle hocha la tête. Ses yeux étaient rouges. Éteints. Mais elle souriait.
 
 — Le système s'est effondré, dit-elle. Ils ont dû revoir tous les cas de, disons, détention préventive. Ils ne savaient plus qui était dangereux, qui ne l'était pas. Alors ils ont relâché ceux qui n'avaient pas de dossier solide.
 
@@ -215,7 +215,7 @@ Elle posa sa main sur la sienne.
 
 — On ne peut pas arrêter après ça. On ne peut pas revenir en arrière. Les gens ont vu ce qui était possible. Ils ne l'oublieront pas.
 
-Il la regarda. Ses yeux noirs. Son visage fatigué. Mais il y avait quelque chose dans son regard — une lumière, une flamme qui n'était pas éteinte.
+Il la regarda. Ses yeux noirs. Son visage marqué. Mais il y avait quelque chose dans son regard — une lumière, une flamme qui n'était pas éteinte.
 
 — Tu crois vraiment que ça peut changer quelque chose ? demanda-t-il.
 

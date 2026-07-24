@@ -79,7 +79,7 @@ Gabriel sentit un froid qui ne venait pas du vent.
 
 — J'ai vu un rapport. Je n'aurais pas dû. Un collègue me l'a montré par erreur. Il a dit : « Regarde ce qu'on peut faire avec tes algos. » Il était fier.
 
-Sa voix était plate. Pas de colère. Pas d'indignation. Juste la fatigue d'avoir vu l'horreur de près.
+Il était possible de lire dans sa voix le poids de l'horreur qu'elle avait vue de près.
 
 — J'ai démissionné le lendemain.
 

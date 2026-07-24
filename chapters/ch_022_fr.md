@@ -203,7 +203,7 @@ Hélène Roussel s'approcha. Elle se pencha vers lui.
 
 Il la regarda.
 
-Ses yeux étaient fatigués. Mais calmes.
+Ses yeux étaient rougis. Mais calmes.
 
 — Oui.
 
@@ -363,9 +363,9 @@ Il s'allongea sur le lit.
 
 Le matelas était dur. L'oreiller était plat.
 
-Mais il était fatigué.
+Mais il était vidé.
 
-Plus fatigué qu'il ne l'avait jamais été.
+Plus vidé qu'il ne l'avait jamais été.
 
 Il ferma les yeux.
 
@@ -653,7 +653,7 @@ Assise.
 
 Elle le regarda.
 
-Elle avait les cheveux gris. Des yeux fatigués. Elle portait un manteau bleu.
+Elle avait les cheveux gris. Des yeux cernés. Elle portait un manteau bleu.
 
 Il la reconnut.
 

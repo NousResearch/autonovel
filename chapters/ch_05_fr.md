@@ -13,7 +13,7 @@ Le plateau était nu. Une table blanche, deux chaises, un écran géant qui mont
 
 L'écran s'alluma.
 
-Élisabeth Vernet apparut, assise à une table identique, dans un studio identique, à trois cents kilomètres de là. Elle était nette. Trop nette. Chaque mèche de ses cheveux gris était parfaitement définie. Les plis de son chemisier tombaient comme des lignes sur un plan d'architecte. La lumière venait de partout et de nulle part, un éclairage qui effaçait les ombres sous ses yeux, les ridules autour de sa bouche, la fatigue qu'elle devait pourtant porter.
+Élisabeth Vernet apparut, assise à une table identique, dans un studio identique, à trois cents kilomètres de là. Elle était nette. Trop nette. Chaque mèche de ses cheveux gris était parfaitement définie. Les plis de son chemisier tombaient comme des lignes sur un plan d'architecte. La lumière venait de partout et de nulle part, un éclairage qui effaçait les ombres sous ses yeux, les ridules autour de sa bouche, le poids qu'elle devait pourtant porter.
 
 Elle sourit.
 
@@ -179,7 +179,7 @@ La lumière dessinait des ombres mouvantes. Les poutres noircies par la fumée. 
 
 Il ne bougeait pas.
 
-Il écoutait le vent dans la cheminée. Un bruit creux, profond, comme une respiration. La maison respirait autour de lui, vieille, fatiguée, pleine de souvenirs qu'il n'avait pas su garder.
+Il écoutait le vent dans la cheminée. Un bruit creux, profond, comme une respiration. La maison respirait autour de lui, vieille, essoufflée, pleine de souvenirs qu'il n'avait pas su garder.
 
 Il pensa à son grand-père.
 

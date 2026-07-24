@@ -111,7 +111,7 @@ Elle décrocha à la première sonnerie.
 
 — Où es-tu, bordel ?
 
-Sa voix était tendue, fatiguée. Pas en colère. Trop fatiguée pour la colère.
+Sa voix était tendue, lasse. Pas en colère. Trop fatiguée pour la colère.
 
 — Dans l'Ardèche.
 
@@ -242,7 +242,7 @@ La pièce était petite. Une table en plastique blanc, quatre chaises pliantes, 
 
 Quatre personnes étaient assises autour de la table.
 
-Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air fatigué. Il leva les yeux quand Gabriel entra, hocha la tête.
+Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air abattu. Il leva les yeux quand Gabriel entra, hocha la tête.
 
 Kenza était à côté de lui. Elle avait les coudes sur la table, les doigts entrelacés. Elle ne sourit pas. Elle le regarda, simplement, comme si elle vérifiait qu'il était bien là.
 

@@ -1,7 +1,7 @@
 # Chapitre 9 : La fuite
 *Juin, J-18, trois semaines avant l'élection*
 
-Les néons du QG de campagne bourdonnaient comme des insectes fatigués.
+Les néons du QG de campagne bourdonnaient comme des insectes mourants.
 
 Gabriel était seul, assis devant un écran qui projetait une lumière bleue sur ses mains. La cafetière était vide depuis trois heures. Les tasses sales s'accumulaient dans l'évier de la petite kitchenette. Quelqu'un avait laissé un sandwich entamé sur le bureau de Léa, le pain durci, la salade brune.
 
@@ -15,9 +15,9 @@ Il fit défiler les données. Les courbes par région. Les tranches d'âge. Les 
 
 La chute était nette chez les ruraux.
 
-Il ouvrit un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Faut-il encore l'appeler candidat ? », avec sa photo en noir et blanc, l'air fatigué, mal cadré.
+Il ouvrit un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Faut-il encore l'appeler candidat ? », avec sa photo en noir et blanc, livide, mal cadré.
 
-Il passa ses doigts sur ses tempes. La fatigue pesait derrière ses yeux.
+Il passa ses doigts sur ses tempes. Le manque de sommeil pesait derrière ses yeux.
 
 Il se leva. Fit trois pas vers la fenêtre. Lyon s'étendait en contrebas, les lumières de la Part-Dieu, les tours, le Rhône invisible dans le noir. Il posa sa main sur le verre froid.
 
@@ -126,7 +126,7 @@ Marianne ferma les yeux.
 
 — Je sais.
 
-Elle passa sa main sur son visage. La fatigue creusait ses traits, dessinait des ombres sous ses yeux.
+Elle passa sa main sur son visage. Les nuits blanches creusaient ses traits, dessinait des ombres sous ses yeux.
 
 — Il faut que tu saches quelque chose, dit-elle.
 

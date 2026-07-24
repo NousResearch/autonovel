@@ -193,7 +193,7 @@ Il trouva Étienne dehors, assis sur un muret de pierre sèche. Le vieil homme f
 
 — C'est pour ça que je dois partir.
 
-Étienne le regarda. Ses yeux étaient vieux, fatigués, mais ils voyaient clair.
+Étienne le regarda. Sous ses paupières lourdes, ses yeux restaient vifs.
 
 — On a toujours été des cibles, Gabriel. La question, c'est pas de savoir si on est visibles. La question, c'est de savoir si on est des cibles qui comptent.
 

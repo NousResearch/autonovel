@@ -26,9 +26,9 @@ La fille enfouit son visage dans le tablier de Roussel. Le boulanger rit.
 
 — Et qu'est-ce qu'elle a pensé ?
 
-— Elle a dit que vous aviez l'air fatigué.
+— Elle a dit que vous aviez mauvaise mine.
 
-Gabriel se releva. La fatigue, il la sentait dans les os, dans le creux des genoux, dans cette douleur sourde entre les omoplates qui ne disparaissait plus même après une nuit de sommeil.
+Gabriel se releva. L'épuisement, il le sentait dans les os, dans le creux des genoux, dans cette douleur sourde entre les omoplates qui ne disparaissait plus même après une nuit de sommeil.
 
 — Elle a raison.
 

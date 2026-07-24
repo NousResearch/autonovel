@@ -23,7 +23,7 @@ Gabriel s'assit sur une chaise en plastique. Ses jambes tremblaient. Il ne savai
 
 — Lucien est mort, dit-il.
 
-Étienne tourna la tête. Lentement. Ses yeux étaient gris, fatigués, comme de l'eau après la pluie.
+Étienne tourna la tête. Lentement. Il y avait dans ses yeux gris le reflet terne et lavé d'un ciel de pluie.
 
 — Nous nous y attendions.
 
@@ -89,7 +89,7 @@ Gabriel regarda la feuille. Les mots dansaient devant ses yeux.
 
 — Je ne suis pas un acteur.
 
-— Tu n'as pas besoin d'être un acteur. Tu as juste besoin d'avoir l'air fatigué et stressé. C'est facile. Tout le monde est fatigué et stressé.
+— Tu n'as pas besoin d'être un acteur. Tu as juste besoin d'avoir l'air abattu et stressé. C'est facile. Tout le monde est crevé et stressé.
 
 — Et s'ils vérifient ?
 
@@ -351,7 +351,7 @@ Zara ne répondit pas. Elle tourna à droite, sur un chemin de terre. La voiture
 
 — On recommence, dit-elle. Parce que c'est tout ce qu'il reste à faire.
 
-Gabriel s'enfonça dans son siège. La fatigue lui tombait dessus comme un mur. Il ferma les yeux.
+Gabriel s'enfonça dans son siège. L'épuisement s'écrasait sur ses épaules avec la pesanteur du plomb. Il ferma les yeux.
 
 Il pensa à Marianne. Au bureau. Aux policiers. Au ver qui tournait maintenant dans les profondeurs du centre de données de Massy, en train de déformer les modèles, de créer des failles, de semer le chaos.
 

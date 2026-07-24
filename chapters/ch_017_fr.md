@@ -303,7 +303,7 @@ Il commença à marcher.
 
 Les marches montaient en spirale. Ses semelles collaient au sol. Ses mains pendaient le long de son corps, inutiles. Il n'avait rien à tenir. Rien à porter. Rien à cacher.
 
-Chaque pas était un effort. Pas physique. Une fatigue qui venait de l'intérieur, qui ralentissait ses muscles, qui alourdissait ses os.
+Chaque pas était un effort. Ce n'était pas physique. C'était dans les os, une lassitude qui ralentissait ses muscles, qui alourdissait ses os.
 
 Il atteignit la sortie.
 

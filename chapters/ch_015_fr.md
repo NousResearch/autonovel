@@ -45,7 +45,7 @@ Il allait raccrocher quand elle répondit.
 
 — Gabriel ?
 
-Sa voix était ensommeillée. Ou fatiguée. Les deux, peut-être.
+Sa voix était ensommeillée, ou peut-être déjà ailleurs. Les deux, sans doute.
 
 — Je ne reviens pas, dit-il.
 
@@ -281,7 +281,7 @@ Pour ses mains. Pour sa voix. Pour la façon dont elle avait dit son nom dans le
 
 Il pleura pour Marianne.
 
-Pour sa fatigue. Pour son courage. Pour la façon dont elle avait dit *je démissionne* comme si c'était simple.
+Pour tout ce qu'elle avait porté. Pour son courage. Pour la façon dont elle avait dit *je démissionne* comme si c'était simple.
 
 Il pleura pour la campagne qui n'avait jamais été réelle.
 

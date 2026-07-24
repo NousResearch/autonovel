@@ -40,6 +40,13 @@ echo '\end{titlepage}' >> "$BUILD/novel.md"
 echo '\tableofcontents' >> "$BUILD/novel.md"
 echo '\newpage' >> "$BUILD/novel.md"
 
+# Acte I - illustration juste apres le sommaire
+echo "# ACTE I : L'ILLUSION" >> "$BUILD/novel.md"
+echo '' >> "$BUILD/novel.md"
+echo '![Acte I](/root/autonovel/covers/act1_illusion.png){ width=70% }' >> "$BUILD/novel.md"
+echo '' >> "$BUILD/novel.md"
+echo '\newpage' >> "$BUILD/novel.md"
+
 # Process each chapter
 for num in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24; do
     f="ch_0${num}_fr.md"
@@ -58,10 +65,6 @@ for num in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24; do
     
     # Add act illustration and title before first chapter of each act
     case "$num" in
-        1)  echo "# ACTE I : L'ILLUSION" >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md"
-            echo '![Acte I](/root/autonovel/covers/act1_illusion.png){ width=70% }' >> "$BUILD/novel.md"
-            echo '' >> "$BUILD/novel.md" ;;\
         7)  echo '# ACTE II, 1RE PARTIE : LES FISSURES' >> "$BUILD/novel.md"
             echo '' >> "$BUILD/novel.md"
             echo '![Acte II-1](/root/autonovel/covers/cathedrale_verre.png){ width=70% }' >> "$BUILD/novel.md"

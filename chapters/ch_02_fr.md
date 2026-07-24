@@ -133,7 +133,7 @@ Il retourna dans la salle de réunion. Marianne était seule, assise à la table
 
 — Je sais.
 
-Elle leva les yeux. Elle avait l'air fatiguée, plus que fatiguée, vidée.
+Elle leva les yeux. Elle avait l'air lessivée, vidée.
 
 — On a quelqu'un qui peut vérifier ça? demanda-t-il.
 

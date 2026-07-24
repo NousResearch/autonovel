@@ -31,7 +31,7 @@ Il ne savait pas quand il avait dormi dans un vrai lit.
 
 Il ne savait pas quand quelqu'un l'avait regardé comme ça : comme s'il était simplement un fils, pas un symbole, pas une arme, pas un nom sur une liste.
 
-— Je suis fatigué, dit-il.
+— Je n'en peux plus, dit-il.
 
 — Je sais, dit-elle.
 

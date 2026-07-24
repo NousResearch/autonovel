@@ -73,7 +73,7 @@ Pas de fenêtres. Des murs couverts de rayonnages du sol au plafond, remplis de 
 
 Une femme était assise dans l’une des chaises.
 
-Elle avait la soixantaine, les cheveux gris courts, le visage creusé par ce que Gabriel reconnut comme la fatigue de quelqu’un qui avait passé sa vie à regarder les choses en face. Elle portait un cardigan bleu marine sur une chemise blanche. Ses mains étaient posées à plat sur la table, doigts écartés, comme si elle mesurait la surface.
+Elle avait la soixantaine, les cheveux gris courts. Son visage portait les marques de quelqu’un qui avait toujours regardé les choses en face, et qui n'avait jamais détourné le regard. Elle portait un cardigan bleu marine sur une chemise blanche. Ses mains étaient posées à plat sur la table, doigts écartés, comme si elle mesurait la surface.
 
 Elle le regarda entrer.
 

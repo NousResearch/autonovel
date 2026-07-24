@@ -43,7 +43,7 @@ Elle était assise.
 
 Dr. Amélie Fontaine.
 
-Elle portait un manteau gris, une écharpe rouge. Ses mains étaient posées sur la table, l'une sur l'autre, calmes. Elle avait l'air fatiguée, des cernes sous les yeux, une ride entre les sourcils, mais elle souriait.
+Elle portait un manteau gris, une écharpe rouge. Ses mains étaient posées sur la table, l'une sur l'autre, calmes. Elle avait l'air éreintée, des cernes sous les yeux, une ride entre les sourcils, mais elle souriait.
 
 Gabriel s'assit en face d'elle.
 

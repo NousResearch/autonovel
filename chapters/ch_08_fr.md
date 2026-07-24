@@ -55,7 +55,7 @@ L'homme griffonna quelque chose. Ne leva pas les yeux.
 
 — Et comment on fait ça, selon vous ?
 
-Gabriel regarda la salle. Les visages fatigués. Les écrans allumés. Les doigts qui tapaient déjà les dépêches.
+Gabriel regarda la salle. Les visages éreintés. Les écrans allumés. Les doigts qui tapaient déjà les dépêches.
 
 — On commence par dire la vérité, dit-il. Même quand personne ne veut l'entendre.
 
@@ -197,7 +197,7 @@ Gabriel s'approcha de l'écran.
 
 — Pour l'instant ?
 
-Malik se tourna. Ses yeux étaient fatigués, mais il souriait.
+Malik se tourna. Ses yeux étaient éteints, mais il souriait.
 
 — On en ajoute tous les jours. Des gens qui nous prêtent leur connexion, leur toit, leur temps. Des gens qui en ont marre.
 
@@ -289,7 +289,7 @@ Malik cliqua sur un bouton. Une autre adresse apparut, en dessous : support@banq
 
 — On regarde. On regarde toujours. On ne clique jamais sans vérifier. On ne fait jamais confiance à un lien qu'on n'a pas demandé.
 
-Gabriel hocha la tête. Mais il savait qu'il oublierait. Que dans la précipitation, dans la fatigue, il cliquerait sur le mauvais lien, qu'il ouvrirait la porte à la machine.
+Gabriel hocha la tête. Mais il savait qu'il oublierait. Que dans la précipitation, dans le stress, il cliquerait sur le mauvais lien, qu'il ouvrirait la porte à la machine.
 
 Il regarda ses mains. Elles tremblaient.
 
@@ -301,7 +301,7 @@ Il regarda ses mains. Elles tremblaient.
 
 — Je tiens.
 
-— Pour l'instant. Mais la fatigue, ça s'accumule. Et quand vous craquerez, ce sera au mauvais moment.
+— Pour l'instant. Mais la tension, ça s'accumule. Et quand vous craquerez, ce sera au mauvais moment.
 
 — Qu'est-ce que vous voulez que je fasse ?
 
@@ -363,7 +363,7 @@ Il parla.
 
 Il parla de la souveraineté cognitive. De l'attention comme un bien commun. Des algorithmes qui nous enferment dans des bulles, qui nous apprennent à haïr ce qu'on ne connaît pas.
 
-Les gens écoutaient. Mais leurs visages étaient fermés. Ils ne comprenaient pas les mots, mais ils entendaient quelque chose dans sa voix. Une colère. Une fatigue. Une sincérité qui n'était pas dans les discours des autres.
+Les gens écoutaient. Mais leurs visages étaient fermés. Ils ne comprenaient pas les mots, mais ils entendaient quelque chose dans sa voix. Une colère. Une lassitude. Une sincérité qui n'était pas dans les discours des autres.
 
 À la fin, une femme se leva.
 
@@ -443,7 +443,7 @@ Il décrocha.
 
 — Non, dit-elle. C'est pas vrai. Tu n'as jamais été bien. Tu as juste appris à faire semblant.
 
-Il entendit sa respiration. Vieille. Fatiguée. Les poumons qui luttaient.
+Il entendit sa respiration. Vieille. Essoufflée. Les poumons qui luttaient.
 
 — Je suis inquiète, Gabriel. Très inquiète.
 

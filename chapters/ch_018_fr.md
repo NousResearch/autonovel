@@ -35,7 +35,7 @@ La gare de Lyon-Part-Dieu était un bloc de verre et de béton qui brillait faib
 
 Il franchit les portes automatiques.
 
-La chaleur le frappa. Cette chaleur artificielle des lieux publics la nuit, sèche, recyclée, qui sent le désinfectant et la poussière. La gare était presque vide. Quelques silhouettes endormies sur les banquettes métalliques. Un homme en costume qui regardait son téléphone, l'écran bleu éclairant son visage fatigué. Une femme avec un caddie, qui somnolait près des distributeurs de billets.
+La chaleur le frappa. Cette chaleur artificielle des lieux publics la nuit, sèche, recyclée, qui sent le désinfectant et la poussière. La gare était presque vide. Quelques silhouettes endormies sur les banquettes métalliques. Un homme en costume qui regardait son téléphone, l'écran bleu éclairant un visage aux traits tirés par une longue journée. Une femme avec un caddie, qui somnolait près des distributeurs de billets.
 
 Gabriel s'assit sur une chaise en plastique face au tableau des départs.
 
@@ -53,7 +53,7 @@ C'était tout.
 
 Un agent de nettoyage passa avec une machine qui bourdonnait. Le bruit était régulier, apaisant presque. Gabriel regarda l'homme pousser la machine le long du couloir, le balayeur derrière elle pour ramasser ce que la machine avait raté.
 
-L'homme avait une cinquantaine d'années. Il portait un gilet jaune fluorescent sur une veste bleue. Son visage était fatigué, creusé, mais pas méchant. Il travaillait. Il faisait son travail. Il nettoyait la gare pour que demain matin les voyageurs trouvent un sol propre.
+L'homme avait une cinquantaine d'années. Il portait un gilet jaune fluorescent sur une veste bleue. Son visage portait les stigmates du travail de nuit, mais n'avait rien d'hostile. Il travaillait. Il faisait son travail. Il nettoyait la gare pour que demain matin les voyageurs trouvent un sol propre.
 
 Gabriel pensa à son grand-père.
 
@@ -105,7 +105,7 @@ Peut-être que le but était de planter quelque chose qui ferait le voyage sans 
 
 Une femme s'assit deux sièges plus loin.
 
-Gabriel ne l'avait pas vue arriver. Il leva les yeux. Elle était jeune, vingt ans peut-être, avec un sac à dos bleu posé sur ses genoux. Elle avait un visage fatigué, des cernes sous les yeux, des mèches de cheveux bruns qui s'échappaient de sa queue-de-cheval.
+Gabriel ne l'avait pas vue arriver. Il leva les yeux. Elle était jeune, vingt ans peut-être, avec un sac à dos bleu posé sur ses genoux. Elle avait des cernes qui racontaient des nuits trop courtes, des tempes creuses, des mèches brunes échappées d'une queue-de-cheval trop serrée.
 
 Elle lisait un livre.
 
@@ -119,7 +119,7 @@ Et qui continuait quand même.
 
 « C'est un bon livre. »
 
-La femme leva la tête. Ses yeux étaient marron, fatigués, méfiants.
+La femme leva la tête. Elle avait des yeux qui avaient vu des choses, et qui n'en attendaient pas de bonnes de la part d'un inconnu.
 
 « Vous l'avez lu ? »
 
@@ -133,7 +133,7 @@ Il n'avait pas d'explication à donner.
 
 « C'est un livre sur la défaite, dit-il. Mais aussi sur pourquoi on se bat quand même. »
 
-Elle le regarda. Un long moment. Puis elle sourit. Un sourire incertain, fatigué, mais sincère.
+Elle le regarda. Un long moment. Puis elle sourit. Un sourire hésitant, comme une porte entrouverte, mais sincère.
 
 « C'est pour ça que je le lis. »
 
@@ -169,7 +169,7 @@ Il pensa à sa mère.
 
 Il ne lui avait pas parlé depuis trois semaines. Depuis l'arrestation. Depuis son évasion. Il ne savait pas si elle savait. Si elle avait vu les informations. Si elle avait peur. Si elle pleurait.
 
-Il pensa à son visage. Ses cheveux gris. Ses mains qui tremblaient un peu quand elle était fatiguée. La façon dont elle lui disait « mon garçon » d'une voix qui contenait tout l'amour du monde et toute l'inquiétude aussi.
+Il pensa à son visage. Ses cheveux gris. Ses mains qui tremblaient un peu quand le sommeil la fuyait depuis trop longtemps. La façon dont elle lui disait « mon garçon » d'une voix qui contenait tout l'amour du monde et toute l'inquiétude aussi.
 
 Il pensa à la dernière fois qu'il l'avait vue.
 
@@ -271,7 +271,7 @@ Sa mère décrocha.
 
 « Allô ? »
 
-Sa voix. Fatiguée. Inquiète. La voix d'une femme qui n'a pas dormi depuis des jours, qui attend un appel qui peut être le dernier.
+Sa voix portait toutes les nuits sans nouvelles. Toute l'inquiétude d'une mère. La voix d'une femme qui n'a pas dormi depuis des jours, qui attend un appel qui peut être le dernier.
 
 Gabriel ouvrit la bouche.
 

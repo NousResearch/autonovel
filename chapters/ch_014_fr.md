@@ -117,7 +117,7 @@ Elle se pencha encore plus, ses coudes sur la table.
 
 — Où ?
 
-Kenza sourit. Un sourire fatigué, mais vrai.
+Un sourire étira les lèvres de Kenza, lourd de lassitude, mais débarrassé de tout artifice.
 
 — Dans un endroit où ils ne trouveront pas. Je te dirai où quand tu en auras besoin.
 
@@ -125,7 +125,7 @@ Kenza sourit. Un sourire fatigué, mais vrai.
 
 — Parce que si tu sais, et qu'ils te prennent, ils sauront aussi. Et le fichier disparaît.
 
-Gabriel voulut argumenter. Mais il vit ses yeux. Il vit la fatigue. Il vit la décision déjà prise.
+Gabriel voulut argumenter. Mais il vit ses yeux. Il devina son état, ses nuits sans sommeil. Il vit la décision déjà prise.
 
 — D'accord, dit-il.
 
