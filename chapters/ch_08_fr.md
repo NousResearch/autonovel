@@ -117,7 +117,7 @@ Le wagon était presque vide. Un couple âgé, endormi. Un homme en costume, les
 
 Les lumières de Lyon défilèrent. Les immeubles, les usines, les champs. Puis le noir.
 
-Il sortit son téléphone. Le posa sur la tablette. Il pensa à ce que Zara lui avait dit : *tu vérifies la batterie. Si elle chauffe, quelqu'un écoute. Tu regardes les applications qui tournent en fond. Si t'en vois une que t'as pas ouverte, c'est qu'elle est ouverte pour toi.*
+Il sortit son téléphone. Le posa sur la tablette. Les mots de Zara résonnèrent dans sa tête : *tu vérifies la batterie. Si elle chauffe, quelqu'un écoute. Tu regardes les applications qui tournent en fond. Si t'en vois une que t'as pas ouverte, c'est qu'elle est ouverte pour toi.*
 
 Il vérifia la batterie. Normale. Les applications. Rien d'anormal.
 
@@ -471,13 +471,13 @@ Sur la table, à côté de lui, le téléphone à clapet. Le téléphone des fan
 
 Il le prit. Le retourna dans ses mains. Les touches en caoutchouc. L'écran fissuré.
 
-Il pensa à sa mère. À ce qu'elle dirait si elle savait. À ce qu'elle verrait si elle le voyait maintenant.
+L'image de sa mère s'imposa. Ce qu'elle dirait si elle savait. Ce qu'elle verrait si elle le voyait maintenant.
 
-Il pensa à la question de Marianne. *Quel est le but ?*
+La question de Marianne le traversa. *Quel est le but ?*
 
-Il pensa aux pancartes en carton. Aux mains qui les tenaient. Aux visages qu'il n'avait pas vus.
+Les pancartes en carton flottèrent devant ses yeux. Les mains qui les tenaient. Les visages qu'il n'avait pas vus.
 
-Il pensa à la machine. Au bouton. Aux neuf secondes.
+Le souvenir de la machine resurgit. Le bouton. Les neuf secondes.
 
 Il reposa le téléphone sur la table.
 
