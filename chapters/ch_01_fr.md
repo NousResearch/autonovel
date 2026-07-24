@@ -28,7 +28,7 @@ La fille enfouit son visage dans le tablier de Roussel. Le boulanger rit.
 
 — Elle a dit que vous aviez mauvaise mine.
 
-Gabriel se releva. L'épuisement, il le sentait dans les os, dans le creux des genoux, dans cette douleur sourde entre les omoplates qui ne disparaissait plus même après une nuit de sommeil.
+Gabriel se releva. L'épuisement, il le percevait dans les os, dans le creux des genoux, dans cette douleur sourde entre les omoplates qui ne disparaissait plus même après une nuit de sommeil.
 
 — Elle a raison.
 
@@ -52,13 +52,13 @@ La métaphore fonctionnait. Les gens hochaient la tête. Un homme dans le public
 
 Il continua. Trois minutes. Les points clés: le pouvoir d'achat, la souveraineté industrielle, la fin du mépris technocratique. Rien qu'il n'ait dit cent fois. Rien que ses adversaires ne puissent contredire sans paraître défendre le système.
 
-Puis il la vit. Troisième rang, côté gauche. Une femme d'une cinquantaine d'années, manteau gris, cheveux courts. Elle le regardait fixement. Ses lèvres bougeaient. Elle récitait son discours. Pas les mots d'approbation: les mots exacts.
+Puis il la vit. Troisième rang, côté gauche. Une femme d'une cinquantaine d'années, manteau gris, cheveux courts. Elle l'observait. Ses lèvres bougeaient. Elle récitait son discours. Pas les mots d'approbation: les mots exacts.
 
 Elle les prononçait en même temps que lui, avec une synchronisation parfaite. Quand il dit *« nos campagnes qu'on assassine »*, elle dit *« nos campagnes qu'on assassine »*, une fraction de seconde avant qu'il finisse la phrase. Gabriel marqua une pause.
 
 Un vide. Dans sa tête. Dans sa poitrine. Les mots qu'il s'apprêtait à dire: déjà dans la bouche: il les voyait sortir d'elle, comme si elle les avait pris avant lui. Une fraction de seconde où il ne sut plus qui parlait. Qui écoutait. Qui écrivait ce texte.
 
-Il reprit son discours. Les phrases défilaient. Il ne regarda plus la femme. Le van sentait le tabac froid et le désodorisant chimique. Marianne était déjà installée sur la banquette arrière, son ordinateur portable ouvert, les deux écrans externes branchés sur l'allume-cigare. Elle avait vingt-neuf ans, des cernes qu'elle ne cachait plus, et une efficacité qui confinait à l'effroi.
+Il reprit son discours. Les phrases défilaient. Il ne chercha plus la femme des yeux. Le van sentait le tabac froid et le désodorisant chimique. Marianne était déjà installée sur la banquette arrière, son ordinateur portable ouvert, les deux écrans externes branchés sur l'allume-cigare. Elle avait vingt-neuf ans, des cernes qu'elle ne cachait plus, et une efficacité qui confinait à l'effroi.
 
 — Soixante-douze, dit-elle sans lever les yeux.
 
@@ -66,7 +66,7 @@ Il reprit son discours. Les phrases défilaient. Il ne regarda plus la femme. Le
 
 — Ton score d'authenticité émotionnelle.
 
-Gabriel s'assit à côté d'elle. Une chaleur lui monta à la nuque. Il avait soudain conscience de sa respiration, de la position de ses mains, de tout ce que cette machine avait vu de lui sans qu'il le sache. Le conducteur démarra, le van s'engagea dans la circulation.
+Gabriel s'assit à côté d'elle. Une chaleur lui monta à la nuque. Il avait soudain conscience de sa respiration, de la position de ses mains, de tout ce que cette machine avait vu de lui sans qu'il en ait conscience. Le conducteur démarra, le van s'engagea dans la circulation.
 
 — Montre.
 
@@ -84,7 +84,7 @@ Marianne haussa les épaules.
 
 — Une boîte. Je ne sais pas. Lucien l'a acheté. Il dit que tout le monde l'utilise maintenant.
 
-Gabriel regarda les chiffres. Le discours était décomposé en segments: *ouverture* (durée: 47 secondes, score: 68), *corps* (durée: 3 minutes 12, score: 74), *conclusion* (durée: 55 secondes, score: 71). Chaque mot était analysé, classé, jugé.
+Gabriel parcourut les chiffres. Le discours était décomposé en segments: *ouverture* (durée: 47 secondes, score: 68), *corps* (durée: 3 minutes 12, score: 74), *conclusion* (durée: 55 secondes, score: 71). Chaque mot était analysé, classé, jugé.
 
 — Soixante-douze. C'était mieux que la semaine dernière, dit Marianne. La semaine dernière, t'as fait soixante-sept. Le logiciel disait que tu manquais de « vulnérabilité calibrée ».
 
@@ -96,7 +96,7 @@ Gabriel regarda les chiffres. Le discours était décomposé en segments: *ouver
 
 — Je sais. C'est pour ça que ça marche.
 
-Il la regarda. Elle ne souriait pas. Elle disait ça comme elle aurait dit *le taux de chômage est en baisse* ou *le prix du gaz augmente*. Un fait. Une donnée. Rien de personnel.
+Il l'observa. Elle ne souriait pas. Elle disait ça comme elle aurait dit *le taux de chômage est en baisse* ou *le prix du gaz augmente*. Un fait. Une donnée. Rien de personnel.
 
 — Je ne vais pas faire mon deuil pour un algorithme, dit Gabriel.
 
@@ -140,7 +140,7 @@ Il scrolled. Les commentaires défilaient:
 
 — Je sais, Gabriel. Mais c'est ce qui est écrit.
 
-Il regarda la vidéo. Son visage, ses gestes, sa voix. Les mots étaient différents: pas beaucoup, juste assez.
+Il lança la vidéo. Son visage, ses gestes, sa voix. Les mots étaient différents: pas beaucoup, juste assez.
 *Réformer* devenu *couper*.
 *Adapter* devenu *supprimer*. Le sens glissait, imperceptiblement, comme une porte qui dérive de ses gonds.
 
@@ -155,7 +155,7 @@ Publia. Rien ne se passa. Pas de likes. Pas de partages. Son message flottait da
 
 — Oui. Mais il est plus rapide que la vérité.
 
-Le van s'arrêta à un feu rouge. Dehors, un homme traversait la rue avec un caddie plein de courses. Il ne regarda pas le van. Il ne regarda rien. Gabriel reposa le téléphone sur la banquette.
+Le van s'arrêta à un feu rouge. Dehors, un homme traversait la rue avec un caddie plein de courses. Il n'accorda pas un regard au van. Gabriel reposa le téléphone sur la banquette.
 
 — Soixante-douze, dit-il.
 
@@ -170,7 +170,7 @@ Et au-dessus du parking, un panneau publicitaire. Élisabeth Vernet souriait dan
 
 Gabriel tira les rideaux. Le tissu était trop fin. La lumière du néon traversait le coton, projetant l'ombre du panneau sur le mur de la chambre: le visage de son adversaire, agrandi, déformé, qui bougeait à peine quand le vent secouait le store.
 
-Il s'assit sur le lit. Le matelas était trop mou. Il sortit son téléphone, chercha la vidéo modifiée. Il la regarda en entier. Son visage. Sa voix. Ses mots, tordus. Il regarda les commentaires. La colère montait, vague après vague. Des gens qu'il ne connaissait pas, qui ne l'avaient jamais rencontré, qui le haïssaient maintenant pour des mots qu'il n'avait jamais prononcés.
+Il s'assit sur le lit. Le matelas était trop mou. Il sortit son téléphone, chercha la vidéo modifiée. Il la visionna en entier. Son visage. Sa voix. Ses mots, tordus. Il parcourut les commentaires. La colère montait, vague après vague. Des gens qu'il ne connaissait pas, qui ne l'avaient jamais rencontré, qui le haïssaient maintenant pour des mots qu'il n'avait jamais prononcés.
 
 Il essaya de poster une nouvelle fois. Un fil, long, détaillé, avec des captures d'écran du discours original. Il mit dix minutes à l'écrire. Il le relut deux fois. Il publia. Rien. Un like. Deux likes. Puis plus rien. Il rafraîchit. La publication était toujours là, mais les algorithmes ne la montraient pas. Elle existait sans exister. Comme un cri dans une pièce vide.
 
@@ -179,7 +179,7 @@ Il posa le téléphone sur la table de nuit. La chambre était silencieuse. Le r
 Gabriel éteignit la lumière. L'ombre ne disparut pas. Elle resta là, sur le plâtre blanc, plus nette que dans le jour. Le néon traversait le tissu, dessinait les contours du visage, des épaules, du logo VIVRE qui pulsait doucement: une respiration artificielle, régulière, infinie. Il resta allongé dans le noir à regarder l'ombre. La femme du marché. Ses lèvres qui bougeaient avant les siennes. Les mots qu'il n'avait pas dits. Le score. Soixante-douze.
 *Pas mal pour un mardi.*
 
-Quelque chose clochait. Il ne savait pas quoi. Mais ça clochait. Le plafond était fissuré. Une longue craquelure partait du coin de la fenêtre et serpentait jusqu'au milieu de la pièce, comme une carte de rivière sur un territoire inconnu.
+Quelque chose clochait. Il n'aurait su dire quoi. Mais ça clochait. Le plafond était fissuré. Une longue craquelure partait du coin de la fenêtre et serpentait jusqu'au milieu de la pièce, comme une carte de rivière sur un territoire inconnu.
 
 Il la suivit des yeux jusqu'à ce que ses paupières deviennent lourdes. L'ombre d'Élisabeth Vernet souriait toujours. Il ferma les yeux. Le discours recommença dans sa tête, les mots en boucle, trente et une fois, trente-deux fois, jusqu'à ce qu'il ne sache plus s'il les avait vraiment dits ou s'ils avaient toujours été là, écrits par quelqu'un d'autre, attendant qu'il les prononce.
 *La France a besoin de respirer.*
@@ -188,7 +188,7 @@ Il ouvrit les yeux.
 
 L'ombre avait bougé.
 
-Un frisson lui parcourut l'échine. La chair de poule. Il savait que c'était impossible. Il savait que le panneau était fixe, que le rideau ne bougeait pas. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: était plus grande qu'avant. Plus proche.
+Un frisson lui parcourut l'échine. La chair de poule. Il savait que c'était impossible, que le panneau était fixe, que le rideau ne bougeait pas. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: était plus grande qu'avant. Plus proche.
 
 Non. Impossible. Le panneau était fixe. Le rideau était immobile. Mais l'ombre: l'ombre de ses yeux, l'ombre de sa bouche: semblait différente. Plus grande. Plus proche.
 
@@ -196,13 +196,13 @@ Il se leva, écarta le rideau d'un geste sec. Le panneau était normal. Élisabe
 
 Il laissa retomber le rideau. L'ombre revint.
 
-Il resta debout devant la fenêtre à la regarder. Le néon bourdonnait. Le radiateur cliquetait. Quelque part dans l'hôtel, une porte claquait, des voix étouffées, le rire de quelqu'un qui ne savait pas encore que demain serait pareil.
+Il resta debout devant la fenêtre à la regarder. Le néon bourdonnait. Le radiateur cliquetait. Quelque part dans l'hôtel, une porte claquait, des voix étouffées, le rire de quelqu'un qui ignorait encore que demain serait pareil.
 
 Il retourna s'asseoir sur le lit. Le téléphone vibra. Un message de Marianne.
 *Demain, 7h. Réunion stratégique. Lucien veut parler de la vidéo.*
 
-Il ne répondit pas. Il regarda l'ombre jusqu'à ce que ses yeux le brûlent. Puis il regarda le plafond. La fissure. La rivière.
+Il ne répondit pas. Il fixa l'ombre jusqu'à ce que ses yeux le brûlent. Puis il leva les yeux vers le plafond. La fissure. La rivière.
 *Soixante-douze.*
 *Pas mal.*
 
-Il n'arrivait pas à dormir. Le sommeil ne venait pas. Il restait là, les yeux ouverts dans le noir, à écouter le bourdonnement du néon et à sentir le poids de la nuit qui n'en finissait pas. Dehors, le panneau veillait. Et quelque part dans les serveurs de VIVRE, son visage, sa voix, ses mots tournaient en boucle, analysés, catalogués, prêts à être utilisés. Il ne le savait pas encore. Mais il allait apprendre.
+Il n'arrivait pas à dormir. Le sommeil ne venait pas. Il restait là, les yeux ouverts dans le noir, à écouter le bourdonnement du néon et à subir le poids de la nuit qui n'en finissait pas. Dehors, le panneau veillait. Et quelque part dans les serveurs de VIVRE, son visage, sa voix, ses mots tournaient en boucle, analysés, catalogués, prêts à être utilisés. Il l'ignorait encore. Mais il allait apprendre.
