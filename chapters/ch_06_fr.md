@@ -3,7 +3,7 @@
 
 Les trois premiers jours, Gabriel ne fit rien.
 
-Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait assis à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
+Il dormit dans le lit de son grand-père, sous une couverture qui sentait la naphtaline et la poussière. Il se leva tard, quand le soleil filtrait déjà à travers les volets mal fermés. Il faisait du café dans une vieille cafetière italienne, le buvait installé à la table de la cuisine, les coudes sur le bois éraflé, à observer les mouches tourner autour de la corbeille à pain.
 
 Le premier jour, il marcha vers le nord, dans les collines. Le sentier montait à travers les châtaigniers, les feuilles mortes craquant sous ses semelles. Il s'arrêta au sommet d'une crête, contempla la vallée en contrebas. Les toits de tuiles roses, les champs en friche, une route vide qui serpentait jusqu'à l'horizon. Le vent sentait le thym et la pierre chaude.
 
@@ -15,7 +15,7 @@ Le deuxième jour, il lut.
 
 Il avait trouvé le livre sur l'étagère du salon, entre un guide des champignons et un vieux numéro de *Science & Vie*. *Homage to Catalonia*, de George Orwell. L'édition était anglaise, la couverture cornée, les pages jaunies. Quelqu'un avait souligné des passages au crayon de papier : probablement son grand-père, qui lisait tout avec un crayon à la main, comme s'il préparait un examen.
 
-Gabriel s'assit dans le fauteuil près de la fenêtre. Il lut les premières pages, l'arrivée à Barcelone, les rues pleines de miliciens, l'enthousiasme des premiers jours. Il lut plus vite quand Orwell racontait les tranchées de Saragosse, le froid, la nourriture infecte, les rats. Il ralentit sur les passages soulignés : des phrases sur la nature des révolutions, sur la façon dont les causes justes se dévorent elles-mêmes.
+Gabriel se cala dans le fauteuil près de la fenêtre. Il lut les premières pages, l'arrivée à Barcelone, les rues pleines de miliciens, l'enthousiasme des premiers jours. Il lut plus vite quand Orwell racontait les tranchées de Saragosse, le froid, la nourriture infecte, les rats. Il ralentit sur les passages soulignés : des phrases sur la nature des révolutions, sur la façon dont les causes justes se dévorent elles-mêmes.
 
 > *"La guerre, ce n'est pas ce que vous croyez. Ce n'est pas le courage ou l'idéal. C'est la boue, la vermine, l'ennui, et la peur qui vous ronge le ventre."*
 
@@ -95,7 +95,7 @@ Gabriel ne répondit pas. Il prit le paquet de cigarettes, laissa le billet sur 
 
 Dehors, le soleil l'aveugla. Il resta immobile un instant, les bras le long du corps, à contempler la rue vide, les volets fermés, le chat qui traversait la chaussée sans se presser.
 
-Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, s'assit, referma.
+Il marcha jusqu'à la voiture. Ses jambes fonctionnaient. Ses mains aussi. Il ouvrit la portière, prit place, referma.
 
 L'habitacle sentait la poussière et la chaleur accumulée. Il posa le paquet de cigarettes sur le tableau de bord. Il observa ses mains.
 
@@ -159,7 +159,7 @@ Il scruta à travers le pare-brise. La rue était toujours vide. Le chat s'étai
 
 Il raccrocha.
 
-Il resta assis, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
+Il resta immobile, le téléphone à la main, à fixer l'écran qui s'éteignait. La batterie était presque vide. Il n'avait pas de chargeur.
 
 Il prit le paquet de cigarettes. L'ouvrit. En sortit une. La tint entre ses doigts. Il n'avait pas de briquet.
 
@@ -188,7 +188,7 @@ Gabriel le reposa sur le tableau de bord. Il attendit.
 
 Rien.
 
-Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'assit, parcourut les collines.
+Il ouvrit la portière, sortit de la voiture. La chaleur le frappa comme une vague. Il marcha jusqu'à un muret, s'installa, parcourut les collines.
 
 Il alluma la cigarette avec l'allume-cigare de la voiture. Toussa. La fumée était amère, chaude, désagréable. Il tira une deuxième fois, une troisième. Ses poumons protestaient. Il continua.
 
@@ -240,7 +240,7 @@ Il cligna des yeux.
 
 La pièce était petite. Une table en plastique blanc, quatre chaises pliantes, des lampes à batterie posées sur le sol. Les murs étaient nus, le sol en ciment. Au fond, un tableau blanc couvert de schémas, de flèches, de noms écrits au feutre noir.
 
-Quatre personnes étaient assises autour de la table.
+Quatre personnes étaient réunies autour de la table.
 
 Étienne. Il le reconnut tout de suite. Le vieil homme était avachi sur sa chaise, les mains croisées sur le ventre, l'air abattu. Il leva les yeux quand Gabriel entra, hocha la tête.
 
@@ -280,7 +280,7 @@ Gabriel dévisagea Étienne. Le vieil homme avait les yeux rouges, la peau grise
 
 — Qu'est-ce que c'est que tout ça ? demanda Gabriel.
 
-La jeune femme s'assit à côté de lui. Elle posa ses mains à plat sur la table.
+La jeune femme vint s'installer à côté de lui. Elle posa ses mains à plat sur la table.
 
 — Bienvenue dans l'Archipel, dit-elle. On n'a pas beaucoup de temps.
 
