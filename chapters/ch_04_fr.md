@@ -19,11 +19,11 @@ Dans la salle de bains, la veille, il avait parlé à voix basse avec son assist
 
 Il reposa le téléphone face contre la table.
 
-Il compta les fissures jusqu'à quarante-deux. Puis il se leva, enfila un jean, une veste, des chaussures sans lacets, et sortit.
+Il compta les fissures jusqu'à quarante-deux. Puis il se leva, enfila un jean, une veste, des chaussures sans lacets, quitta la chambre.
 
 ---
 
-La rue était vide. Les lampadaires jetaient des flaques de lumière orange sur le trottoir. Un chat traversa, s'arrêta, le regarda, continua. Gabriel marcha vers la place Bellecour. Ses pas résonnaient contre les façades closes. Il croisa un homme qui promenait un chien, le visage baissé vers son téléphone. L'homme ne leva pas les yeux.
+La rue était vide. Les lampadaires jetaient des flaques de lumière orange sur le trottoir. Un chat traversa, s'arrêta, le fixa, continua. Gabriel marcha vers la place Bellecour. Ses pas résonnaient contre les façades closes. Il croisa un homme qui promenait un chien, le visage baissé vers son téléphone. L'homme ne leva pas les yeux.
 
 Le tabac de la rue de la République était ouvert. C'était un de ces endroits qui ne ferment jamais, avec des vitrines sales et une odeur de café brûlé. La femme derrière le comptoir lisait un magazine à couverture rose. Elle leva la tête quand il entra.
 
@@ -31,17 +31,17 @@ Le tabac de la rue de la République était ouvert. C'était un de ces endroits 
 
 — Je veux un téléphone.
 
-Elle posa le magazine. : On en a. Combien vous voulez mettre ?
+Elle délaissa le magazine. : On en a. Combien vous voulez mettre ?
 
 — Le moins cher. Avec une carte prépayée. En liquide.
 
-Elle le regarda. Pas longuement. Juste assez pour que Gabriel sente le poids de ce regard : le calcul silencieux que font les gens quand ils voient un homme acheter un téléphone jetable à deux heures du matin. Elle sortit un boîtier en carton de sous le comptoir, le posa, tapa quelque chose sur la caisse.
+Elle leva les yeux vers lui. Pas longuement. Juste assez pour que Gabriel sente le poids de ce regard : le calcul silencieux que font les gens quand ils voient un homme acheter un téléphone jetable à deux heures du matin. Elle mit le boîtier en carton sur le comptoir et tapa quelque chose sur la caisse.
 
 — Soixante-dix euros.
 
-Il posa les billets. Elle poussa le boîtier vers lui. Il ne l'ouvrit pas. Il le glissa dans sa poche, sortit, remonta la rue.
+Il glissa les billets. Elle poussa le boîtier vers lui. Il ne l'ouvrit pas. Il le glissa dans sa poche, fila, remonta la rue.
 
-Dans l'entrée d'un immeuble, il ouvrit le carton, sortit le téléphone : un rectangle noir sans marque, sans fioritures : et l'alluma. L'écran s'illumina, afficha un logo générique, puis un écran d'accueil vide. Pas de notifications. Pas de messages. Rien.
+Dans l'entrée d'un immeuble, il déchira le carton, déballa le téléphone : un rectangle noir sans marque, sans fioritures : et l'alluma. L'écran s'illumina, afficha un logo générique, puis un écran d'accueil vide. Pas de notifications. Pas de messages. Rien.
 
 Il glissa sa carte SIM dans la fente, referma le téléphone, attendit.
 
@@ -53,27 +53,27 @@ Puis une vibration.
 
 *Un message.*
 
-Il l'ouvrit. Le texte était court, sans signature, sans emoji, sans rien qui puisse identifier son auteur.
+Il le déverrouilla. Le texte était court, sans signature, sans emoji, sans rien qui puisse identifier son auteur.
 
 *Vous êtes surveillé. Pas par des gens. Par la machine. Si vous voulez comprendre, venez seul. 23h. Brasserie du Nord, rue de la République.*
 
-Il resta immobile, le téléphone dans la main, à regarder les mots qui ne tournaient pas.
+Il resta immobile, le téléphone dans la main, à fixer les mots qui ne tournaient pas.
 
 *Comment ils ont su ?*
 
-Le numéro n'existait pas. Il venait de l'activer. Personne ne pouvait le connaître. Personne sauf : il ne savait pas. C'était ça, le problème. Il ne savait plus qui pouvait quoi. Il ne savait plus ce qui était possible.
+Le numéro n'existait pas. Il venait de l'activer. Personne ne pouvait le connaître. Personne sauf : il l'ignorait. C'était ça, le problème. Il ne distinguait plus qui pouvait quoi. Il ne discernait plus ce qui était possible.
 
 Il relut le message. La respiration courte. Le pouls qui montait sans qu'il puisse l'arrêter.
 
-Il regarda le numéro. Il composa. La tonalité lui répondit : un bip court, coupé, puis le message enregistré : *Le numéro que vous avez composé n'est pas attribué.*
+Il étudia le numéro. Il composa. La tonalité lui répondit : un bip court, coupé, puis le message enregistré : *Le numéro que vous avez composé n'est pas attribué.*
 
 Il éteignit le téléphone. Il le rangea dans sa poche.
 
-Il regarda l'heure. Vingt-deux heures quarante-sept.
+Il consulta l'heure. Vingt-deux heures quarante-sept.
 
 Le message disait *Brasserie du Nord, rue de la République.* Il pouvait ne pas y aller. Rien ne l'obligeait. Mais les questions tournaient dans sa tête, et la chambre d'hôtel était trop petite pour contenir toutes les réponses qu'il n'avait pas.
 
-Il enfila sa veste, glissa le nouveau téléphone dans sa poche, et sortit.
+Il enfila sa veste, glissa le nouveau téléphone dans sa poche, quitta la chambre.
 
 ---
 
@@ -85,7 +85,7 @@ La ruelle sentait l'urine et le carton mouillé. Une poubelle renversée bloquai
 
 Il poussa.
 
-La porte s'ouvrit.
+La porte pivota.
 
 L'intérieur était noir. Gabriel attendit que ses yeux s'habituent. Une lumière faible venait de la salle principale, filtrait sous une porte entrouverte. Il avança, les mains devant lui, heurtant une table, une chaise, quelque chose de métallique qui tomba avec un bruit sec.
 
@@ -109,7 +109,7 @@ Une ombre bougea dans le noir. Gabriel entendit le grincement d'une chaise qu'on
 
 — Donnez-le-moi.
 
-Gabriel hésita. Puis il sortit le téléphone, le tendit dans le noir. Des doigts rencontrèrent les siens : rugueux, calleux, chauds. L'homme prit le téléphone, le palpa, le posa sur la table entre eux.
+Gabriel hésita. Puis il dégaina le téléphone, le tendit dans le noir. Des doigts rencontrèrent les siens : rugueux, calleux, chauds. L'homme prit le téléphone, le palpa, le disposa sur la table entre eux.
 
 — Bien.
 
@@ -125,7 +125,7 @@ Il était vieux. Soixante ans, peut-être plus. Le visage creusé, des rides pro
 
 — Comment vous m'avez trouvé ?
 
-Étienne ne répondit pas tout de suite. Il regarda Gabriel, les yeux fixes, le visage immobile. Puis il dit : : On vous a trouvé parce que vous avez fait quelque chose que personne ne fait plus. Vous avez ouvert une porte qui était fermée. Et vous avez regardé à l'intérieur.
+Étienne ne répondit pas tout de suite. Il dévisagea Gabriel, les yeux fixes, le visage immobile. Puis il dit : : On vous a trouvé parce que vous avez fait quelque chose que personne ne fait plus. Vous avez ouvert une porte qui était fermée. Et vous avez regardé à l'intérieur.
 
 — Quelle porte ?
 
@@ -153,7 +153,7 @@ Il rit. Un bruit sec, sans joie.
 
 — Le Diléviathan.
 
-Étienne le regarda. Un long regard. Puis il hocha la tête.
+Étienne l'observa. Un long regard. Puis il hocha la tête.
 
 — Vous avez trouvé le nom.
 
@@ -165,7 +165,7 @@ Il se leva, fit quelques pas dans le noir. Gabriel l'entendait respirer, sentait
 
 — Personne n'a planifié ça, Gabriel. C'est ça, le plus effrayant. Il n'y a pas de salle secrète avec des méchants en costume. Il n'y a pas de réunion où on a décidé : *transformons la France en prison numérique.* Non. C'est arrivé petit à petit. L'État avait besoin de surveillance. Les entreprises avaient besoin de données. Ils se sont nourris l'un l'autre jusqu'à fusionner. Maintenant, il n'y a plus de différence entre se connecter à sa banque et voter. C'est le même réseau. La même surface de contrôle.
 
-Gabriel posa les mains sur ses genoux. Ses paumes étaient moites.
+Gabriel croisa les mains sur ses genoux. Ses paumes étaient moites.
 
 — Et moi ? Qu'est-ce que je fais dans tout ça ?
 
@@ -189,7 +189,7 @@ Gabriel ne répondit pas. Il pensa à la notification sur son téléphone. À la
 
 — Pourquoi je suis là, alors ?
 
-Étienne fouilla dans sa poche. Ses doigts en sortirent un petit objet noir, rectangulaire, de la taille d'une boîte d'allumettes. Il le posa sur la table entre eux. La lumière bleue glissa sur sa surface lisse, sans boutons, sans écran, sans prise.
+Étienne fouilla dans sa poche. Ses doigts en extirpèrent un petit objet noir, rectangulaire, de la taille d'une boîte d'allumettes. Il le disposa sur la table entre eux. La lumière bleue glissa sur sa surface lisse, sans boutons, sans écran, sans prise.
 
 — C'est un canal mort. Pas de connexion réseau. Pas de Bluetooth. Pas de radio. Rien. Si vous avez besoin de nous contacter, vous appuyez sur le bouton.
 
@@ -197,7 +197,7 @@ Gabriel ne répondit pas. Il pensa à la notification sur son téléphone. À la
 
 — Il est à l'intérieur. Il faut appuyer fort. Assez pour casser le boîtier.
 
-Gabriel prit l'objet. Il était lourd pour sa taille : plus lourd que le plastique, plus lourd que la batterie. Il y avait quelque chose de dense à l'intérieur, un secret scellé, un petit morceau de courage dans une boîte noire impossible à ouvrir.
+Gabriel prit l'objet. Il était lourd pour sa taille : plus lourd que le plastique, plus lourd que la batterie. Il y avait quelque chose de dense à l'intérieur, un secret scellé, un petit morceau de courage dans une boîte noire impossible à forcer.
 
 — Et après ?
 
@@ -213,7 +213,7 @@ Gabriel tourna l'objet dans ses mains. Il chercha une fente, une ouverture, une 
 
 — Qui, ils ?
 
-Étienne le regarda. Il ne répondit pas.
+Étienne le dévisagea. Il ne répondit pas.
 
 — Vous avez des questions, Gabriel. Des vraies. Mais vous n'êtes pas encore prêt à les poser. Quand vous le serez, vous appuierez.
 
@@ -235,7 +235,7 @@ Il éteignit la lampe. Le noir tomba d'un coup, absolu, sans nuance.
 
 — Partez.
 
-Gabriel avança dans le noir, les mains tendues, heurtant une table, une chaise, le cadre de la porte. Il trouva la ruelle. L'air froid lui frappa le visage. Il marcha vite, sans regarder derrière lui.
+Gabriel avança dans le noir, les mains tendues, heurtant une table, une chaise, le cadre de la porte. Il trouva la ruelle. L'air froid lui frappa le visage. Il marcha vite, sans se retourner.
 
 ---
 
@@ -253,19 +253,19 @@ Le lampadaire suivant vacilla aussi.
 
 Puis le suivant.
 
-Il s'arrêta au milieu de la rue, tourna sur lui-même, regarda la file de lampadaires qui s'étendait derrière lui. Ils brillaient tous normalement. Orange. Stable. Immobiles.
+Il s'arrêta au milieu de la rue, tourna sur lui-même, parcourut la file de lampadaires qui s'étendait derrière lui. Ils brillaient tous normalement. Orange. Stable. Immobiles.
 
 Devant lui, un lampadaire clignota. S'éteignit. Se ralluma.
 
-Il ne savait pas si c'était une coïncidence.
+Il n'aurait su dire si c'était une coïncidence.
 
-Il ne savait plus rien.
+Il avait perdu toute certitude.
 
 Il reprit sa marche, plus vite, les épaules serrées, le regard fixé droit devant lui.
 
 ---
 
-Dans sa chambre d'hôtel, il posa le boîtier noir sur la table de nuit, à côté du téléphone éteint. Il s'assit sur le bord du lit. Les fissures du plafond étaient toujours là. Il les compta. Vingt-trois. Vingt-quatre. Vingt-cinq.
+Dans sa chambre d'hôtel, il installa le boîtier noir sur la table de nuit, à côté du téléphone éteint. Il s'assit sur le bord du lit. Les fissures du plafond étaient toujours là. Il les compta. Vingt-trois. Vingt-quatre. Vingt-cinq.
 
 Il arrêta.
 
@@ -275,9 +275,9 @@ Il ne l'activa pas.
 
 Pas encore.
 
-Il le reposa. Il s'allongea. Il regarda le plafond.
+Il le replaça. Il s'allongea. Il fixa le plafond.
 
-Les fissures formaient une carte. Une carte qu'il ne savait pas lire. Une carte qui montrait des chemins qu'il n'avait pas empruntés, des directions qu'il n'avait pas vues.
+Les fissures formaient une carte. Une carte qu'il ne déchiffrait pas. Une carte qui montrait des chemins qu'il n'avait pas empruntés, des directions qu'il n'avait pas vues.
 
 Il ferma les yeux. Le sommeil ne venait pas : mais ce n'était pas l'insomnie habituelle. C'était autre chose. Une vigilance nouvelle. Comme si, pour la première fois, il écoutait vraiment.
 
