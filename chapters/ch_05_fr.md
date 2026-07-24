@@ -7,7 +7,7 @@ Le studio était trop froid. La climatisation soufflait par les bouches d'aérat
 
 — Vous brillez, dit-elle. Restez tranquille.
 
-Il resta tranquille. La maquilleuse recula, examina son travail, hocha la tête. Elle avait les ongles vernis de rouge, un rouge sombre qui ressemblait à du sang séché. Elle disparut dans l'ombre derrière les projecteurs.
+Sans bouger, il laissa la maquilleuse faire son travail. Elle recula, examina, hocha la tête. Elle avait les ongles vernis de rouge, un rouge sombre qui ressemblait à du sang séché. Elle disparut dans l'ombre derrière les projecteurs.
 
 Le plateau était nu. Une table blanche, deux chaises, un écran géant qui montrait le logo de *Le Débat* : une flèche rouge qui traversait un cercle bleu. Une flèche qui ne pointait nulle part. Un cercle qui ne contenait rien.
 
@@ -29,7 +29,7 @@ Le présentateur s'assit entre eux, sur une chaise qui n'était pas là une minu
 
 Les questions tombèrent comme des pierres. La sécurité sociale. Les retraites. L'immigration. Gabriel répondait. Il avait préparé les chiffres, les arguments, les petites phrases qui feraient les gros titres. Il les livrait comme on livre des colis : précisément, mécaniquement, sans passion.
 
-Vernet répondait aussi. Ses réponses étaient plus fluides, plus naturelles. Elle regardait la caméra comme si elle parlait à une seule personne, dans un salon, un soir d'hiver. Elle ne regardait jamais Gabriel.
+Vernet répondait aussi. Ses réponses étaient plus fluides, plus naturelles. Elle fixait la caméra comme si elle parlait à une seule personne, dans un salon, un soir d'hiver. Ses yeux ne croisaient jamais ceux de Gabriel.
 
 Il comprit pourquoi.
 
@@ -69,7 +69,7 @@ Gabriel sentit ses mâchoires se serrer. Il ouvrit la bouche pour répondre, pou
 
 Gabriel écoutait. Il voyait le bandeau sous le visage d'Élisabeth Vernet : « Vernet : « Des choix difficiles » : une dirigeante qui assume ses responsabilités. »
 
-Il regarda ses mains. Elles étaient posées sur la table, les doigts écartés, les jointures blanches. Il les ouvrit. Laissa le sang revenir.
+Ses mains, sur la table, attirèrent son attention. Doigts écartés, jointures blêmes, elles semblaient ne pas lui appartenir. Il les ouvrit. Laissa le sang revenir.
 
 L'émission continua.
 
@@ -85,15 +85,15 @@ Quand l'émission se termina, le présentateur serra la main de Gabriel : une ma
 
 — Excellent débat, dit-il. Merci à tous nos invités.
 
-L'écran s'éteignit. Le logo de *Le Débat* réapparut. La flèche rouge tournait dans le cercle bleu, tournait, tournait, sans jamais sortir.
+L'écran s'éteignit. Le logo de *Le Débat* réapparut. La flèche rouge tournait dans le cercle bleu, tournait, tournait, sans jamais s'arrêter.
 
-Gabriel resta assis.
+Gabriel ne bougea pas de sa chaise.
 
 La maquilleuse revint, lui essuya le front avec une lingette, disparut. Le présentateur parlait dans son oreillette, riait de quelque chose que quelqu'un disait à l'autre bout de la ligne. Les lumières s'éteignirent une par une.
 
 Son téléphone vibra dans sa poche.
 
-Il le sortit. L'écran affichait une notification push : « Moreau FOND sur le plateau. Regardez la vidéo. »
+Il l'attrapa. L'écran affichait une notification push : « Moreau FOND sur le plateau. Regardez la vidéo. »
 
 Il appuya.
 
@@ -127,11 +127,11 @@ Dehors, il pleuvait.
 
 La voiture roulait vers le sud. Gabriel était assis à l'arrière, la vitre ouverte, l'air humide lui frappant le visage. Le chauffeur écoutait la radio : une station de jazz, une trompette qui montait et descendait comme une respiration.
 
-Gabriel regardait défiler les panneaux autoroutiers. Les noms des villes. Les distances. Le nombre de kilomètres qui le séparaient de quelque chose qu'il ne savait pas nommer.
+Gabriel laissait son regard glisser sur les panneaux autoroutiers. Les noms des villes défilaient. Les distances. Le nombre de kilomètres qui le séparaient de quelque chose qu'il n'aurait su nommer.
 
-Il avait pris la décision sans y penser. À la sortie du studio, il était monté à l'arrière du taxi et avait donné une adresse : « Le hameau de Sartre, à Antraigues-sur-Volane. Dans l'Ardèche. » Le chauffeur avait haussé les sourcils : « Cinq cent quatre-vingts bornes, monsieur. » Gabriel avait sorti sa carte. Le chauffeur avait tapé l'adresse dans le GPS — la route nationale, la D104, les virages de la vallée de la Volane — et la voiture était partie.
+Il avait pris la décision sans y penser. À la sortie du studio, il était monté à l'arrière du taxi et avait donné une adresse : « Le hameau de Sartre, à Antraigues-sur-Volane. Dans l'Ardèche. » Le chauffeur avait haussé les sourcils : « Cinq cent quatre-vingts bornes, monsieur. » Gabriel avait tendu sa carte. Le chauffeur avait tapé l'adresse dans le GPS — la route nationale, la D104, les virages de la vallée de la Volane — et la voiture était partie.
 
-Son portable sonnait dans sa poche. Marianne. Il regarda l'écran, vit son nom, rangea le téléphone. Elle sonnait dix-sept fois. Il ne répondit pas.
+Son portable sonnait dans sa poche. Marianne. Un coup d'œil à l'écran, le nom de Marianne, et il rangea le téléphone. Elle sonnait dix-sept fois. Il ne répondit pas.
 
 La pluie cessa vers Valence. Le ciel s'éclaircit, devint gris pâle, puis gris foncé, puis noir. La nuit tomba comme un rideau.
 
@@ -145,11 +145,11 @@ Le chauffeur se gara devant une maison en pierre, au bout d'un chemin de terre. 
 
 Il descendit. La voiture fit demi-tour, les pneus crissant sur les cailloux, et disparut dans la nuit.
 
-Gabriel resta seul.
+La pièce se vida autour de lui.
 
 La maison était sombre. Les volets étaient fermés. Le toit de tuiles rouges luisait sous la lune. Une vigne grimpait le long du mur, ses feuilles mortes accrochées aux branches comme des doigts squelettiques.
 
-Il sortit la clé de sa poche. Une clé en fer, lourde et ancienne, la même que son grand-père utilisait cinquante ans plus tôt. Il l'introduisit dans la serrure. Le mécanisme résista, grinça, puis céda.
+Il extirpa la clé de sa poche. Une clé en fer, lourde et ancienne, la même que son grand-père utilisait cinquante ans plus tôt. Il l'introduisit dans la serrure. Le mécanisme résista, grinça, puis céda.
 
 La porte s'ouvrit.
 
@@ -189,13 +189,13 @@ Il pensa aux bandeaux qui écrivaient des mensonges, aux vidéos qui mentaient e
 
 Il pensa au boîtier noir.
 
-Il ne l'avait pas pris. Il était resté dans sa chambre d'hôtel, sur la table de nuit, à côté du téléphone éteint. Il ne savait pas si c'était une décision ou une lâcheté.
+Il ne l'avait pas pris. Il ne l'avait pas pris avec lui. L'objet était demeuré dans sa chambre d'hôtel, sur la table de nuit, à côté du téléphone éteint. Il n'aurait su dire si c'était une décision ou une lâcheté.
 
-Il ne savait plus faire la différence.
+Il ne parvenait plus à faire la différence.
 
 La nuit passa.
 
-Il resta assis dans le noir, les mains posées à plat sur la table, le dos droit, les yeux ouverts. Il ne dormit pas. Il ne pleura pas. Il resta là, immobile, à écouter le vent, à regarder la photographie de son grand-père qui souriait devant une machine qui disait la vérité.
+Il s'enfonça dans le noir, assis, immobile, les mains à plat sur la table, le dos droit, les yeux ouverts. Il ne dormit pas. Il ne pleura pas. Il ne bougea pas. Il écoutait le vent, les yeux fixés sur la photographie de son grand-père qui souriait devant une machine qui disait la vérité.
 
 Au matin, la lumière grise filtra par les fentes des volets. La poussière dansa dans les rayons. Gabriel se leva. Ses articulations craquèrent. Il avait froid.
 
@@ -203,7 +203,7 @@ Il alla dans la cuisine. Le robinet cracha de l'eau rouille, puis claire. Il but
 
 Il retourna dans la salle principale. S'arrêta devant la photographie.
 
-Son grand-père le regardait.
+Le regard de son grand-père, figé sur la photo, le traversait.
 
 Les yeux clairs, la barbe grise, les mains sur la presse comme on touche un ami.
 
@@ -211,7 +211,7 @@ Les yeux clairs, la barbe grise, les mains sur la presse comme on touche un ami.
 
 Le silence répondit.
 
-Il resta là, debout, les bras le long du corps, à regarder le visage d'un mort qui savait des choses que lui ne savait pas.
+Il se tenait là, debout, les bras ballants,, à détailler le visage d'un mort qui en avait vu plus que lui.
 
 Dehors, le vent se leva. Les volets battirent. La maison gémit.
 
@@ -225,7 +225,7 @@ Il était seul.
 
 Il était toujours seul.
 
-Il s'assit par terre, le dos contre le mur, les genoux remontés contre la poitrine, et il regarda la lumière bouger sur le plancher, les ombres raccourcir, le jour se lever sur un monde qu'il ne reconnaissait plus.
+Il s'assit par terre, le dos contre le mur, les genoux remontés contre la poitrine, et il suivit la lumière sur le plancher, les ombres raccourcir, le jour se lever sur un monde qu'il ne reconnaissait plus.
 
 La photographie, au-dessus de lui, continuait de sourire.
 
