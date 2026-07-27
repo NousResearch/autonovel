@@ -9,13 +9,13 @@ Elle le fit entrer dans l'appartement sans rien dire. Elle ferma le verrou. Elle
 
 Il dormit.
 
-Quatorze heures. Peut-être seize. Le sommeil venait par vagues, lourd et sans rêves, et quand il se réveillait, il ne savait pas où il était. Le plafond était bas. Les murs étaient jaunes. Il y avait une odeur de lavande et de café.
+Quatorze heures. Peut-être seize. Le sommeil venait par vagues, lourd et sans rêves, et quand il se réveillait, il n'avait aucune idée où il était. Le plafond était bas. Les murs étaient jaunes. Il y avait une odeur de lavande et de café.
 
 Il se rendormait.
 
 Sa mère le laissait faire.
 
-Le deuxième jour, elle lui apporta un bol de soupe. Elle le posa sur la table de nuit. Elle s'assit sur le bord du lit et regarda son fils manger, et ses mains étaient croisées sur ses genoux, et elle ne disait rien.
+Le deuxième jour, elle lui apporta un bol de soupe. Elle le posa sur la table de nuit. Elle s'assit sur le bord du lit et observa son fils manger, et ses mains étaient croisées sur ses genoux, et elle ne disait rien.
 
 — Maman, dit Gabriel entre deux cuillerées.
 
@@ -25,11 +25,11 @@ Il mangea.
 
 Le bol était en céramique bleue. Il y avait une fissure sur le bord, fine comme un cheveu. Il passa son doigt dessus. La soupe était chaude. Elle sentait le poireau et la pomme de terre.
 
-Il ne savait pas quand il avait mangé pour la dernière fois.
+Il n'aurait su dire quand il avait mangé pour la dernière fois.
 
-Il ne savait pas quand il avait dormi dans un vrai lit.
+Il ignorait quand il avait dormi dans un vrai lit.
 
-Il ne savait pas quand quelqu'un l'avait regardé comme ça : comme s'il était simplement un fils, pas un symbole, pas une arme, pas un nom sur une liste.
+Il n'avait aucun souvenir que quelqu'un l'avait regardé comme ça : comme s'il était simplement un fils, pas un symbole, pas une arme, pas un nom sur une liste.
 
 — Je n'en peux plus, dit-il.
 
@@ -61,21 +61,21 @@ Il resta allongé.
 
 Les bruits de l'appartement lui parvenaient par à-coups. Le robinet qui coulait dans la cuisine. Les pas de sa mère sur le carrelage. La télévision qu'elle allumait à voix basse : des informations, des voix étouffées, des mots qu'il ne voulait pas entendre.
 
-Il regarda le plafond.
+Il fixa le plafond.
 
-Il pensa à Amélie.
+Amélie lui revint.
 
-Il pensa au bus. À la gare. Au téléphone.
+Il revit le bus. La gare. Au téléphone.
 
 Il pensa à la jeune femme à la station, au ticket qu'elle lui avait donné, à la manière dont elle l'avait regardé sans le voir vraiment : comme si elle savait qu'il valait mieux ne pas regarder.
 
-Il pensa à l'Archipel.
+Il songea à l'Archipel.
 
-Il ne savait pas si l'Archipel existait encore.
+Il ignorait si l'Archipel existait encore.
 
-Il ne savait pas si Amélie était vivante.
+Il n'était pas sûr qu'Amélie était vivante.
 
-Il ne savait pas si ce qu'il avait fait : les graines, les fragments, les impressions : avait servi à quelque chose.
+Il doutait que ce qu'il avait fait : les graines, les fragments, les impressions : avait servi à quelque chose.
 
 Il ferma les yeux.
 
@@ -85,11 +85,11 @@ Il dormit.
 
 Le troisième jour, il se réveilla avec le soleil dans les yeux.
 
-La lumière passait entre les rideaux, une lame jaune qui coupait la pièce en deux. Il cligna des yeux. Il regarda ses mains. Elles ne tremblaient plus.
+La lumière passait entre les rideaux, une lame jaune qui coupait la pièce en deux. Il cligna des yeux. Il contempla ses mains. Elles ne tremblaient plus.
 
 Il se leva.
 
-Il alla dans la salle de bain. Il se regarda dans le miroir.
+Il alla dans la salle de bain. Il s'observa dans le miroir.
 
 L'homme qui le regardait avait les yeux cernés, les joues creuses, une barbe de trois jours. Il ressemblait à son père. Il ressemblait à personne.
 
@@ -119,7 +119,7 @@ Elle lui tendit une tasse. Il la prit. Le café était chaud, amer. Il but.
 
 — Bientôt.
 
-Elle le regarda. Ses yeux étaient gris, comme les siens. Elle avait les mêmes cernes.
+Elle le dévisagea. Ses yeux étaient gris, comme les siens. Elle avait les mêmes cernes.
 
 — Tu sais où tu vas ?
 
@@ -139,7 +139,7 @@ Elle ne répondit pas tout de suite. Elle prit une tartine. Elle la beurra. Elle
 
 — Tu as essayé de faire quelque chose de bien. C'est déjà plus que la plupart des gens.
 
-Il regarda ses mains. Les siennes. Celles de sa mère. Les mêmes doigts. Les mêmes articulations.
+Il examina ses mains. Les siennes. Celles de sa mère. Les mêmes doigts. Les mêmes articulations.
 
 — Je ne sais pas si ce que j'ai fait était bien, dit-il. Je ne sais pas si ce que j'ai fait était mal. Je sais seulement que j'ai fait quelque chose. Et que ça n'a pas suffi.
 
@@ -159,7 +159,7 @@ La sonnette retentit à dix heures.
 
 Gabriel se figea.
 
-Sa mère le regarda. Elle posa sa tasse. Elle se leva. Elle marcha vers la porte sans se presser.
+Sa mère le fixa. Elle déposa sa tasse. Elle se leva. Elle marcha vers la porte sans se presser.
 
 — Qui est-ce ? demanda-t-elle.
 
@@ -179,7 +179,7 @@ Elle avait le même manteau que la dernière fois, mais il était sale, taché. 
 
 — Salut, dit-elle. Je suis désolée pour l'intrusion.
 
-Gabriel la regarda.
+Gabriel la vit.
 
 — Comment tu m'as trouvé ?
 
@@ -191,7 +191,7 @@ Elle entra sans attendre d'y être invitée.
 
 Sa mère referma la porte.
 
-Elle regarda Zara. Elle regarda Gabriel. Elle ne dit rien.
+Elle observa Zara. Elle fixa Gabriel. Elle ne dit rien.
 
 — Assieds-toi, dit Gabriel.
 
@@ -233,9 +233,9 @@ Elle s'arrêta.
 
 Le silence tomba.
 
-Gabriel regarda ses mains.
+Gabriel baissa les yeux vers ses mains.
 
-Il pensa à Solène. À ses yeux noirs. À sa manière de parler vite, comme si les mots lui brûlaient la bouche. À la dernière fois qu'il l'avait vue : dans le bus, avant le piège, avant tout.
+Il revit Solène. Ses yeux noirs. À sa manière de parler vite, comme si les mots lui brûlaient la bouche. À la dernière fois qu'il l'avait vue : dans le bus, avant le piège, avant tout.
 
 — Comment ? demanda-t-il.
 
@@ -251,7 +251,7 @@ Zara but une gorgée de café.
 
 — Elle s'est battue, dit Gabriel.
 
-Zara le regarda.
+Zara le scruta.
 
 — Qu'est-ce que tu veux dire ?
 
@@ -293,7 +293,7 @@ Elle la posa sur la table.
 
 — C'est ça. Le virus.
 
-Gabriel regarda la clé.
+Gabriel contempla la clé.
 
 Elle était petite. Noire. Banale. On aurait dit n'importe quelle clé USB achetée dans une boutique de gare.
 
@@ -319,13 +319,13 @@ Zara parlait vite maintenant.
 
 — Si on déploie ce virus, tout le système s'effondre. Pas seulement en France. Partout. Les modèles sont partagés entre les pays. C'est un réseau. Si on frappe au cœur, tout le corps meurt.
 
-Gabriel regarda la clé.
+Gabriel fixa la clé.
 
 — Comment on le déploie ?
 
 Zara se tut.
 
-Elle regarda la mère de Gabriel. Elle regarda la table. Elle regarda ses mains.
+Elle observa la mère de Gabriel. Elle parcourut la table des yeux. Elle baissa les yeux vers ses mains.
 
 — Il faut être à l'intérieur.
 
@@ -339,7 +339,7 @@ Elle prit une inspiration.
 
 — Et ensuite ?
 
-Zara le regarda.
+Zara l'observa.
 
 — Ensuite, celui qui branche la clé ne sort pas.
 
@@ -349,9 +349,9 @@ Gabriel sentit le poids de la clé dans sa main.
 
 Il pensa à Solène.
 
-Il pensa à ce qu'elle avait construit. À ce qu'elle avait sacrifié. À ce qu'elle avait laissé derrière elle.
+Il mesura ce qu'elle avait construit, ce qu'elle avait sacrifié, ce qu'elle avait laissé derrière elle.
 
-Il pensa à la jeune femme à la station de bus. Au ticket qu'elle lui avait donné. À la manière dont elle l'avait regardé : comme si elle savait.
+La jeune femme de la gare lui revint. Au ticket qu'elle lui avait donné. À la manière dont elle l'avait regardé : comme si elle savait.
 
 Il pensa à sa mère, assise en face de lui, les mains croisées sur la table.
 
@@ -371,13 +371,13 @@ Zara secoua la tête.
 
 — Oui.
 
-Gabriel regarda les mains de sa mère.
+Gabriel contempla les mains de sa mère.
 
-Il pensa à l'imprimerie.
+L'imprimerie lui revint.
 
 Au bruit des presses. À l'odeur de l'encre. À la première feuille qui sortait, encore humide, avec ses mots imprimés dessus.
 
-Il pensa à ce que son père avait construit.
+Il songea à ce que son père avait construit.
 
 À ce qu'il avait détruit.
 
@@ -385,7 +385,7 @@ Il pensa à ce que son père avait construit.
 
 — Je le ferai, dit-il.
 
-Zara le regarda.
+Zara le dévisagea.
 
 — Gabriel.
 
@@ -499,7 +499,7 @@ Il ne se retourna pas.
 
 Gabriel hocha la tête.
 
-Il regarda le ciel.
+Il leva les yeux vers le ciel.
 
 Il était bleu.
 
@@ -507,9 +507,9 @@ Il y avait des nuages, tout en haut, fins comme des fils.
 
 Il pensa à Solène.
 
-Il pensa à la clé USB.
+La clé lui brûla la paume.
 
-Il pensa à ce qui l'attendait.
+Il imagina ce qui l'attendait.
 
 — Zara, dit-il.
 
@@ -517,7 +517,7 @@ Il pensa à ce qui l'attendait.
 
 — Pourquoi tu fais ça ?
 
-Elle le regarda.
+Elle le dévisagea.
 
 — Parce que quelqu'un doit le faire.
 
@@ -545,9 +545,9 @@ Les gens marchaient.
 
 Les gens attendaient.
 
-Il regarda les visages autour de lui.
+Il scruta les visages autour de lui.
 
-Il ne savait pas lesquels étaient surveillés. Lesquels étaient libres. Lesquels étaient déjà condamnés par une prédiction qu'ils ne connaissaient pas.
+Il ignorait lesquels étaient surveillés. Lesquels étaient libres. Lesquels étaient déjà condamnés par une prédiction qu'ils ne connaissaient pas.
 
 Il prit le ticket que Zara lui tendit.
 
@@ -561,17 +561,17 @@ Des champs. Des arbres. Des maisons.
 
 Des vies.
 
-Il pensa à sa mère, debout sur le seuil de la porte.
+Il revit sa mère, debout sur le seuil de la porte.
 
-Il pensa à ses mains.
+Il se souvint de ses mains.
 
-Il pensa à ce qu'il allait faire.
+Il sut ce qu'il allait faire.
 
-Il ne savait pas s'il aurait peur.
+Il n'était pas sûr d'avoir peur.
 
-Il ne savait pas s'il aurait le temps d'avoir peur.
+Il doutait d'avoir le temps d'avoir peur.
 
-Mais il savait une chose.
+Mais une chose était certaine.
 
 Il allait essayer.
 
