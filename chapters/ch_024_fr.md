@@ -5,7 +5,7 @@ La première semaine passa comme une respiration.
 
 Gabriel avait cessé de compter les jours. Il avait cessé de regarder l'écran. Il avait cessé d'attendre quelque chose : un procès, un transfert, une libération. Il s'était installé dans la cellule comme on s'installe dans une chambre d'hôpital. Le corps accepte l'espace qu'on lui donne.
 
-Les gardiens ne parlaient pas. Ils glissaient les plateaux par la fente. Ils vérifiaient le judas. Ils faisaient leur ronde comme des poissons dans un aquarium. Parfois, l'un d'eux s'attardait une seconde de plus devant la porte. Gabriel sentait le regard à travers le métal. Il ne savait pas si c'était de la curiosité ou de la haine.
+Les gardiens ne parlaient pas. Ils glissaient les plateaux par la fente. Ils vérifiaient le judas. Ils faisaient leur ronde comme des poissons dans un aquarium. Parfois, l'un d'eux s'attardait une seconde de plus devant la porte. Il devinait le regard à travers le métal. Il ne savait pas si c'était de la curiosité ou de la haine.
 
 L'écran montrait le retour à la normale.
 
@@ -81,7 +81,7 @@ Elle se pencha en avant. Sa voix baissa.
 
 — Mais vous avez planté les graines, Gabriel. Elles poussent déjà.
 
-Il regarda ses mains. Les jointures étaient blanches. Il ne s'était pas rendu compte qu'il serrait les poings.
+Il contempla ses mains. Les jointures étaient blanches. Il ne s'était pas rendu compte qu'il serrait les poings.
 
 — Qu'est-ce que vous voulez dire ?
 
@@ -91,7 +91,7 @@ Il regarda ses mains. Les jointures étaient blanches. Il ne s'était pas rendu 
 
 — Des réseaux. Des communautés. Des systèmes qui n'ont pas besoin de la machine.
 
-Elle sortit son téléphone. Elle le posa sur la table. L'écran était noir.
+Elle tira son téléphone. Elle le déposa sur la table. L'écran était noir.
 
 — Les gens ont découvert autre chose, cette semaine, dit-elle. Ils ont découvert qu'ils pouvaient parler sans être écoutés. Qu'ils pouvaient se rencontrer sans être tracés. Qu'ils pouvaient vivre sans l'application.
 
@@ -99,7 +99,7 @@ Elle sortit son téléphone. Elle le posa sur la table. L'écran était noir.
 
 — Oui. Mais ils savent, maintenant. Ils savent que c'est possible.
 
-Gabriel regarda le téléphone. Il pensa à Solène. Il pensa à la salle des serveurs. Il pensa au virus qui avait mis la machine à genoux.
+Gabriel regarda le téléphone. Solène lui revint. Il songea à la salle des serveurs. Il pensa au virus qui avait mis la machine à genoux.
 
 — Combien de temps ? demanda-t-il.
 
@@ -109,7 +109,7 @@ Gabriel regarda le téléphone. Il pensa à Solène. Il pensa à la salle des se
 
 — Assez pour que les graines prennent racine.
 
-Elle ouvrit son sac. Elle en sortit un objet, un carré de papier brun, épais, noué avec une ficelle. Elle le poussa vers lui.
+Elle défit son sac. Elle en extirpa un objet, un carré de papier brun, épais, noué avec une ficelle. Elle le poussa vers lui.
 
 — C'est pour vous.
 
@@ -127,7 +127,7 @@ Pas un carnet sophistiqué. Pas une reliure de cuir. Un cahier d'écolier. Pages
 
 — Il est vide.
 
-Elle le regarda. Ses yeux étaient gris, comme la mer un jour d'hiver.
+Elle le dévisagea. Ses yeux étaient gris, comme la mer un jour d'hiver.
 
 — Écrivez, dit-elle. Tout ce dont vous vous souvenez. Tout ce que vous avez appris. Laissez une trace.
 
@@ -173,7 +173,7 @@ Il écrivit le premier mot le soir même.
 
 Le nom sur la première page. Rien d'autre. Juste le nom.
 
-Il regarda les lettres. L'encre bleue. L'écriture penchée. La main qui tremblait un peu.
+Il contempla les lettres. L'encre bleue. L'écriture penchée. La main qui tremblait un peu.
 
 Il écrivit.
 
@@ -219,7 +219,7 @@ Il écrivit la liberté.
 
 ---
 
-Le gardien le regardait parfois. À travers le judas. Dans le couloir. Quand il apportait les plateaux.
+Le gardien l'observait parfois. À travers le judas. Dans le couloir. Quand il apportait les plateaux.
 
 — Vous écrivez tout le temps, dit-il un soir.
 
@@ -229,7 +229,7 @@ Le gardien le regardait parfois. À travers le judas. Dans le couloir. Quand il 
 
 — La vérité.
 
-Le gardien ne répondit pas. Il posa le plateau. Il sortit.
+Le gardien ne répondit pas. Il déposa le plateau. Il sortit.
 
 Mais il ne ferma pas le judas tout de suite. Il resta là, une seconde, à regarder Gabriel écrire.
 
@@ -273,11 +273,11 @@ Il relut.
 
 *Je m'appelle Gabriel Vernet. J'ai été candidat à l'élection présidentielle. J'ai perdu. J'ai gagné autre chose.*
 
-Il regarda les mots.
+Il relut les mots.
 
 Ils étaient vrais.
 
-Il referma le cahier. Il posa la main sur la couverture. Le carton était tiède.
+Il referma le cahier. Il laissa la main sur la couverture. Le carton était tiède.
 
 L'écran s'alluma.
 
@@ -291,7 +291,7 @@ Il resta immobile.
 
 *— Dans une allocution solennelle, le président a déclaré que la période de trouble était derrière nous.*
 
-Il regarda le cahier.
+Il leva les yeux vers le cahier.
 
 Il l'ouvrit.
 
@@ -317,11 +317,11 @@ Il écrivit que les gens n'oublieraient pas.
 
 ---
 
-Il posa le stylo.
+Il déposa le stylo.
 
 Le cahier était plein. Toutes les pages, toutes les lignes, tous les espaces.
 
-Il le prit dans ses mains. Il sentit le poids. Le poids des mots. Le poids des jours.
+Il le prit dans ses mains. Il pesa le poids. Le poids des mots. Le poids des jours.
 
 L'écran montrait les résultats de l'élection.
 
@@ -331,9 +331,9 @@ Soixante-deux pour cent des voix.
 
 Comme prévu.
 
-Gabriel ne regarda pas.
+Gabriel ne leva pas les yeux.
 
-Il tint le cahier contre sa poitrine. Il sentit les pages sous ses doigts. Il sentit l'encre séchée.
+Il tint le cahier contre sa poitrine. Il effleura les pages sous ses doigts. Il sentit l'encre séchée.
 
 — Je suis libre, dit-il à voix haute.
 
@@ -379,6 +379,6 @@ Il sourit.
 
 Il tint le cahier contre lui, comme on tient une bougie dans le vent, les doigts serrés, la flamme protégée.
 
-*Les graines poussent*, pensa-t-il.
+*Les graines poussent*, songea-t-il.
 
 Et ce fut la dernière pensée qu'il eut avant de s'endormir, le cahier sur la poitrine, la main dessus, les doigts encore tachés d'encre bleue.
