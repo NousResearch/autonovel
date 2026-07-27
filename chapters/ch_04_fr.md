@@ -1,4 +1,4 @@
-# Chapitre 4 : Le Diléviathan
+# Chapitre 4 : Le Boîtier Noir
 *Mai, J-45, un mois et demi avant l'élection*
 
 > **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026). Dans son essai, Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.

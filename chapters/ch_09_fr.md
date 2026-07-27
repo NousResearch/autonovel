@@ -1,4 +1,4 @@
-# Chapitre 9 : La fuite
+# Chapitre 9 : Le Départ
 *Juin, J-18, trois semaines avant l'élection*
 
 Les néons du QG de campagne bourdonnaient comme des insectes mourants.

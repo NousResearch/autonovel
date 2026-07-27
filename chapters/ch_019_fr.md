@@ -1,4 +1,4 @@
-# Chapitre 19 : Le Reliquat
+# Chapitre 19 : Le Virus
 *Juin, J-0, soir de l'élection*
 
 Les trois premiers jours, sa mère ne posa aucune question.

@@ -1,4 +1,4 @@
-# Chapitre 6 : Le Bouton
+# Chapitre 6 : Le Canal Mort
 *Mai, J-28, un mois avant l'élection*
 
 Les trois premiers jours, Gabriel ne fit rien.

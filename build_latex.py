@@ -45,19 +45,16 @@ def md_to_latex(body):
 # Build chapters_content.tex
 chapters = []
 acts = [
-    (range(1, 7), 'ACTE I : L\'ILLUSION', 'act1_illusion.png'),
-    (range(7, 13), 'ACTE II, 1RE PARTIE : LES FISSURES', 'cathedrale_verre.png'),
-    (range(13, 19), 'ACTE II, 2E PARTIE : L\'ÉCRASEMENT', 'dileviathan.png'),
-    (range(19, 25), 'ACTE III : LE CHOIX', 'bouton_noir.png'),
+    (range(1, 6), 'Partie I : Le Miroir'),
+    (range(6, 13), 'Partie II : L\'Archipel'),
+    (range(13, 20), 'Partie III : Les Graines'),
+    (range(20, 25), 'Partie IV : La Cathédrale'),
 ]
 
 with open(OUT_MD, 'w') as out:
-    for ch_range, act_name, act_illu in acts:
-        out.write(f'\n\\chapter*{{{act_name}}}\n')
-        illu_path = f'{COVERS_DIR}/{act_illu}'
-        if os.path.exists(illu_path):
-            out.write(f'\n\\begin{{center}}\n\\includegraphics[width=0.8\\textwidth]{{{illu_path}}}\n\\end{{center}}\n\n')
-        out.write('\\addcontentsline{toc}{chapter}{' + act_name + '}\n\n')
+    for ch_range, act_name in acts:
+        out.write(f'\\n\\chapter*{{{act_name}}}\\n')
+        out.write('\\addcontentsline{toc}{chapter}{' + act_name + '}\\n\\n')
         
         for ch_num in ch_range:
             fn = f'ch_{ch_num:03d}_fr.md' if ch_num >= 10 else f'ch_0{ch_num}_fr.md'
