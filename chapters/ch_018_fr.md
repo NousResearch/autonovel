@@ -17,7 +17,7 @@ Il leva la tête.
 
 Les immeubles autour de lui étaient noirs. Les fenêtres éteintes. Les stores baissés. Derrière ces murs, des gens dormaient. Des gens qui avaient des maisons. Des lits. Des familles. Des gens qui se réveilleraient demain matin et prendraient leur café et iraient travailler et ne sauraient jamais que lui, Gabriel, ancien candidat à la présidence de la République, se tenait là, sous les étoiles invisibles, sans rien.
 
-Il regarda ses mains.
+Il contempla ses mains.
 
 Elles tremblaient.
 
@@ -37,9 +37,9 @@ Il franchit les portes automatiques.
 
 La chaleur le frappa. Cette chaleur artificielle des lieux publics la nuit, sèche, recyclée, qui sent le désinfectant et la poussière. La gare était presque vide. Quelques silhouettes endormies sur les banquettes métalliques. Un homme en costume qui regardait son téléphone, l'écran bleu éclairant un visage aux traits tirés par une longue journée. Une femme avec un caddie, qui somnolait près des distributeurs de billets.
 
-Gabriel s'assit sur une chaise en plastique face au tableau des départs.
+Gabriel prit place sur une chaise en plastique face au tableau des départs.
 
-Il regarda les lignes défiler.
+Il fixa les lignes défiler.
 
 TGV Paris 06h12. TER Grenoble 05h45. Ouibus Marseille 04h30.
 
@@ -51,15 +51,15 @@ C'était tout.
 
 ---
 
-Un agent de nettoyage passa avec une machine qui bourdonnait. Le bruit était régulier, apaisant presque. Gabriel regarda l'homme pousser la machine le long du couloir, le balayeur derrière elle pour ramasser ce que la machine avait raté.
+Un agent de nettoyage passa avec une machine qui bourdonnait. Le bruit était régulier, apaisant presque. Gabriel observa l'homme pousser la machine le long du couloir, le balayeur derrière elle pour ramasser ce que la machine avait raté.
 
 L'homme avait une cinquantaine d'années. Il portait un gilet jaune fluorescent sur une veste bleue. Son visage portait les stigmates du travail de nuit, mais n'avait rien d'hostile. Il travaillait. Il faisait son travail. Il nettoyait la gare pour que demain matin les voyageurs trouvent un sol propre.
 
-Gabriel pensa à son grand-père.
+Son grand-père lui revint.
 
-Il pensa à l'imprimerie.
+Il revit l'imprimerie.
 
-Les rotatives qui tournaient toute la nuit. L'odeur de l'encre et du papier. Le bruit des machines qui remplissait l'air, qui vibrait dans les os. Son grand-père qui venait le chercher à l'école le mercredi, qui l'emmenait à l'atelier, qui lui montrait comment régler les marges, comment changer les rouleaux, comment sentir quand le papier allait se déchirer.
+Les rotatives qui tournaient toute la nuit. L'odeur de l'encre et du papier. Le bruit des machines qui remplissait l'air, qui vibrait dans les os. Son grand-père qui venait le chercher à l'école le mercredi, qui l'emmenait à l'atelier, qui lui montrait comment régler les marges, comment changer les rouleaux, comment sentir quand le papier était sur le point de se déchirer.
 
 « Tu vois, Gabriel, lui disait-il. Ce métier, il va disparaître. Tout va devenir numérique. Les journaux vont mourir. Les livres peut-être aussi. Mais ce qui compte, ce n'est pas le métier. Ce qui compte, c'est de laisser quelque chose derrière toi. »
 
@@ -87,7 +87,7 @@ Il avait perdu parce qu'il s'était battu pour la mauvaise chose.
 
 Il fallait se battre pour quelque chose qui n'avait pas besoin de lui pour survivre. Quelque chose qui continuerait après lui. Quelque chose qui pousserait même si le jardinier était mort.
 
-Il regarda le tableau des départs.
+Il consulta le tableau des départs.
 
 Les lignes continuaient à défiler.
 
@@ -103,13 +103,13 @@ Peut-être que le but était de planter quelque chose qui ferait le voyage sans 
 
 ---
 
-Une femme s'assit deux sièges plus loin.
+Une femme s'installa deux sièges plus loin.
 
 Gabriel ne l'avait pas vue arriver. Il leva les yeux. Elle était jeune, vingt ans peut-être, avec un sac à dos bleu posé sur ses genoux. Elle avait des cernes qui racontaient des nuits trop courtes, des tempes creuses, des mèches brunes échappées d'une queue-de-cheval trop serrée.
 
 Elle lisait un livre.
 
-Gabriel regarda la couverture.
+Gabriel examina la couverture.
 
 *Hommage à la Catalogne*. George Orwell.
 
@@ -119,7 +119,7 @@ Et qui continuait quand même.
 
 « C'est un bon livre. »
 
-La femme leva la tête. Elle avait des yeux qui avaient vu des choses, et qui n'en attendaient pas de bonnes de la part d'un inconnu.
+La femme releva la tête. Elle avait des yeux qui avaient vu des choses, et qui n'en attendaient pas de bonnes de la part d'un inconnu.
 
 « Vous l'avez lu ? »
 
@@ -133,11 +133,11 @@ Il n'avait pas d'explication à donner.
 
 « C'est un livre sur la défaite, dit-il. Mais aussi sur pourquoi on se bat quand même. »
 
-Elle le regarda. Un long moment. Puis elle sourit. Un sourire hésitant, comme une porte entrouverte, mais sincère.
+Elle le dévisagea. Un long moment. Puis elle sourit. Un sourire hésitant, comme une porte entrouverte, mais sincère.
 
 « C'est pour ça que je le lis. »
 
-Elle baissa les yeux vers son livre. Gabriel regarda ses doigts sur la page. Ses ongles étaient courts, rongés. Elle avait une petite cicatrice sur le pouce, une cicatrice blanche, ancienne.
+Elle baissa les yeux vers son livre. Gabriel fixa ses doigts sur la page. Ses ongles étaient courts, rongés. Elle avait une petite cicatrice sur le pouce, une cicatrice blanche, ancienne.
 
 Il ne dit rien.
 
@@ -145,7 +145,7 @@ Elle ne dit rien.
 
 Mais pour la première fois depuis des heures, Gabriel ne se sentit pas seul.
 
-Il n'était pas avec elle. Il ne la connaissait pas. Il ne saurait jamais son nom, ni ce qu'elle faisait dans cette gare, ni où elle allait.
+Il n'était pas avec elle. Il ne la connaissait pas. Il ne saurait jamais son nom, ni ce qu'elle faisait dans cette gare, ni où elle se rendait.
 
 Mais pendant un instant, ils étaient deux êtres humains, assis dans le même espace, ayant lu le même livre, partageant la même nuit.
 
@@ -157,7 +157,7 @@ Le temps passa.
 
 Gabriel ne dormit pas. Il resta éveillé, les yeux ouverts, à regarder le tableau des départs, les lumières fluorescentes, les rares voyageurs qui traversaient le hall. Il compta les passages. Six en deux heures. Un homme avec une valise. Une femme qui courait. Un couple qui se disputait à voix basse. Un adolescent qui écoutait de la musique, les écouteurs sur les oreilles, le regard vide.
 
-Il pensa à ce qu'il ferait si la police venait.
+Il se demanda ce qu'il ferait si la police venait.
 
 Il n'avait pas de plan.
 
@@ -165,13 +165,13 @@ Il n'avait pas de stratégie.
 
 Il avait juste ses mains vides et son nom, et son nom ne valait plus rien.
 
-Il pensa à sa mère.
+Sa mère lui vint à l'esprit.
 
-Il ne lui avait pas parlé depuis trois semaines. Depuis l'arrestation. Depuis son évasion. Il ne savait pas si elle savait. Si elle avait vu les informations. Si elle avait peur. Si elle pleurait.
+Il ne lui avait pas parlé depuis trois semaines. Depuis l'arrestation. Depuis son évasion. Il n'était pas sûr qu'elle soit au courant. Si elle avait vu les informations. Si elle avait peur. Si elle pleurait.
 
-Il pensa à son visage. Ses cheveux gris. Ses mains qui tremblaient un peu quand le sommeil la fuyait depuis trop longtemps. La façon dont elle lui disait « mon garçon » d'une voix qui contenait tout l'amour du monde et toute l'inquiétude aussi.
+Il imagina son visage. Ses cheveux gris. Ses mains qui tremblaient un peu quand le sommeil la fuyait depuis trop longtemps. La façon dont elle lui disait « mon garçon » d'une voix qui contenait tout l'amour du monde et toute l'inquiétude aussi.
 
-Il pensa à la dernière fois qu'il l'avait vue.
+Il se souvint de la dernière fois qu'il l'avait vue.
 
 C'était à la maison. Il était venu chercher des affaires. Elle l'avait regardé faire ses bagages, silencieuse, les bras croisés. Et puis elle avait dit :
 
@@ -201,7 +201,7 @@ La femme était partie.
 
 Son siège était vide.
 
-Gabriel regarda autour de lui. Il ne l'avait pas entendue se lever. Il ne savait pas depuis combien de temps elle était partie. Il regarda le sol près de sa chaise.
+Gabriel scruta les alentours. Il ne l'avait pas entendue se lever. Il n'avait aucune idée depuis combien de temps elle était partie. Il baissa les yeux vers le sol près de sa chaise.
 
 Rien.
 
@@ -229,13 +229,11 @@ D'abord, le ciel devint gris derrière les grandes baies vitrées. Puis les lumi
 
 Les premiers voyageurs commencèrent à arriver. Des hommes en costume. Des femmes avec des sacs. Des enfants qui traînaient les pieds. La gare s'éveillait.
 
-Gabriel se leva.
-
-Ses jambes étaient raides. Ses muscles lui faisaient mal. Il avait froid et faim et soif. Il avait besoin d'un café. Il avait besoin d'une douche. Il avait besoin d'un lit.
+Gabriel se redressa. Ses muscles lui faisaient mal. Il avait froid et faim et soif. Il avait besoin d'un café. Il avait besoin d'une douche. Il avait besoin d'un lit.
 
 Mais il n'avait rien.
 
-Il regarda autour de lui.
+Il inspecta les lieux.
 
 Il y avait un téléphone public près des toilettes. Un vieux modèle, avec un cadran métallique et un fil qui pendait. Il n'avait pas de carte. Pas de pièces.
 
@@ -297,13 +295,13 @@ Sa voix tremblait.
 
 « Où es-tu ? »
 
-Il regarda la gare autour de lui. Les lumières. Les voyageurs. Le tableau des départs qui continuait à défiler.
+Il observa la gare autour de lui. Les lumières. Les voyageurs. Le tableau des départs qui continuait à défiler.
 
 « Je ne sais pas, dit-il. Une gare. À Lyon, je crois. »
 
 « Tu vas bien ? »
 
-Il regarda ses mains. Elles tremblaient encore.
+Il baissa les yeux vers ses mains. Elles tremblaient encore.
 
 « Je ne sais pas, dit-il. Je ne sais pas si je vais bien. »
 
@@ -325,13 +323,13 @@ Il ne les avait pas vues venir. Elles étaient là, soudain, chaudes sur sa peau
 
 Il resta là, le combiné collé à l'oreille, à écouter sa mère pleurer.
 
-Il ne savait pas ce qui allait arriver.
+Il ignorait ce qui allait arriver.
 
-Il ne savait pas si la police le trouverait avant elle.
+Il n'était pas sûr que la police le trouverait avant elle.
 
-Il ne savait pas si l'Archipel existait encore, si Amélie était libre, si les graines qu'il avait plantées pousseraient un jour.
+Il doutait que l'Archipel existe encore, qu'Amélie soit libre, que les graines qu'il avait plantées poussent un jour.
 
-Mais il savait une chose.
+Mais une chose était certaine.
 
 Il n'était plus seul.
 
@@ -345,7 +343,7 @@ Il resta un moment devant le téléphone, le combiné dans sa main, à écouter 
 
 Il le reposa.
 
-Il regarda le hall de la gare.
+Il parcourut le hall de la gare des yeux.
 
 Les gens entraient. Les gens sortaient. Les trains arrivaient. Les trains partaient.
 
@@ -353,13 +351,13 @@ Il y avait un distributeur automatique près de l'entrée. Une machine qui venda
 
 Mais il avait une mère qui venait le chercher.
 
-Il s'assit sur la même chaise en plastique.
+Il se rassit sur la même chaise en plastique.
 
 Il attendit.
 
 La lumière du matin entrait par les baies vitrées, et elle était douce, et elle était chaude, et elle promettait quelque chose.
 
-Il ne savait pas quoi.
+Il ignorait quoi.
 
 Mais il attendait.
 
