@@ -15,17 +15,17 @@ Il fit défiler les données. Les courbes par région. Les tranches d'âge. Les 
 
 La chute était nette chez les ruraux.
 
-Il ouvrit un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Faut-il encore l'appeler candidat ? », avec sa photo en noir et blanc, livide, mal cadré.
+Il chargea un autre onglet. L'historique des articles de presse. Il les aligna avec les dates des sondages. Le modèle apparut comme une tache sur une radio : chaque fois qu'il parlait de souveraineté numérique, la couverture médiatique devenait hostile dans les quarante-huit heures. *Le Figaro* titrait sur son « inexpérience ». *Les Échos* parlait de « propositions irréalistes ». *Le Point* avait publié un article intitulé « Faut-il encore l'appeler candidat ? », avec sa photo en noir et blanc, livide, mal cadré.
 
 Il passa ses doigts sur ses tempes. Le manque de sommeil pesait derrière ses yeux.
 
-Il se leva. Fit trois pas vers la fenêtre. Lyon s'étendait en contrebas, les lumières de la Part-Dieu, les tours, le Rhône invisible dans le noir. Il posa sa main sur le verre froid.
+Il se redressa. Fit trois pas vers la fenêtre. Lyon s'étendait en contrebas, les lumières de la Part-Dieu, les tours, le Rhône invisible dans le noir. Il appuya sa main sur le verre froid.
 
 *Quelqu'un sait ce que je vais dire avant que je le dise.*
 
 L'idée lui était venue deux jours plus tôt, pendant un trajet en métro. Il l'avait repoussée. Trop paranoïaque. Trop *Ghost Parliament*. Mais elle revenait, insistante, comme une porte qui claque dans le vent.
 
-Il retourna à son bureau. Ouvrit Slack.
+Il retourna à son bureau. Lança Slack.
 
 Les canaux de la campagne étaient silencieux. Les derniers messages dataient de vingt heures. Des échanges sur le budget des flyers, une blague de Bastien sur le café de la machine, un GIF de chat qui tombait d'une étagère.
 
@@ -39,7 +39,7 @@ L'historique des messages était vide. Supprimé.
 
 Mais il y avait des logs. Des horodatages. Des adresses IP.
 
-Gabriel ouvrit le terminal. Il n'était pas un expert, mais il savait lire des logs. Il avait appris ça à Sciences Po, dans un cours optionnel sur la cybersécurité politique. Le prof avait dit : *La plupart des fuites viennent de l'intérieur. Pas de hackers russes. Pas de mystères. Juste quelqu'un qui a accès.*
+Gabriel fit apparaître le terminal. Il n'était pas un expert, mais il savait lire des logs. Il avait appris ça à Sciences Po, dans un cours optionnel sur la cybersécurité politique. Le prof avait dit : *La plupart des fuites viennent de l'intérieur. Pas de hackers russes. Pas de mystères. Juste quelqu'un qui a accès.*
 
 Les timestamps racontaient une histoire.
 
@@ -54,11 +54,11 @@ Il vérifia les dates. Le 3 novembre, il avait parlé de la régulation des plat
 
 À chaque fois, les fuites étaient envoyées avant ses prises de parole.
 
-Il regarda le nom du contact externe. Une adresse email. `j.dupuis@lefigaro.fr`
+Il examina le nom du contact externe. Une adresse email. `j.dupuis@lefigaro.fr`
 
 Julie Dupuis. La journaliste qui avait écrit les trois articles les plus virulents contre lui.
 
-Il resta immobile devant l'écran. Ses mains étaient posées à plat sur le bureau. Il sentait la vibration des néons dans le sol, le bourdonnement du frigo dans la kitchenette, le tic-tac de l'horloge murale qui n'était plus synchrone avec l'heure réelle depuis trois jours.
+Il demeura immobile devant l'écran. Ses mains étaient posées à plat sur le bureau. Il percevait la vibration des néons dans le sol, le bourdonnement du frigo dans la kitchenette, le tic-tac de l'horloge murale qui n'était plus synchrone avec l'heure réelle depuis trois jours.
 
 Il prit son téléphone. Composa le numéro de Marianne.
 
@@ -76,7 +76,7 @@ Un silence.
 
 ---
 
-Elle arriva vingt minutes plus tard, les cheveux en désordre, un manteau jeté sur un pyjama. Elle sentait le sommeil et la lavande. Elle s'assit devant l'écran sans dire un mot.
+Elle arriva vingt minutes plus tard, les cheveux en désordre, un manteau jeté sur un pyjama. Son pyjama sentait le sommeil et la lavande. Elle prit place devant l'écran sans dire un mot.
 
 Gabriel lui montra les logs.
 
@@ -90,7 +90,7 @@ Elle les lut. Une fois. Deux fois. Ses doigts serrèrent le bord du bureau.
 
 — L'identifiant est supprimé. Mais les logs d'accès physique existent. Qui est entré dans le QG à ces heures-là ?
 
-Marianne se leva. Elle fit le tour du bureau, les bras croisés. Son regard allait de l'écran à la fenêtre, de la fenêtre à la porte.
+Marianne se redressa. Elle fit le tour du bureau, les bras croisés. Son regard allait de l'écran à la fenêtre, de la fenêtre à la porte.
 
 — Moi, dit-elle. Toi. Lucien. Bastien une fois. Léa deux fois.
 
@@ -140,11 +140,11 @@ Gabriel attendit.
 
 — Tu pensais.
 
-Elle le regarda. Ses yeux étaient humides mais elle ne pleurait pas. Elle serrait ses bras contre elle comme si elle avait froid.
+Ses yeux se posèrent sur lui. Ils étaient humides mais elle ne pleurait pas. Elle serrait ses bras contre elle comme si elle avait froid.
 
 — Je me suis trompée, dit-elle.
 
-Gabriel resta silencieux. Il sentait la colère monter dans sa poitrine, pas une colère chaude, pas une colère explosive, mais quelque chose de plus froid, de plus dense, une pierre qui descendait dans son estomac.
+Gabriel se tut. Il percevait la colère monter dans sa poitrine, pas une colère chaude, pas une colère explosive, mais quelque chose de plus froid, de plus dense, une pierre qui descendait dans son estomac.
 
 — Demain matin, dit-il, je le vire.
 
@@ -168,7 +168,7 @@ Elle s'arrêta.
 
 — Je le vire demain matin, répéta-t-il. Tu es avec moi ou tu es contre moi ?
 
-Elle le regarda longtemps. Les néons bourdonnaient. Le frigo se mit en marche avec un cliquetis.
+Elle le fixa longtemps. Les néons bourdonnaient. Le frigo se mit en marche avec un cliquetis.
 
 — Je suis avec toi, dit-elle. Mais je pense que tu fais une erreur.
 
@@ -180,11 +180,11 @@ Le lendemain matin, Lucien arriva à huit heures trente, un café à la main, l'
 
 Gabriel l'attendait dans le bureau vitré au fond de l'open space. Marianne était assise à côté de lui, les mains croisées sur la table.
 
-Lucien entra. Il vit leurs visages. Il posa son café sur le bureau.
+Lucien entra. Il vit leurs visages. Il déposa son café sur le bureau.
 
 — Asseyez-vous, dit Gabriel.
 
-Lucien s'assit. Il croisa les jambes. Il semblait calme. Trop calme.
+Lucien s'installa. Il croisa les jambes. Il semblait calme. Trop calme.
 
 — Je sais, dit Gabriel.
 
@@ -192,7 +192,7 @@ Lucien s'assit. Il croisa les jambes. Il semblait calme. Trop calme.
 
 — Les fuites. Les logs. Julie Dupuis. Tout.
 
-Lucien ne répondit pas tout de suite. Il regarda ses mains, puis le plafond, puis la fenêtre. Il y avait quelque chose dans son regard. Pas de la peur. Pas de la honte. Une sorte de lassitude, comme si on lui avait demandé de répéter une explication qu'il avait déjà donnée cent fois.
+Lucien ne répondit pas tout de suite. Il contempla ses mains, puis le plafond, puis la fenêtre. Il y avait quelque chose dans son regard. Pas de la peur. Pas de la honte. Une sorte de lassitude, comme si on lui avait demandé de répéter une explication qu'il avait déjà donnée cent fois.
 
 — Tu as raison, dit-il.
 
@@ -218,11 +218,11 @@ Lucien haussa les épaules. Un geste presque imperceptible.
 
 — Oui. Parce que c'est ça, la réalité. Les gens veulent qu'on s'occupe d'eux. Ils ne veulent pas de liberté, ils veulent de la sécurité. Tu n'as jamais compris ça.
 
-Gabriel se leva. Il posa ses deux mains sur le bureau, les doigts écartés.
+Gabriel se raidit. Il plaqua ses deux mains sur le bureau, les doigts écartés.
 
 — Vide ton bureau, dit-il. Prends tes affaires. Je ne veux plus te voir.
 
-Lucien se leva aussi. Il ajusta sa cravate, un geste machinal, presque élégant.
+Lucien se hissa hors du fauteuil. Il ajusta sa cravate, un geste machinal, presque élégant.
 
 — Tu ne comprends pas ce à quoi tu t'attaques, Gabriel. Ce n'est pas une question de gagner ou de perdre. C'est une question de savoir si le jeu existe encore.
 
@@ -232,11 +232,11 @@ Lucien se dirigea vers la porte. Il s'arrêta sur le seuil, la main sur la poign
 
 — Le jeu, dit-il, il n'existe plus. Tu es en train de jouer aux échecs tout seul sur un échiquier vide. Les pièces, elles sont déjà toutes de l'autre côté. Tu ne le vois pas encore, mais tu le verras.
 
-Il ouvrit la porte. Il sortit.
+La porte pivota. Il disparut dans le couloir.
 
 La porte se referma derrière lui avec un bruit sec.
 
-Gabriel resta debout, les mains toujours posées sur le bureau. Il regarda la place vide, la chaise encore chaude, le café que Lucien n'avait pas bu.
+Gabriel demeura debout, les mains toujours posées sur le bureau. Son regard balaya la place vide, la chaise encore chaude, le café que Lucien n'avait pas bu.
 
 Marianne ne disait rien.
 
@@ -244,11 +244,11 @@ Les bruits de l'open space arrivaient à travers la vitre. Des murmures. Des cla
 
 ---
 
-Il resta seul dans le bureau vitré pendant une heure.
+Il demeura seul dans le bureau vitré pendant une heure.
 
-Il regarda les fichiers que Lucien avait laissés sur le serveur partagé. Des tableaux. Des plannings. Des notes de réunion. Rien d'important. Rien de compromettant. Lucien avait été soigneux. Il avait effacé ses traces, sauf les logs que Gabriel avait trouvés.
+Il parcourut les fichiers que Lucien avait laissés sur le serveur partagé. Des tableaux. Des plannings. Des notes de réunion. Rien d'important. Rien de compromettant. Lucien avait été soigneux. Il avait effacé ses traces, sauf les logs que Gabriel avait trouvés.
 
-*Il savait que je finirais par les trouver*, pensa Gabriel. *Il a laissé une trace exprès.*
+*Il savait que je finirais par les trouver*, songea Gabriel. *Il a laissé une trace exprès.*
 
 Pourquoi ?
 
@@ -256,9 +256,9 @@ La question tournait dans sa tête comme une mouche prisonnière.
 
 *Pour que je sache que c'était lui. Pour que je comprenne que le système est partout.*
 
-Il se leva. Sortit du bureau. Traversa l'open space vide. Les autres employés n'étaient pas encore arrivés. La lumière des néons était crue, blanche, impitoyable.
+Il quitta sa chaise. Franchit la porte du bureau. Traversa l'open space vide. Les autres employés n'étaient pas encore arrivés. La lumière des néons était crue, blanche, impitoyable.
 
-Il alla dans la salle de réunion au fond du couloir. La pièce était petite, sans fenêtre, avec une table en Formica et quatre chaises en plastique. Il s'assit. Il posa ses coudes sur la table. Il baissa la tête.
+Il alla dans la salle de réunion au fond du couloir. La pièce était petite, sans fenêtre, avec une table en Formica et quatre chaises en plastique. Il se laissa tomber sur une chaise. Il cala ses coudes sur la table. Il baissa la tête.
 
 Les mots de Lucien résonnaient.
 
@@ -268,15 +268,15 @@ Les mots de Lucien résonnaient.
 
 *Tu ne le vois pas encore, mais tu le verras.*
 
-Il sortit le téléphone à clapet de sa poche.
+Il extirpa le téléphone à clapet de sa poche.
 
 Il ne se souvenait pas de l'avoir pris. Il ne se souvenait pas de l'avoir mis dans sa poche ce matin. Mais il était là, dans sa main, l'écran fissuré, les touches en caoutchouc usées par le temps.
 
 Il le retourna. Le poids était rassurant. Solide. Réel.
 
-Il pensa à la machine. Au bouton rouge. Aux neuf secondes.
+Son esprit dériva vers la machine. Au bouton rouge. Aux neuf secondes.
 
-Il pensa à ce que Lucien avait dit. *Le jeu n'existe plus.*
+Il revit le visage de Lucien. *Le jeu n'existe plus.*
 
 Peut-être que c'était vrai. Peut-être que le jeu était truqué depuis le début. Peut-être que les élections, les campagnes, les discours, tout ça n'était qu'une façade, un décor en carton-pâte derrière lequel la véritable machine tournait, indifférente, puissante, invincible.
 
@@ -284,9 +284,9 @@ Mais s'il n'y avait pas de jeu, alors il n'y avait pas de règles non plus.
 
 Et s'il n'y avait pas de règles, alors tout était permis.
 
-Il regarda le téléphone.
+Ses yeux tombèrent sur le téléphone.
 
-Il le garda dans sa main, sentant le plastique chauffer contre sa paume, sentant le poids de la décision qu'il n'avait pas encore prise, sentant la ligne qu'il n'avait pas encore franchie.
+Il le garda dans sa main. Le plastique chauffait contre sa paume. Le poids de la décision qu'il n'avait pas encore prise pesait au bout de ses doigts. La ligne qu'il n'avait pas encore franchie l'attendait.
 
 Les néons bourdonnaient.
 
