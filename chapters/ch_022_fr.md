@@ -19,7 +19,7 @@ La lumière du dispositif clignotait toujours. Verte. Régulière. Comme un batt
 
 Le hurlement de l'alarme continua. Il sentait la vibration dans ses dents, dans ses os. Les lumières rouges des serveurs projetaient des ombres mouvantes sur les murs.
 
-Il regarda autour de lui.
+Il scruta les alentours.
 
 La salle des serveurs était immense. Une cathédrale de verre et de métal. Des rangées et des rangées de machines qui clignotaient, qui respiraient, qui traitaient les données de millions de personnes.
 
@@ -159,7 +159,7 @@ Verte. Stable.
 
 *C'est fini.*
 
-Il recula d'un pas. Il leva les mains.
+Il recula d'un pas. Il tendit les mains.
 
 — J'ai fini, dit-il.
 
