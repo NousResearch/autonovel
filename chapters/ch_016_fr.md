@@ -23,15 +23,15 @@ La gare de Clermont-Ferrand était presque vide.
 
 Gabriel descendit du train avec un sac en bandoulière qu’il avait acheté la veille dans une boutique d’occasion. Dedans : un change, une bouteille d’eau, le téléphone crypté. Rien d’autre.
 
-Le hall sentait le café froid et la poussière de frein. Une femme en uniforme de nettoyage poussait une serpillière en cercles lents sur le carrelage. Elle ne le regarda pas.
+Le hall sentait le café froid et la poussière de frein. Une femme en uniforme de nettoyage poussait une serpillière en cercles lents sur le carrelage. Elle ne lui accorda pas un regard.
 
 Il sortit.
 
 La ville était grise sous un ciel bas. Les immeubles en pierre de lave noire donnaient aux rues un air de permanence, comme si elles avaient été taillées dans la roche volcanique plutôt que construites. Gabriel marcha vers l’université, les mains dans les poches, le col relevé.
 
-Il ne savait pas si c’était un piège.
+Il n'avait aucune certitude que c’était un piège.
 
-Il ne savait pas si cette professeure existait vraiment.
+Il doutait que cette professeure existât vraiment.
 
 Mais le message était passé par le réseau de l’Archipel : quatre nœuds, trois villes, une chaîne de confiance qu’Étienne avait construite en dix ans. Si quelqu’un avait voulu le piéger, il y avait des moyens plus simples.
 
@@ -59,7 +59,7 @@ Le nom produisit un changement infime dans l’expression de la femme. Rien que 
 
 — Par ici, dit-elle.
 
-Elle le guida derrière le comptoir, le long d’un couloir étroit, jusqu’à une porte en bois massif. Elle sortit une clé d’un tiroir, tourna la serrure.
+Elle le guida derrière le comptoir, le long d’un couloir étroit, jusqu’à une porte en bois massif. Elle tira une clé d’un tiroir, tourna la serrure.
 
 — Le professeur vous attend.
 
@@ -75,7 +75,7 @@ Une femme était assise dans l’une des chaises.
 
 Elle avait la soixantaine, les cheveux gris courts. Son visage portait les marques de quelqu’un qui avait toujours regardé les choses en face, et qui n'avait jamais détourné le regard. Elle portait un cardigan bleu marine sur une chemise blanche. Ses mains étaient posées à plat sur la table, doigts écartés, comme si elle mesurait la surface.
 
-Elle le regarda entrer.
+Elle le vit entrer.
 
 — Asseyez-vous, dit-elle.
 
@@ -147,21 +147,19 @@ Amélie secoua la tête.
 
 —
 
-Elle se leva.
-
-Elle marcha jusqu’à un rayonnage, sortit un livre. Pas un livre rare. Un volume en édition de poche, le dos cassé, les pages jaunies. Elle le posa devant Gabriel.
+Elle se redressa. Elle marcha jusqu'à un rayonnage. Pas un livre rare. Un volume en édition de poche, le dos cassé, les pages jaunies. Elle le posa devant Gabriel.
 
 — Jacques Ellul, dit-elle. *La Technique ou l’Enjeu du siècle.*
 
-Gabriel regarda le livre. Il ne le prit pas.
+Gabriel fixa le livre. Il ne le prit pas.
 
-— Ellul a écrit ça dans les années cinquante, continua Amélie. Il voyait déjà ce qui arrivait. La technique, pas la technologie, mais la logique technique, devenait la fin en soi. L’efficacité pour l’efficacité. L’optimisation sans question. Et il prédisait que cette logique finirait par engloutir toute autre valeur.
+— Ellul a écrit ça dans les années cinquante, continua Amélie. Il pressentait déjà ce qui arrivait. La technique, pas la technologie, mais la logique technique, devenait la fin en soi. L’efficacité pour l’efficacité. L’optimisation sans question. Et il prédisait que cette logique finirait par engloutir toute autre valeur.
 
 — Et il avait raison.
 
 — Oui. Mais il disait aussi autre chose. Il disait que la résistance ne pouvait pas se faire à l’intérieur du système. Que toute révolte qui utilisait les outils du système était condamnée à reproduire le système.
 
-Gabriel regarda le livre.
+Gabriel observa le livre.
 
 — Vous voulez que je lise ça.
 
@@ -187,7 +185,7 @@ Les mots tournaient dans sa tête. Migration. Parallèle. Inutile.
 
 — On n’a pas le temps d'attendre des générations. Le système nous écrase maintenant. Les gens souffrent maintenant. Si je dis aux gens d’attendre, ils vont perdre espoir.
 
-Amélie le regarda sans ciller.
+Amélie le dévisagea sans ciller.
 
 — Alors commencez maintenant, dit-elle. Plantez les graines. Laissez-les pousser après votre départ.
 
@@ -219,17 +217,15 @@ Amélie sourit. Le premier vrai sourire qu’elle lui offrait.
 
 Elle se leva de nouveau.
 
-Elle prit le livre sur la table et le tendit à Gabriel.
+Elle saisit le livre sur la table et le tendit à Gabriel.
 
 — Gardez-le. Lisez-le. Et quand vous aurez fini, passez-le à quelqu’un d’autre.
 
-Gabriel prit le livre. Le papier était doux sous ses doigts, usé par des années de lecture. Il l’ouvrit à la première page.
+Gabriel attrapa le livre. Le papier était doux sous ses doigts, usé par des années de lecture. Il l’ouvrit à la première page.
 
 *« Le problème posé par la technique à notre civilisation est d’abord un problème de prise de conscience. »*
 
-Il leva les yeux.
-
-— Je ne peux pas vous promettre que je vais changer de stratégie.
+Il releva les yeux.
 
 — Je ne vous le demande pas.
 
@@ -243,7 +239,7 @@ Amélie resta silencieuse un moment. Ses doigts tapotèrent une fois, deux fois,
 
 — Parce que j’ai passé trente ans à étudier des systèmes, dit-elle. Des systèmes d’information. Des systèmes politiques. Des systèmes de croyance. Et j’ai appris une chose : les systèmes ne changent que quand quelqu’un, quelque part, refuse de jouer selon leurs règles.
 
-Elle regarda Gabriel.
+Elle contempla Gabriel.
 
 — Vous avez refusé. Vous avez parlé. Vous avez dit la vérité. C’est plus que ce que la plupart des gens font. Alors je vais faire ce que je peux.
 
@@ -259,9 +255,7 @@ Elle regarda Gabriel.
 
 Gabriel rangea le livre dans son sac.
 
-Il se leva.
-
-— Comment je vous contacte ?
+Il se mit debout.
 
 — Vous ne me contactez pas. Je vous contacterai. Quand ce sera sûr.
 
@@ -275,7 +269,7 @@ Amélie haussa les épaules.
 
 La porte de la salle des livres rares se referma derrière lui.
 
-Il remonta le couloir, passa devant le comptoir de prêt. La bibliothécaire leva les yeux, lui fit un signe de tête imperceptible. Il sortit.
+Il remonta le couloir, passa devant le comptoir de prêt. La bibliothécaire leva les yeux, lui fit un signe de tête imperceptible. Il franchit la porte.
 
 Dehors, la lumière avait changé.
 
@@ -283,7 +277,7 @@ Le ciel s’était éclairci. Un rai de soleil traversait les nuages, tombait su
 
 Gabriel s’arrêta.
 
-Il sortit le livre de son sac.
+Il tira le livre de son sac.
 
 Il l’ouvrit à la première page.
 
@@ -297,9 +291,9 @@ Puis il continua.
 
 Les mots le frappèrent comme une masse.
 
-Pas parce qu’ils étaient nouveaux. Mais parce qu’ils étaient exacts. Parce que quelqu’un, soixante-dix ans plus tôt, avait vu ce que Gabriel voyait maintenant. Avait mis des mots sur la chose informe qu’il avait sentie depuis le début.
+Pas parce qu’ils étaient nouveaux. Mais parce qu’ils étaient exacts. Parce que quelqu’un, soixante-dix ans plus tôt, avait vu ce que Gabriel percevait maintenant. Avait mis des mots sur la chose informe qu’il avait sentie depuis le début.
 
-Il leva les yeux du livre.
+Il détacha les yeux du livre.
 
 La place était calme. Un pigeon picorait une miette sur le trottoir. Un étudiant riait, la tête renversée, les dents blanches dans la lumière.
 
@@ -311,9 +305,9 @@ Il se mit à marcher.
 
 —
 
-Il ne savait pas si la stratégie d’Amélie fonctionnerait.
+Il n'était pas sûr que la stratégie d’Amélie fonctionnerait.
 
-Il ne savait pas s’il avait le temps de planter des graines.
+Il ignorait s’il avait le temps de planter des graines.
 
 Mais il avait une chose qu’il n’avait pas eue depuis des semaines.
 
@@ -349,15 +343,15 @@ Les pages défilaient. Les phrases s’enfonçaient dans sa tête comme des raci
 
 Il ferma le livre.
 
-Il regarda par la fenêtre.
+Il tourna les yeux vers la fenêtre.
 
 Les champs défilaient. Verts et jaunes et bruns. Les couleurs de la terre qui continue à produire, indifférente aux systèmes qu’on construit sur elle.
 
-Il pensa aux graines.
+Les graines lui revinrent.
 
-Il pensa aux racines.
+Il songea aux racines.
 
-Il pensa à ce qui pousse après le départ du jardinier.
+Il imagina ce qui pousse après le départ du jardinier.
 
 —
 
@@ -375,7 +369,7 @@ Il se dirigea vers la sortie.
 
 Son téléphone vibra.
 
-Il sortit le téléphone crypté de sa poche.
+Il extirpa le téléphone crypté de sa poche.
 
 Un message.
 
@@ -389,13 +383,13 @@ Gabriel resta immobile au milieu de la foule.
 
 Les gens le contournaient comme l’eau contourne une pierre.
 
-Il regarda le message.
+Il lut le message.
 
-Il pensa à ce qu’Amélie avait dit.
+Les paroles d’Amélie résonnèrent en lui.
 
 *Plantez les graines. Laissez-les pousser après votre départ.*
 
-Il pensa à ce qu’il avait dit.
+Ses propres mots lui revinrent.
 
 *Je ne peux pas abandonner ceux qui sont dans le système maintenant.*
 
