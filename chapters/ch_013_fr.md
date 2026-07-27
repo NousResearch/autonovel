@@ -12,7 +12,7 @@ Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaien
 Zara entra dans le chapiteau. Elle tenait une carte imprimée pliée en deux. Elle la déplia sur la table. Des cercles tracés au feutre rouge.
 
 
-Gabriel regarda les cercles.
+Gabriel examina les cercles.
 
 
 Il trouva un coin, s'assit sur une caisse retournée. Le bloc-notes sur ses genoux. Il écrivit :
@@ -32,7 +32,7 @@ Il continua :
 
 *Et vous non plus.*
 
-Il regarda le mot. *Libre.* Il le barra.
+Il fixa le mot. *Libre.* Il le barra.
 
 
 *Et j'ai choisi de vous dire la vérité.*
@@ -74,7 +74,7 @@ Gabriel répétait son texte. Dans sa tête. Il voulait que les mots deviennent 
 À 19 heures, Solène fit un dernier test.
 
 
-Gabriel regarda l'équipement. Les câbles. Les boîtiers. Le micro.
+Gabriel inspecta l'équipement. Les câbles. Les boîtiers. Le micro.
 
 
 Gabriel posa ses mains sur ses genoux et les serra l'une contre l'autre.
@@ -92,7 +92,7 @@ Il inspira.
 Il expira.
 
 
-Il regarda le micro.
+Ses yeux se posèrent sur le micro.
 
 
 
@@ -121,7 +121,7 @@ Il s'arrêta.
 Le silence du micro. Le bourdonnement des amplis.
 
 
-Il regarda ses mains.
+Gabriel contempla ses mains.
 
 
 Solène coupa le micro.
@@ -130,18 +130,18 @@ Le chapiteau était silencieux.
 
 Puis quelqu'un applaudit. Une seule personne. Puis une autre. Puis plusieurs.
 
-Gabriel resta assis. Il ne bougeait pas. Il regardait le micro comme s'il attendait qu'il se remette à parler tout seul.
+Gabriel resta assis. Il ne bougeait pas. Il fixait le micro comme s'il attendait qu'il se remette à parler tout seul.
 
+---
 
-
-Gabriel se leva. Ses jambes tremblaient. Il s'appuya sur la table.
+Gabriel contempla ses mains.
 
 
 ---
 
 L'attente dura une heure.
 
-Ils étaient assis dans le chapiteau, autour des tables pliantes. Quelqu'un avait apporté du pain et du fromage. Gabriel mangea sans avoir faim. Il buvait de l'eau. Il regardait les téléphones posés sur la table.
+Ils étaient assis dans le chapiteau, autour des tables pliantes. Quelqu'un avait apporté du pain et du fromage. Gabriel mangea sans avoir faim. Il buvait de l'eau. Il surveillait les téléphones posés sur la table.
 
 Ils ne sonnaient pas.
 
@@ -152,7 +152,7 @@ Ils ne sonnaient pas.
 Zara décrocha. Elle écouta.
 
 
-Elle raccrocha. Elle regarda Gabriel.
+Elle raccrocha. Elle dévisagea Gabriel.
 
 
 
@@ -169,12 +169,12 @@ Les appels duraient quelques minutes. Parfois moins. Les gens parlaient vite, co
 À 22 heures, elle compta les appels.
 
 
-Elle regarda Gabriel.
+Elle dévisagea Gabriel.
 
 
 
 
-Gabriel regarda les téléphones. Ils continuaient de sonner.
+Gabriel observa les téléphones. Ils continuaient de sonner.
 
 
 ---
@@ -217,19 +217,19 @@ Il raccrocha.
 
 Le chapiteau était silencieux. Les téléphones ne sonnaient plus. La nuit était noire derrière les fenêtres.
 
-Gabriel resta assis. Il regarda ses mains. Le broadcast avait fonctionné. Il avait parlé. Des gens l'avaient entendu. Des gens l'avaient cru. Mais ils avaient frappé en premier. Parce qu'elle avait trouvé, parce qu'elle avait copié, parce qu'elle avait envoyé avant qu'ils ne la prennent.
+Gabriel resta assis. Il contempla ses mains. Le broadcast avait fonctionné. Il avait parlé. Des gens l'avaient entendu. Des gens l'avaient cru. Mais ils avaient frappé en premier. Parce qu'elle avait trouvé, parce qu'elle avait copié, parce qu'elle avait envoyé avant qu'ils ne la prennent.
 
 Il pensa à Kenza. À sa cellule. Au fichier qu'elle avait eu le temps de transmettre. À ce qu'il devait en faire.
 
 *Dehors, Kenza comptait les briques. Dix-sept en largeur. Trente-deux du sol au plafond. Elle n'avait pas de fenêtre. Mais elle avait ses doigts, le bord de la table, la mémoire des chiffres. Elle ferma les yeux et recompta les serveurs. L'arborescence. Le chemin exact du fichier. Si elle survivait à cette nuit, elle pourrait le retrouver les yeux fermés. Ce n'était pas une prière. C'était un plan.*
 
-Il se leva.
+Il se dressa.
 
 Il traversa le chapiteau. Il ouvrit la porte.
 
 L'air était froid. Les étoiles brillaient.
 
-Il resta là, debout, à regarder le ciel. La peur ne partirait pas. Mais la colère était venue, froide et calculeuse, patiente.
+Il resta là, debout, à scruter le ciel. La peur ne partirait pas. Mais la colère était venue, froide et calculeuse, patiente.
 
 Le système avait frappé. Mais il avait frappé le vide. Kenza était en prison. Mais le signal était dans l'air. Et rien ne pouvait le faire disparaître.
 
