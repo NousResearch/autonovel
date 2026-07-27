@@ -49,7 +49,7 @@ Une femme blonde, les cheveux tirés en arrière, lisait un prompteur. Elle port
 
 L'image changea. Un plan de la ville, des points rouges qui clignotaient. *— Le système de profilage est hors ligne depuis maintenant...* — elle consulta une feuille — *— ...trente heures. Les autorités appellent la population à ne pas paniquer.*
 
-Gabriel regarda les points rouges. Des rues. Des quartiers. Des endroits où la machine ne voyait plus.
+Gabriel suivit les points rouges. Des rues. Des quartiers. Des endroits où la machine ne voyait plus.
 
 *— Les recommandations publicitaires sont devenues aléatoires, explique notre expert. Les algorithmes de ciblage ne reçoivent plus de données fiables. Les utilisateurs signalent des suggestions absurdes — des produits qu'ils ont déjà achetés, des contenus qu'ils ont déjà vus, des publicités pour des services qui n'existent pas.*
 
@@ -63,7 +63,7 @@ Il regarda l'écran. La journaliste parlait plus vite maintenant, comme si elle 
 
 *— Des experts en cybersécurité interrogés par nos confrères du Monde estiment qu'il s'agit d'une attaque sophistiquée. Aucun groupe n'a revendiqué la responsabilité.*
 
-Gabriel sourit. Il posa ses mains sur le matelas, sentit le plastique sous ses doigts. La fraîcheur de la cellule. Le bourdonnement des néons.
+Gabriel sourit. Il aplatit ses mains sur le matelas, sentit le plastique sous ses doigts. La fraîcheur de la cellule. Le bourdonnement des néons.
 
 *— En parallèle, une vidéo circule sur les réseaux sociaux. Elle a été vue plus de deux millions de fois en vingt-quatre heures.*
 
@@ -111,7 +111,7 @@ Mais il savait ce qu'ils disaient.
 
 *Nous sommes les gardiens.*
 
-Il s'assit par terre, le dos contre le mur froid. Il regarda l'écran. Les images défilaient. Des rassemblements dans d'autres villes. Lyon. Marseille. Lille. Bordeaux. Des gens dans la rue. Des visages levés vers des caméras de téléphone.
+Il se laissa tomber par terre, le dos contre le mur froid. Il regarda l'écran. Les images défilaient. Des rassemblements dans d'autres villes. Lyon. Marseille. Lille. Bordeaux. Des gens dans la rue. Des visages levés vers des caméras de téléphone.
 
 *— Les autorités appellent au calme.*
 
@@ -183,7 +183,7 @@ Elle s'assit sur le bord du lit. Il s'assit à côté d'elle. Leurs épaules se 
 
 — Oui. Pour sept jours.
 
-Elle le regarda.
+Elle le devisagea.
 
 — Personne n'avait jamais fait ça avant. Personne n'avait jamais réussi à faire taire la machine, même pour une heure. Toi, tu l'as fait pour sept jours, ou plus, on verra...
 
@@ -191,7 +191,7 @@ Elle le regarda.
 
 — C'est déjà plus que ce qu'on pensait possible.
 
-Il regarda ses mains. Les ongles sales. Les jointures blanches. Il les serra l'une contre l'autre.
+Il contempla ses mains. Les ongles sales. Les jointures blanches. Il les serra l'une contre l'autre.
 
 — Les autres ? demanda-t-il.
 
@@ -207,7 +207,7 @@ Elle hésita.
 
 — Des gens qui ont vu la vidéo. Des gens qui veulent aider. Des étudiants, des professeurs, des journalistes, des informaticiens. Des gens qui ne nous connaissaient pas avant, mais qui nous connaissent maintenant.
 
-Elle posa sa main sur la sienne.
+Elle glissa sa main sur la sienne.
 
 — Ils préparent déjà la suite, dit-elle.
 
@@ -215,7 +215,7 @@ Elle posa sa main sur la sienne.
 
 — On ne peut pas arrêter après ça. On ne peut pas revenir en arrière. Les gens ont vu ce qui était possible. Ils ne l'oublieront pas.
 
-Il la regarda. Ses yeux noirs. Son visage marqué. Mais il y avait quelque chose dans son regard — une lumière, une flamme qui n'était pas éteinte.
+Il la contempla. Ses yeux noirs. Son visage marqué. Mais il y avait quelque chose dans son regard — une lumière, une flamme qui n'était pas éteinte.
 
 — Tu crois vraiment que ça peut changer quelque chose ? demanda-t-il.
 
@@ -257,7 +257,7 @@ Le garde ouvrit la porte.
 
 — Le temps de visite est écoulé.
 
-Elle regarda Gabriel.
+Elle observa Gabriel.
 
 — On se reverra, dit-elle.
 
@@ -269,15 +269,15 @@ Elle sortit. La porte se referma. La serrure claqua.
 
 Gabriel resta seul.
 
-Il s'assit sur le lit. Il regarda l'écran. La journaliste parlait encore. Des images de rassemblements. Des visages. Des pancartes.
+Il se rassit sur le lit. Il observa l'écran. La journaliste parlait encore. Des images de rassemblements. Des visages. Des pancartes.
 
 — Nous sommes les gardiens.
 
-Il se leva. Il s'approcha de l'écran. Il posa sa main sur la vitre froide.
+Il se leva. Il s'approcha de l'écran. Il colla sa main sur la vitre froide.
 
-*Je suis là*, pensa-t-il. *Je suis dans une cage. Mais je suis là.*
+*Je suis là*, songea-t-il. *Je suis dans une cage. Mais je suis là.*
 
-Il recula. Il s'assit par terre, le dos contre le mur. Il regarda l'écran qui brillait dans l'obscurité de la cellule.
+Il recula. Il se laissa glisser par terre, le dos contre le mur. Il contempla l'écran qui brillait dans l'obscurité de la cellule.
 
 *Les graines sont plantées.*
 
@@ -311,7 +311,7 @@ Il s'arrêta devant l'écran.
 
 Il regarda les mots.
 
-*Cinq jours et demi*, pensa-t-il. *Cinq jours et demi de liberté. Pour tout le monde.*
+*Cinq jours et demi*, se dit-il. *Cinq jours et demi de liberté. Pour tout le monde.*
 
 Il s'allongea sur le lit.
 
@@ -363,7 +363,7 @@ Il lâcha le rebord.
 
 Il retomba sur ses pieds.
 
-Il regarda l'écran.
+Il scruta l'écran.
 
 L'écran montrait la même chose.
 
@@ -377,9 +377,9 @@ Il s'assit sur le lit.
 
 Il posa ses mains sur ses genoux.
 
-Il regarda l'écran.
+Il fixa l'écran.
 
-*Ils sont là*, pensa-t-il. *Ils sont là, dehors. Et ils n'oublieront pas.*
+*Ils sont là*, songea-t-il. *Ils sont là, dehors. Et ils n'oublieront pas.*
 
 Il sourit.
 
@@ -395,6 +395,6 @@ Mais réelles.
 
 Il écouta.
 
-*Nous sommes les gardiens*, pensa-t-il.
+*Nous sommes les gardiens*, se répéta-t-il.
 
 Et il se laissa porter par le bruit de la foule, par le bruit des voix, par le bruit de quelque chose qui commençait à peine.
