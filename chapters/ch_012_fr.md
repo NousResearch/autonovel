@@ -3,7 +3,7 @@
 
 Gabriel restait assis sur le muret, les mains à plat sur la roche, les yeux fixés sur la ligne sombre des collines. La lumière baissait. Les criquets commençaient leur chœur.
 
-Il n'avait rien fait de la journée. Pas de discours. Pas de rencontre. Pas de stratégie. Il était resté là, assis, à regarder les nuages glisser sur les crêtes. Les autres avaient travaillé : Étienne à réparer une antenne, Solène à consulter des cartes, Marianne à préparer des sacs. Le bébé avait pleuré, s'était endormi, avait pleuré encore. Le temps avait passé.
+Il n'avait rien fait de la journée. Pas de discours. Pas de rencontre. Pas de stratégie. Il était resté là, assis, à observer les nuages glisser sur les crêtes. Les autres avaient travaillé : Étienne à réparer une antenne, Solène à consulter des cartes, Marianne à préparer des sacs. Le bébé avait pleuré, s'était endormi, avait pleuré encore. Le temps avait passé.
 
 Gabriel n'avait pas bougé.
 
@@ -11,7 +11,7 @@ Les premières étoiles apparurent. Une. Puis une autre. Il ne savait pas leurs 
 
 Des pas derrière lui. Des graviers qui roulent.
 
-Zara s'assit à côté de lui. Elle ne dit rien. Elle posa ses mains sur ses genoux, paumes vers le ciel, et elle regarda les étoiles avec lui.
+Zara prit place à côté de lui. Elle ne dit rien. Elle croisa ses mains sur ses genoux, paumes vers le ciel, et elle fixa les étoiles avec lui.
 
 Le silence dura. Pas un silence inconfortable. Pas un silence qui attendait d'être rempli. Un silence qui contenait tout ce qu'ils ne savaient pas encore se dire.
 
@@ -23,7 +23,7 @@ Un oiseau nocturne appela quelque part dans les bois. Un autre répondit.
 
 — Avant l'Archipel.
 
-Zara souffla lentement. Elle tourna son regard vers l'horizon.
+Zara souffla lentement. Elle porta son regard vers l'horizon.
 
 — Je travaillais pour Capgemini.
 
@@ -45,7 +45,7 @@ Elle ramassa un caillou. Le fit tourner entre ses doigts.
 
 — Les gens ne savent pas ce qu'ils veulent. Ils savent ce qu'ils ont voulu la dernière fois. Ils répètent leurs choix. Ils croient que c'est leur personnalité. C'est juste de l'inertie. Les algorithmes détectent l'inertie. Ils la nourrissent. Ils la renforcent. Et les gens appellent ça « avoir des goûts ».
 
-Gabriel pensa à ses propres habitudes. Les mêmes cafés. Les mêmes itinéraires. Les mêmes mots-clés dans ses recherches. Les mêmes types d'articles qu'il ouvrait sur son téléphone.
+Gabriel songea à ses propres habitudes. Les mêmes cafés. Les mêmes itinéraires. Les mêmes mots-clés dans ses recherches. Les mêmes types d'articles qu'il ouvrait sur son téléphone.
 
 — Je faisais acheter des choses dont les gens n'avaient pas besoin, dit Zara. Je faisais regarder des choses qu'ils n'aimaient pas. Je faisais voter pour des gens en qui ils ne croyaient pas.
 
@@ -57,7 +57,7 @@ Le vent se leva. Les arbres bruissèrent.
 
 — Pourquoi t'as arrêté ? demanda Gabriel.
 
-Zara resta silencieuse un long moment. Elle regardait ses mains.
+Zara se tut un long moment. Elle regardait ses mains.
 
 — Un jour, j'ai vu ce qu'ils faisaient avec les données.
 
@@ -65,13 +65,13 @@ Zara resta silencieuse un long moment. Elle regardait ses mains.
 
 — Les clients. Les vrais clients. Pas les entreprises qui nous payaient pour les algorithmes. Ceux qui achetaient les résultats.
 
-Elle se tourna vers lui. Dans la pénombre, son visage était difficile à lire.
+Elle pivota vers lui. Dans la pénombre, son visage était difficile à lire.
 
 — Les assurances. Les algorithmes qu'on avait construits pour prédire les comportements — ils étaient utilisés pour détecter les crises de santé mentale. Avant que les personnes elles-mêmes le sachent. Avant qu'elles consultent un médecin. Les patterns de navigation. Les mots utilisés dans les messages privés. Le temps passé sur certaines pages la nuit.
 
 Elle marqua une pause.
 
-— Et ces prédictions étaient vendues aux assureurs. Qui augmentaient les primes. Qui refusaient les couvertures. Qui savaient, avant le patient, qu'il allait craquer.
+— Et ces prédictions étaient vendues aux assureurs. Qui augmentaient les primes. Qui refusaient les couvertures. Qui savaient, avant le patient, qu'il était sur le point de craquer.
 
 Gabriel sentit un froid qui ne venait pas du vent.
 
@@ -87,9 +87,9 @@ Il était possible de lire dans sa voix le poids de l'horreur qu'elle avait vue 
 
 — Après, j'ai cherché. J'ai trouvé des gens qui savaient. Qui essayaient de faire quelque chose. L'Archipel existait déjà, mais c'était petit. Quelques types dans un garage. Des étudiants. Des ex-ingénieurs. Des gens qui avaient vu la même chose que moi.
 
-Elle se tourna vers lui.
+Elle se retourna vers lui.
 
-— Et maintenant je suis là. Assise sur une pierre. À regarder les étoiles avec un homme qui devrait être président.
+— Et maintenant je suis là. Assise sur une pierre. À contempler les étoiles avec un homme qui devrait être président.
 
 Gabriel rit. Un rire court, sans joie.
 
@@ -97,7 +97,7 @@ Gabriel rit. Un rire court, sans joie.
 
 — Non, dit Zara. C'est vrai. Tu ne devrais pas. Mais tu es le seul qui peut l'être maintenant.
 
-Elle se leva. Secoua la poussière de son pantalon.
+Elle se redressa. Secoua la poussière de son pantalon.
 
 — Tu veux manger ? Marianne a fait une soupe.
 
@@ -105,7 +105,7 @@ Gabriel secoua la tête.
 
 — Je reste encore un peu.
 
-Zara le regarda. Elle hésita.
+Zara le dévisagea. Elle hésita.
 
 — Tu devrais dormir, dit-elle. Demain sera long.
 
@@ -113,7 +113,7 @@ Zara le regarda. Elle hésita.
 
 Elle rentra. Ses pas s'éloignèrent. La porte de la ferme grinça, se referma.
 
-Gabriel resta seul avec les étoiles.
+Gabriel demeura seul avec les étoiles.
 
 ---
 
@@ -129,7 +129,7 @@ Quand Zara revint avec deux tasses de thé, il la prit.
 
 — Tu penses qu'on peut gagner ?
 
-Elle s'assit. Pas tout de suite. Elle posa les tasses sur le muret entre eux. Elle s'installa. Elle but une gorgée.
+Elle s'installa. Pas tout de suite. Elle déposa les tasses sur le muret entre eux.
 
 Le temps s'étira.
 
@@ -147,7 +147,7 @@ Elle but une autre gorgée.
 
 — Je ne pense pas qu'on peut casser la machine. Mais on peut la faire saigner.
 
-Le mot resta en suspension. *Saigner.*
+Le mot demeura en suspension. *Saigner.*
 
 Gabriel le retourna dans sa tête. L'image d'une bête blessée, qui continue d'avancer, qui laisse une traînée rouge derrière elle. Pas morte. Pas arrêtée. Mais affaiblie.
 
@@ -155,7 +155,7 @@ Gabriel le retourna dans sa tête. L'image d'une bête blessée, qui continue d'
 
 — Non, dit Zara. Mais c'est ce qu'on a.
 
-Elle le regarda.
+Elle l'observa.
 
 — Et toi ? Qu'est-ce que tu veux ?
 
@@ -171,7 +171,7 @@ Zara hocha la tête.
 
 — C'est pour ça que tu es ici, dit-elle. Pas parce que tu crois pouvoir gagner. Mais parce que ne pas essayer serait pire.
 
-Gabriel regarda ses mains autour de la tasse.
+Gabriel contempla ses mains autour de la tasse.
 
 — Oui, dit-il. Je crois.
 
@@ -179,7 +179,7 @@ Ils burent en silence. Les étoiles tournaient lentement au-dessus d'eux.
 
 ---
 
-Plus tard, quand Zara fut rentrée, Gabriel resta.
+Plus tard, quand Zara fut rentrée, Gabriel demeura.
 
 Il pensait à son grand-père.
 
@@ -205,7 +205,7 @@ La presse était morte. Les caractères en plomb étaient au musée. Les journau
 
 Mais les mots étaient encore là. Et leur ordre comptait toujours.
 
-Il se leva. Ses jambes étaient engourdies. Il marcha jusqu'à la porte de la ferme. La lumière filtrait par les fentes des volets.
+Il se dressa. Ses jambes étaient engourdies. Il marcha jusqu'à la porte de la ferme. La lumière filtrait par les fentes des volets.
 
 Il entra.
 
@@ -215,11 +215,11 @@ La cuisine était vide. La bougie était presque consumée, un petit bout de mè
 
 Sur la table, il y avait du papier. Un stylo.
 
-Gabriel s'assit.
+Gabriel prit une chaise.
 
 Il prit le stylo. Il le tint au-dessus du papier.
 
-Il pensa à sa mère.
+Sa mère lui revint à l'esprit.
 
 Elle était à Nice. Dans l'appartement. Seule. Il n'avait pas appelé depuis trois jours. Depuis son départ de la campagne. Depuis la mort de Malik. Depuis tout.
 
@@ -233,7 +233,7 @@ Il s'arrêta.
 
 *Maman, je vais bien.*
 
-Non. C'était faux. Il n'allait pas bien. Elle le saurait en lisant la lettre. Elle saurait qu'il mentait.
+Non. C'était faux. Il n'était pas bien. Elle le saurait en lisant la lettre. Elle saurait qu'il mentait.
 
 *Maman, je suis vivant.*
 
@@ -247,7 +247,7 @@ Il écrivit lentement, en lettres attachées, comme son grand-père lui avait ap
 
 *Ne crois pas tout ce qu'ils disent.*
 
-Il leva le stylo. Les mots sonnaient faux. Comme une lettre de vacances. Comme un mensonge poli.
+Il souleva le stylo. Les mots sonnaient faux. Comme une lettre de vacances. Comme un mensonge poli.
 
 Il reprit.
 
@@ -279,7 +279,7 @@ Dans l'obscurité, il écouta.
 
 Le souffle des dormeurs. Le vent dans les arbres. Le craquement des poutres. Les bruits de la vieille ferme qui vivait sa vie de vieille ferme.
 
-Il pensa à ce qu'il allait faire demain.
+Il pensa à la journée du lendemain.
 
 Zara avait dit : « On continue. »
 
@@ -295,21 +295,21 @@ Mais quelque chose d'autre était venu s'ajouter.
 
 Une certitude.
 
-Pas la certitude de gagner. Pas la certitude d'avoir raison. Mais la certitude que rester assis à ne rien faire était impossible.
+Pas la certitude de gagner. Pas la certitude d'avoir raison. Mais la certitude que demeurer assis à ne rien faire était impossible.
 
-Il se leva. Il traversa la pièce à tâtons. Ses doigts trouvèrent le mur, la porte, la poignée.
+Il se mit debout. Il traversa la pièce à tâtons. Ses doigts trouvèrent le mur, la porte, la poignée.
 
 Il sortit.
 
 L'air était froid. Les étoiles brillaient. La lune n'était pas encore levée.
 
-Il s'assit sur le muret, une dernière fois.
+Il se laissa tomber sur le muret, une dernière fois.
 
 Il sortit la lettre de sa poche. Il la tint dans ses mains.
 
-Il pensa à sa mère lisant ces mots. Dans la cuisine de l'appartement. La lumière du matin. Ses doigts sur le papier.
+Il imagina sa mère lisant ces mots. Dans la cuisine de l'appartement. La lumière du matin. Ses doigts sur le papier.
 
-Il pensa au trajet que cette lettre allait faire. De sa poche à une boîte aux lettres, quelque part sur une route de campagne. D'une camionnette de La Poste à un centre de tri. D'un facteur à la boîte de l'immeuble.
+Il suivit en pensée le trajet que cette lettre ferait. De sa poche à une boîte aux lettres, quelque part sur une route de campagne. D'une camionnette de La Poste à un centre de tri. D'un facteur à la boîte de l'immeuble.
 
 Des mains inconnues allaient toucher cette lettre. Des machines allaient peut-être la scanner. Des algorithmes allaient peut-être l'analyser.
 
@@ -317,4 +317,4 @@ Mais les mots étaient vrais. Et ça, aucun algorithme ne pouvait le changer.
 
 Gabriel remit la lettre dans sa poche.
 
-Il resta assis jusqu'à ce que le ciel pâlisse à l'est.
+Il demeura assis jusqu'à ce que le ciel pâlisse à l'est.
