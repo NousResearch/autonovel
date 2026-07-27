@@ -49,7 +49,7 @@ Gabriel s'assit en face d'elle.
 
 — Un avocat. L'Archipel en a un. Il a négocié.
 
-Kenza hocha la tête. Elle regarda le plafond, les coins de la pièce.
+Kenza hocha la tête. Elle inspecta le plafond, les coins de la pièce.
 
 — Ils écoutent, dit-elle. Tout le temps.
 
@@ -89,7 +89,7 @@ Kenza rit. Un rire sec, sans joie.
 
 — Non. Mais même si c'était possible, ils ont prévu ça aussi. Si tu gagnes, si par miracle tu gagnes, ils déclenchent une urgence nationale le soir même. Une menace terroriste. Une cyber-attaque. Quelque chose. Ils suspendent les résultats. Ils mettent le pays sous état d'urgence. Et toi, tu n'existes plus.
 
-Gabriel regarda ses mains sur la table. Les siennes. Celles de Kenza. Quatre mains posées sur du plastique blanc.
+Gabriel fixa ses mains sur la table. Les siennes. Celles de Kenza. Quatre mains posées sur du plastique blanc.
 
 — Alors c'est fini, dit-il.
 
@@ -133,7 +133,7 @@ Gabriel voulut argumenter. Mais il vit ses yeux. Il devina son état, ses nuits 
 
 — Quoi ?
 
-Kenza regarda la porte. Les murs. Les coins.
+Kenza observa la porte. Les murs. Les coins.
 
 — Hélène Roussel est venue me voir.
 
@@ -171,7 +171,7 @@ Gabril sentit un froid lui monter le long de la nuque.
 
 — Pourquoi non ?
 
-Kenza le regarda. Ses yeux étaient calmes.
+Kenza le dévisagea. Ses yeux étaient calmes.
 
 — Parce qu'elle veut que tu continues.
 
@@ -185,7 +185,7 @@ Kenza le regarda. Ses yeux étaient calmes.
 
 Gabriel ferma les yeux.
 
-Il pensa au chapiteau. Aux téléphones qui sonnaient. Aux gens qui l'écoutaient.
+Il revit le chapiteau. Aux téléphones qui sonnaient. Aux gens qui l'écoutaient.
 
 *Elle veut que je continue.*
 
@@ -217,7 +217,7 @@ Kenza posa ses mains sur la table.
 
 Le silence tomba entre eux.
 
-Gabriel regarda le plafond. Il chercha les caméras. Il les trouva. Petites. Blanches. Dans les coins.
+Gabriel scruta le plafond. Il chercha les caméras. Il les trouva. Petites. Blanches. Dans les coins.
 
 — Ils entendent tout, dit-il.
 
@@ -253,13 +253,13 @@ Elle prononça les mots lentement, comme si elle les pesait.
 
 Le temps passa.
 
-Gabriel ne savait pas combien. Les minutes s'étaient étirées, fondues les unes dans les autres.
+Gabriel n'aurait su dire combien. Les minutes s'étaient étirées, fondues les unes dans les autres.
 
 La porte s'ouvrit.
 
 — C'est fini, dit un gardien.
 
-Gabriel se leva. Il regarda Kenza.
+Gabriel se dressa. Il contempla Kenza.
 
 — Je reviendrai, dit-il.
 
@@ -273,7 +273,7 @@ Gabriel se leva. Il regarda Kenza.
 
 — Tu peux. Tu dois.
 
-Kenza se leva. Elle le regarda une dernière fois.
+Kenza se redressa. Elle le fixa une dernière fois.
 
 — Fais ce que tu as à faire, Gabriel. Et n'oublie pas : la seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.
 
@@ -285,15 +285,15 @@ Elle sortit.
 
 La porte se referma.
 
-—
+---
 
 Gabriel resta seul.
 
 La pièce était blanche. La lumière froide. Le silence.
 
-Il regarda la chaise vide. La table vide.
+Il examina la chaise vide. La table vide.
 
-Il sortit.
+Il quitta la salle.
 
 —
 
@@ -317,13 +317,13 @@ Sémaphore.
 
 Elle regardait.
 
-Il regarda l'écran.
+Il lut l'écran.
 
 Il ne répondit pas.
 
-Il posa la tablette sur le comptoir.
+Il déposa la tablette sur le comptoir.
 
-Il sortit.
+Il franchit la porte.
 
 —
 
@@ -343,7 +343,7 @@ Il ne bougea pas.
 
 Il laissa l'eau traverser ses vêtements. Il laissa le froid s'installer dans sa peau.
 
-Il pensa à Kenza. À ses mains. À ses mots.
+Il songea à Kenza. À ses mains. À ses mots.
 
 *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
@@ -485,7 +485,7 @@ Il resta dans la voiture.
 
 La pluie tombait toujours.
 
-Il regarda le paysage à travers le pare-brise. Les champs. Les arbres. Les collines.
+Il balaya le paysage du regard à travers le pare-brise. Les champs. Les arbres. Les collines.
 
 *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
@@ -501,11 +501,11 @@ Il conduisit sans destination.
 
 Les phares coupaient la pluie. Les essuie-glaces battaient la mesure.
 
-Il pensa à Kenza.
+Kenza lui revint.
 
-Il pensa à ses mains.
+Il songea à ses mains.
 
-Il pensa à sa voix.
+Il se remémora sa voix.
 
 *Fais ce que tu as à faire.*
 
@@ -519,19 +519,17 @@ Le bâtiment était vide. Les lumières éteintes.
 
 Il coupa le moteur.
 
-Il sortit.
-
-La pluie avait cessé. L'air était frais.
+Il descendit de voiture. L'air était frais.
 
 Il s'assit sur un banc.
 
-Il regarda les rails qui s'éloignaient dans l'obscurité.
+Il suivit les rails des yeux tandis qu'ils s'éloignaient dans l'obscurité.
 
-Il ne savait pas où aller.
+Il ignorait où aller.
 
-Il ne savait pas quoi faire.
+Il ignorait quoi faire.
 
-Mais il savait une chose.
+Mais une chose était certaine.
 
 Il n'arrêterait pas.
 
