@@ -1,15 +1,15 @@
 # Chapitre 15 : La Fracture
 *Juin, J-7, une semaine avant l'élection*
 
-La chambre sentait la farine et la levure.
+La chambre avait une odeur de farine et de levure.
 
-Gabriel était allongé sur le lit étroit, les yeux ouverts dans l'obscurité. Le matelas sentait le propre et l'usé, comme une chose lavée trop de fois. Il n'avait pas dormi. Il n'avait pas essayé.
+Gabriel était allongé sur le lit étroit, les yeux ouverts dans l'obscurité. Le matelas avait l'odeur du propre et de l'usé, comme une chose lavée trop de fois. Il n'avait pas dormi. Il n'avait pas essayé.
 
 Au-dessous de lui, le boulanger bougeait des caisses.
 
 C'était un bruit précis, rythmé. Le claquement du bois contre le carrelage. Le grincement d'une porte de four qu'on ouvre. La chaleur montait à travers le plancher, tiède et régulière, comme une respiration.
 
-Gabriel regardait le plafond.
+Gabriel fixait le plafond.
 
 Il y avait une fissure qui courait du coin de la fenêtre jusqu'au milieu de la pièce. Il l'avait suivie des yeux pendant des heures. Elle ressemblait à une rivière sur une carte. Un de ces dessins où l'eau divise la terre en deux.
 
@@ -31,9 +31,7 @@ Il resta allongé.
 
 Le boulanger ouvrait et fermait le four.
 
-Gabriel se leva.
-
-Il traversa la pièce pieds nus. Le plancher était froid. Il prit son téléphone sur la table de chevet. Il regarda l'écran. Pas de messages. Pas de notifications. Rien.
+Gabriel se redressa. Le plancher était froid. Il saisit son téléphone sur la table de chevet. Il consulta l'écran. Pas de messages. Pas de notifications. Rien.
 
 Il composa le numéro de Marianne.
 
@@ -187,7 +185,7 @@ Le téléphone dans sa main. L'écran noir.
 
 Il n'avait plus personne.
 
-Sa campagne était morte. Ses alliés étaient dispersés ou emprisonnés. Sa famille ne savait pas où il était. Marianne était partie.
+Sa campagne était morte. Ses alliés étaient dispersés ou emprisonnés. Sa famille n'avait aucune idée où il était. Marianne était partie.
 
 Il était seul dans une chambre au-dessus d'une boulangerie, dans une ville où il n'était jamais venu.
 
@@ -195,9 +193,7 @@ Le silence pesait.
 
 En bas, le boulanger chantonnait. Une mélodie qu'il ne connaissait pas.
 
-Il se leva.
-
-Il alla vers la table où il avait posé son sac. Il l'ouvrit. Il en sortit une enveloppe pliée en deux.
+Il se dressa. Il alla vers la table où il avait posé son sac. Il l'ouvrit. Il en tira une enveloppe pliée en deux.
 
 La lettre.
 
@@ -231,7 +227,7 @@ Les mots ne lui ressemblaient pas. Ils étaient trop simples. Trop directs. Comm
 
 Il replia la lettre.
 
-Il ne savait pas où l'envoyer.
+Il n'avait pas la moindre idée où l'envoyer.
 
 Sa mère avait déménagé l'année dernière. Il avait noté la nouvelle adresse quelque part, mais il avait perdu le papier. Il ne l'avait pas appelée depuis six mois.
 
@@ -289,7 +285,7 @@ Pour les discours. Pour les promesses. Pour les mains serrées dans les salles d
 
 Il pleura pour sa mère.
 
-Qui ne savait pas où était son fils.
+Qui était sans nouvelle de son fils.
 
 —
 
@@ -299,7 +295,7 @@ Il ne les essuyait pas.
 
 Il les laissait tomber sur la lettre. Le papier se gondolait. L'encre bavait.
 
-Il pensa à Kenza. À ce qu'elle avait dit à la prison de Riom. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
+Les mots de Kenza résonnèrent en lui. *La seule chose qu'ils ne peuvent pas contrôler, c'est ce que les gens se rappellent.*
 
 Il se demanda ce qu'on se rappellerait de lui.
 
@@ -317,9 +313,7 @@ Il s'arrêta de pleurer.
 
 Il essuya son visage avec sa manche.
 
-Il se leva.
-
-Il plia la lettre et la remit dans l'enveloppe. Il la rangea dans son sac.
+Il se mit debout. Il plia la lettre et la remit dans l'enveloppe. Il la rangea dans son sac.
 
 Il descendit l'escalier.
 
@@ -333,7 +327,7 @@ Le boulanger était un homme d'une cinquantaine d'années. Tablier blanc fariné
 
 — Vous voulez quelque chose ?
 
-Gabriel regarda le comptoir. Les pains. Les viennoiseries. Les croissants dorés.
+Gabriel examina le comptoir. Les pains. Les viennoiseries. Les croissants dorés.
 
 — Un croissant, dit-il.
 
@@ -341,11 +335,11 @@ Le boulanger prit un croissant avec une pince. Il le mit dans un sachet en papie
 
 — 1 euro 20.
 
-Gabriel sortit une pièce de sa poche. Il la posa sur le comptoir.
+Gabriel extirpa une pièce de sa poche. Il la posa sur le comptoir.
 
-Il prit le sachet.
+Il attrapa le sachet.
 
-Il sortit.
+Il franchit la porte.
 
 —
 
@@ -369,7 +363,7 @@ Il avala.
 
 Il prit une autre bouchée.
 
-Il resta là, debout sur le trottoir, à manger son croissant, à regarder la rue s'éveiller.
+Il resta là, debout sur le trottoir, à manger son croissant, à observer la rue s'éveiller.
 
 Une femme passait avec un chien. Un livreur chargeait des caisses dans une camionnette. Un vieil homme ouvrait la porte de son café.
 
