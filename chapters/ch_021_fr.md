@@ -7,11 +7,11 @@
 
 La voiture roulait dans Paris vide.
 
-Deux heures du matin. Les rues étaient des couloirs d'asphalte déserts, les feux rouges clignotaient pour personne. Gabriel regardait défiler les immeubles endormis : volets fermés, fenêtres noires, des vies qui continuaient sans savoir.
+Deux heures du matin. Les rues étaient des couloirs d'asphalte déserts, les feux rouges clignotaient pour personne. Gabriel fixait les immeubles endormis : volets fermés, fenêtres noires, des vies qui continuaient sans savoir.
 
 Fatima conduisait en silence.
 
-Ses mains sur le volant étaient calmes. Pas de tremblement. Pas de tension dans les doigts. Elle regardait la route comme si c'était un trajet quotidien, comme si elle allait au travail.
+Ses mains sur le volant étaient calmes. Pas de tremblement. Pas de tension dans les doigts. Elle fixait la route comme si c'était un trajet quotidien, comme si elle allait au travail.
 
 — Tu fais ça souvent ? demanda Gabriel.
 
@@ -65,7 +65,7 @@ Fatima s'arrêta devant la porte vitrée de l'entrée secondaire. Un petit hall,
 
 — La sécurité est invisible, avait dit Yannick. — C'est le principe. Plus c'est banal, plus les gens passent sans poser de questions.
 
-Fatima sortit son badge de sa poche. Un rectangle blanc, usé, la photo tellement vieille qu'on ne voyait plus son visage.
+Fatima tira son badge de sa poche. Un rectangle blanc, usé, la photo tellement vieille qu'on ne voyait plus son visage.
 
 — Ça marche encore ? demanda Gabriel.
 
@@ -125,7 +125,7 @@ Entre eux et la porte, une zone vide.
 
 — La deuxième couche, dit Fatima. — Le couloir analyse ta démarche. Ta posture. Tes micro-mouvements. Si tu marches comme un employé, les capteurs restent verts. Si tu marches comme un intrus, ils deviennent rouges et les portes se verrouillent.
 
-Gabriel regarda le couloir.
+Gabriel observa le couloir.
 
 Il avait l'air inoffensif. Juste un couloir.
 
@@ -133,7 +133,7 @@ Il avait l'air inoffensif. Juste un couloir.
 
 — Tu ne marches pas comme toi. Tu marches comme quelqu'un d'autre.
 
-Elle sortit un petit boîtier métallique de sa poche. Pas plus grand qu'un téléphone. Yannick l'avait passé des heures à le calibrer.
+Elle extirpa un boîtier métallique de sa poche. Pas plus grand qu'un téléphone. Yannick l'avait passé des heures à le calibrer.
 
 — Accroche ça à ta ceinture, dit-elle.
 
@@ -149,7 +149,7 @@ Il prit le boîtier. Il était froid. Lourd.
 
 Gabriel accrocha le boîtier à sa ceinture.
 
-Il regarda le couloir.
+Il scruta le couloir.
 
 *Soixante mètres. Peut-être soixante-dix.*
 
@@ -161,7 +161,7 @@ Il regarda le couloir.
 
 — C'est ce qu'on a dit. Je suis le seul qui peut entrer.
 
-Elle le regarda.
+Elle le dévisagea.
 
 Ses yeux disaient quelque chose qu'elle ne disait pas.
 
@@ -187,7 +187,7 @@ Il essaya de marcher plus doucement.
 
 Les néons bourdonnaient au-dessus de lui. L'air était sec, climatisé, presque froid. Il sentait l'odeur du plastique et du métal : l'odeur des serveurs, des câbles, des machines qui tournaient dans le silence.
 
-Il regarda les murs.
+Il inspecta les murs.
 
 Des capteurs. Partout. Des petites lentilles noires encastrées dans le plafond, des lignes de LED vertes qui couraient le long des plinthes.
 
@@ -255,7 +255,7 @@ Fatima l'avait rejoint.
 
 — Il a passé trois semaines à analyser l'algorithme. À partir des données de Solène, il a reconstruit la fonction de génération.
 
-Elle sortit une feuille de papier pliée de sa poche.
+Elle tira une feuille de papier pliée de sa poche.
 
 — Le code pour cette fenêtre. 23:00 à 11:00.
 
@@ -271,7 +271,7 @@ Il les mémorisa.
 
 — Non.
 
-Il se tourna vers le clavier.
+Il fit face au clavier.
 
 Ses doigts tremblaient légèrement.
 
@@ -305,7 +305,7 @@ Un silence.
 
 Un bip vert.
 
-La porte s'ouvrit avec un claquement hydraulique.
+La porte coulissa avec un claquement hydraulique.
 
 Derrière elle, l'obscurité.
 
@@ -353,7 +353,7 @@ Il s'approcha.
 
 Ses pas résonnaient sur le sol métallique.
 
-Il ouvrit le panneau avant du rack.
+Il déclipsa le panneau avant du rack.
 
 À l'intérieur, des câbles. Des dizaines de câbles de toutes les couleurs, qui partaient dans toutes les directions. Un enchevêtrement de cuivre et de plastique.
 
@@ -371,7 +371,7 @@ Le port était là.
 
 Petit. Blanc. Un autocollant à côté, avec un code à six chiffres écrit au feutre noir.
 
-Il sortit le dispositif de Solène de sa poche.
+Il extirpa le dispositif de Solène de sa poche.
 
 Un boîtier noir, pas plus grand qu'une clé USB. Lourd. Froid. Un connecteur à une extrémité, un petit bouton sur le côté.
 
@@ -447,7 +447,7 @@ Le hurlement de l'alarme continuait.
 
 *— Veuillez vous identifier auprès du personnel de sécurité.*
 
-Il regarda le dispositif.
+Il fixa le dispositif.
 
 La lumière était toujours verte.
 
@@ -475,7 +475,7 @@ Plusieurs personnes. Qui couraient. Dans le couloir.
 
 Il regarda la porte.
 
-Il regarda le dispositif.
+Il contempla le dispositif.
 
 Il regarda les serveurs.
 
