@@ -13,7 +13,7 @@ Vernet avait gagné. Les résultats étaient tombés la veille au soir : une vag
 
 — C'est lui, dit Zara.
 
-Un homme d'une quarantaine d'années se leva. Il portait des lunettes cerclées de métal et un sweat-shirt gris troué au coude. Ses mains étaient tachées de graisse : des ongles noirs, des cuticules abîmées.
+Un homme d'une quarantaine d'années se redressa. Il portait des lunettes cerclées de métal et un sweat-shirt gris troué au coude. Ses mains étaient tachées de graisse : des ongles noirs, des cuticules abîmées.
 
 — Yannick, dit-il en tendant la main.
 
@@ -29,7 +29,7 @@ Le garçon était assis par terre, entouré de câbles et d'écrans. Il avait pe
 
 — Il travaille toujours comme ça, dit Yannick. — Si tu veux son attention, il faut lui poser une question sur le protocole IP.
 
-Gabriel regarda le garçon. Les doigts bougeaient sur le clavier, rapides, précis, comme ceux d'un pianiste.
+Gabriel observa le garçon. Les doigts bougeaient sur le clavier, rapides, précis, comme ceux d'un pianiste.
 
 — Il est bon ?
 
@@ -93,7 +93,7 @@ Zara se pencha.
 
 — Dimanche. 3 heures du matin à 15 heures.
 
-Elle regarda Yannick.
+Elle consulta Yannick du regard.
 
 — On peut le faire à ce moment-là ?
 
@@ -109,7 +109,7 @@ Fatima parla pour la première fois depuis que Gabriel était entré.
 
 — Le système biométrique, dit-elle. Je peux le contourner.
 
-Tout le monde se tourna vers elle.
+Tout le monde pivota vers elle.
 
 — J'ai gardé mes accréditations.
 
@@ -129,11 +129,11 @@ Fatima sourit. C'était un sourire qui ne touchait pas ses yeux.
 
 — Ils vérifient une fois par an. Le dernier audit date de trois mois.
 
-Gabriel regarda ses mains. Les doigts tremblaient légèrement. Il les serra en poings.
+Gabriel serra ses mains en poings.
 
 — La couche comportementale, dit-il. — Comment on la contourne ?
 
-Yannick se leva, alla dans un coin de la pièce, souleva une bâche. En dessous, il y avait un appareil métallique de la taille d'un boîtier de disque dur, avec des câbles qui pendaient de tous les côtés.
+Yannick se dressa, alla dans un coin de la pièce, souleva une bâche. En dessous, il y avait un appareil métallique de la taille d'un boîtier de disque dur, avec des câbles qui pendaient de tous les côtés.
 
 — J'ai construit ça, dit-il. Ça imite le schéma comportemental d'un cadre VIVRE.
 
@@ -163,9 +163,9 @@ Gabriel comprit.
 
 — Et si ça ne marche pas ?
 
-Yannick regarda Zara.
+Yannick consulta Zara du regard.
 
-Zara regarda Gabriel.
+Zara fixa Gabriel.
 
 — Alors tu seras seul, dit-elle.
 
@@ -173,7 +173,7 @@ Zara regarda Gabriel.
 
 Les heures passèrent.
 
-Gabriel s'assit sur un lit de camp, dans un coin de la cave. Il regardait les autres travailler. Yannick soudait des fils. Fatima étudiait un plan de la tour, les doigts courant sur les lignes bleues comme si elle lisait le braille. Elias tapait, tapait, tapait, les yeux rivés sur son écran.
+Gabriel s'installa sur un lit de camp, dans un coin de la cave. Il observait les autres travailler. Yannick soudait des fils. Fatima étudiait un plan de la tour, les doigts courant sur les lignes bleues comme si elle lisait le braille. Elias tapait, tapait, tapait, les yeux rivés sur son écran.
 
 Zara parlait au téléphone, la voix basse, les mots rapides.
 
@@ -189,13 +189,13 @@ Le souffle des autres.
 
 Il pensa à sa mère.
 
-Il pensa à la dernière fois qu'il l'avait vue, debout sur le seuil de la porte, les mains croisées sur son ventre, les doigts serrés sur le tissu de sa robe.
+Il se souvint de la dernière fois qu'il l'avait vue, debout sur le seuil de la porte, les mains croisées sur son ventre, les doigts serrés sur le tissu de sa robe.
 
 Il pensa à ce qu'il allait faire.
 
-Il pensa à ce qu'il allait perdre.
+Il mesura ce qu'il allait perdre.
 
-Il pensa à ce qu'il allait gagner, peut-être.
+Il imagina ce qu'il allait gagner, peut-être.
 
 Il ne savait pas si c'était la peur ou autre chose.
 
@@ -213,7 +213,7 @@ Ils restèrent silencieux un moment.
 
 — Tu as peur ? demanda Yannick.
 
-Gabriel regarda le café.
+Gabriel fixa le café.
 
 — Oui.
 
@@ -237,7 +237,7 @@ Gabriel le regarda.
 
 — Tu as peur ?
 
-Yannick regarda ses mains. Les doigts tachés de graisse. Les cicatrices sur les phalanges.
+Yannick contempla ses mains. Les doigts tachés de graisse. Les cicatrices sur les phalanges.
 
 — Tous les jours.
 
@@ -277,11 +277,11 @@ Gabriel prit le badge. La photo était la sienne. Le nom était un nom qu'il ne 
 
 — Il est en vacances. Il ne le saura pas.
 
-Gabriel regarda la photo. Il avait l'air plus jeune sur l'image. Plus propre. Plus innocent.
+Gabriel examina la photo. Il avait l'air plus jeune sur l'image. Plus propre. Plus innocent.
 
 — Ça va marcher ?
 
-Fatima le regarda avec ses yeux qui ne cillaient pas.
+Fatima le dévisagea avec ses yeux qui ne cillaient pas.
 
 — Le système biométrique, oui. Le système comportemental, peut-être. Le système cryptographique, on verra.
 
@@ -309,7 +309,7 @@ Le garçon leva la tête.
 
 — Tu es sûr pour la clé ?
 
-Elias le regarda comme s'il venait de lui demander si le ciel était bleu.
+Elias le fixa comme s'il venait de lui demander si le ciel était bleu.
 
 — Oui.
 
@@ -331,7 +331,7 @@ Elias haussa les épaules.
 
 — Qu'est-ce que tu veux dire ?
 
-Elias le regarda.
+Elias le dévisagea.
 
 — Peut-être que quelqu'un a laissé une porte ouverte. Pour lui-même. Pour pouvoir entrer quand il veut.
 
@@ -349,11 +349,11 @@ Il se tourna vers son écran.
 
 Gabriel recula.
 
-Il s'assit sur le lit de camp.
+Il se rassit sur le lit de camp.
 
-Il regarda le badge dans sa main.
+Il fixa le badge dans sa main.
 
-Il regarda les autres.
+Il observa les autres.
 
 Yannick qui soudait.
 
@@ -373,11 +373,11 @@ Cinq contre un algorithme qui savait ce qu'ils allaient faire avant même qu'ils
 
 Il pensa à Solène.
 
-Il pensa à ce qu'elle avait fait.
+Il revit ce qu'elle avait fait.
 
-Il pensa à ce qu'elle avait sacrifié.
+Il mesura ce qu'elle avait sacrifié.
 
-Il pensa à ce qu'elle lui avait demandé de faire.
+Il se souvint de ce qu'elle lui avait demandé de faire.
 
 Il ne savait pas si c'était possible.
 
@@ -415,19 +415,19 @@ Gabriel pensa à sa mère.
 
 Il pensa à la maison.
 
-Il pensa à la chaleur du four, à l'odeur du pain.
+Il se rappela la chaleur du four, à l'odeur du pain.
 
-Il pensa à la façon dont elle le regardait, le matin, quand il partait.
+Il se remémora la façon dont elle le regardait, le matin, quand il partait.
 
-Il pensa à ses mains.
+Ses mains lui revinrent.
 
-Il pensa au croissant qu'il avait mangé dans cette ville, assis sur un banc, le soleil sur son visage.
+Il se rappela le croissant qu'il avait mangé dans cette ville, assis sur un banc, le soleil sur son visage.
 
-Il pensa à la jeune femme qui lisait Orwell.
+Il revit la jeune femme qui lisait Orwell.
 
-Il pensa à ce qu'elle lisait.
+Il se souvint de ce qu'elle lisait.
 
-Il pensa à ce que ça voulait dire.
+Il songea à ce que ça voulait dire.
 
 Il pensa à ce qu'il allait faire.
 
@@ -435,13 +435,13 @@ La peur était là, dans sa poitrine, comme un poids.
 
 Mais il n'était pas incertain.
 
-Il savait ce qu'il devait faire.
+Il était certain de ce qu'il devait faire.
 
 Il savait pourquoi il le faisait.
 
 Il ne savait pas si ça marcherait.
 
-Mais il savait qu'il allait essayer.
+Mais il était résolu à essayer.
 
 — Gabriel.
 
@@ -463,7 +463,7 @@ Elle bougea dans l'obscurité. Il entendit le frottement de ses vêtements contr
 
 — Parce que les gens qui ont peur font attention.
 
-Il pensa à ce que Yannick avait dit.
+Les mots de Yannick lui revinrent.
 
 — Zara.
 
@@ -519,7 +519,7 @@ Elle resta silencieuse un moment.
 
 — Parce que je ne sais pas comment le dire autrement.
 
-Gabriel regarda le plafond.
+Gabriel fixa le plafond.
 
 Les ombres dansaient sur le ciment.
 
@@ -589,7 +589,7 @@ Il pensa à sa mère.
 
 Il pensa à la maison.
 
-Il pensa à tout ce qu'il avait déjà perdu.
+Il compta tout ce qu'il avait déjà perdu.
 
 — Ce n'est pas vrai, dit-il.
 
@@ -619,9 +619,9 @@ Il pensa à Solène.
 
 Il pensa à sa mère.
 
-Il pensa à ce qu'il avait à perdre.
+Il soupesa ce qu'il avait à perdre.
 
-Il pensa à ce qu'il avait à gagner.
+Il mesura ce qu'il avait à gagner.
 
 Il ne savait pas si c'était la peur ou autre chose.
 
