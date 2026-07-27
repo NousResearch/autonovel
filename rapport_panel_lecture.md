@@ -1,6 +1,6 @@
 # RAPPORT DU PANEL DE LECTURE
 
-## « 0.92 — Le Diléviathan » — Christophe Wiest
+## « Déliviathan — Nous sommes les gardiens » — Christophe Wiest
 
 ---
 

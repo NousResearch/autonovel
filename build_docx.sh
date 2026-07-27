@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build .docx of "0.92 — Le Diléviathan" using OfficeCLI
+# Build .docx of "Déliviathan — T1 : Nous sommes les gardiens"
 set -e
 cd /root/autonovel
 BUILD="/tmp/novel_build"
@@ -9,12 +9,12 @@ mkdir -p "$BUILD"
 # Combine all chapters into one markdown
 echo "Combinaison des 24 chapitres..."
 
-OUTFILE="$BUILD/0.92_Le_Dileviathan.md"
+OUTFILE="$BUILD/Deliviathan_Nous_sommes_les_gardiens.md"
 
 # Title page
 cat > "$OUTFILE" << 'TITLE'
 % 0.92
-% Le Diléviathan
+% Déliviathan — Nous sommes les gardiens
 % Christophe Wiest — Juillet 2026
 
 \newpage
@@ -42,23 +42,23 @@ echo "Markdown: $(wc -c < "$OUTFILE") octets"
 # Convert to docx via pandoc
 echo "Generation .docx avec pandoc..."
 cd "$BUILD"
-pandoc "$OUTFILE" -o "0.92_Le_Dileviathan.docx" \
+pandoc "$OUTFILE" -o "Deliviathan_T1_Nous_sommes_les_gardiens.docx" \
     --toc \
     -V toc-title="Table des matières" \
-    2>&1 || pandoc "$OUTFILE" -o "0.92_Le_Dileviathan.docx" 2>&1
+    2>&1 || pandoc "$OUTFILE" -o "Deliviathan_T1_Nous_sommes_les_gardiens.docx" 2>&1
 
 # Try OfficeCLI for better formatting
-if [ -f "0.92_Le_Dileviathan.docx" ]; then
-    cp "0.92_Le_Dileviathan.docx" /root/autonovel/
-    echo "DOCX: /root/autonovel/0.92_Le_Dileviathan.docx"
-    ls -lh /root/autonovel/0.92_Le_Dileviathan.docx
+if [ -f "Deliviathan_T1_Nous_sommes_les_gardiens.docx" ]; then
+    cp "Deliviathan_T1_Nous_sommes_les_gardiens.docx" /root/autonovel/
+    echo "DOCX: /root/autonovel/Deliviathan_T1_Nous_sommes_les_gardiens.docx"
+    ls -lh /root/autonovel/Deliviathan_T1_Nous_sommes_les_gardiens.docx
 fi
 
 # Also try PDF via pandoc with html intermediate
 echo "Tentative PDF via pandoc HTML..."
-pandoc "$OUTFILE" -o "0.92_Le_Dileviathan.pdf" --pdf-engine=wkhtmltopdf 2>&1 && \
-    cp "0.92_Le_Dileviathan.pdf" /root/autonovel/ && \
+pandoc "$OUTFILE" -o "Deliviathan_T1_Nous_sommes_les_gardiens.pdf" --pdf-engine=wkhtmltopdf 2>&1 && \
+    cp "Deliviathan_T1_Nous_sommes_les_gardiens.pdf" /root/autonovel/ && \
     echo "PDF OK" || echo "PDF non disponible"
 
 echo "Fichiers dans /root/autonovel/:"
-ls -lh /root/autonovel/0.92_Le_Dileviathan.* 2>/dev/null || true
+ls -lh /root/autonovel/Deliviathan_T1_Nous_sommes_les_gardiens.* 2>/dev/null || true

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Apply targeted corrections to all 24 chapters of Le Diléviathan.
+Apply targeted corrections to all 24 chapters of Déliviathan (Nous sommes les gardiens).
 Combines 6 transversal fixes + per-chapter top_3_revisions from eval logs.
 """
 import json

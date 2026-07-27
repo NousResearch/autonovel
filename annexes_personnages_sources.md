@@ -1,4 +1,4 @@
-# Annexes du roman *0.92 – Le Diléviathan*
+# Annexes du roman *Déliviathan — Nous sommes les gardiens*
 
 ---
 
@@ -282,7 +282,7 @@
 
 ### Notes d'auteur (footnotes [^1])
 
-#### 1. Le Diléviathan
+#### 1. Le Diléviathan (concept)
 - **Source** : Asma Mhalla, *Cyberpunk* (Seuil, 2026)
 - **Chapitre** : Ch4 [^1]
 - **Importance** : Concept central du roman. Le titre même du Diléviathan est emprunté à Mhalla, qui forge ce mot-valise combinant le Léviathan de Hobbes (l'État autoritaire) et le *digital* (la Big Tech). Le roman explore précisément cette fusion — un pouvoir hybride sans visage dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi. C'est l'ennemi véritable de Gabriel, plus encore que Vernet ou Roussel.
@@ -354,7 +354,7 @@
 
 ### Concepts clés sans référence autonome
 
-#### 15. Le Diléviathan
+#### 15. Le Diléviathan (concept)
 - **Concept central du roman** (titre, Ch4, récurrent)
 - **Importance** : La fusion État-Big Tech en une entité hybride de contrôle. Le pouvoir sans visage qui s'exerce par données et algorithmes. C'est à la fois le système que combat Gabriel et le nom qu'il donne à son combat.
 
@@ -372,4 +372,4 @@
 
 ---
 
-*Rédigé le 21 juillet 2026 — Document annexe au roman 0.92 — Le Diléviathan, Christophe Wiest.*
+*Rédigé le 21 juillet 2026 — Document annexe au roman Déliviathan — Nous sommes les gardiens, Christophe Wiest.*

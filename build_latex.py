@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build LaTeX source and compile PDF for 0.92 — Le Diléviathan."""
+"""Build LaTeX source and compile PDF for Déliviathan — T1 : Nous sommes les gardiens."""
 import os, re, shutil
 
 BASE = "/root/autonovel"
@@ -7,7 +7,7 @@ CHAPTERS_DIR = f"{BASE}/chapters"
 COVERS_DIR = f"{BASE}/covers"
 OUT_DIR = f"{BASE}/typeset"
 OUT_MD = f"{OUT_DIR}/chapters_content.tex"
-OUT_PDF = f"{BASE}/0.92_Le_Dileviathan.pdf"
+OUT_PDF = f"{BASE}/Deliviathan_Nous_sommes_les_gardiens.pdf"
 
 os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -157,7 +157,13 @@ tex = r'''\documentclass[11pt, openany]{book}
 
 {\Huge\textbf{0.92}}\\[0.3in]
 
-{\large\textsc{Le Diléviathan}}\\[0.5in]
+{\large\textsc{Déliviathan}}\\[0.15in]
+
+{\small\textit{— Cycle —}}\\[0.25in]
+
+{\Large Nous sommes les gardiens}\\[0.3in]
+
+{\small\textit{Tome 1}}\\[0.5in]
 
 {\small------\quad* * *\quad------}\\[0.5in]
 

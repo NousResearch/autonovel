@@ -13,7 +13,7 @@ OUT = "/root/autonovel/covers"
 os.makedirs(OUT, exist_ok=True)
 
 ILLUSTRATIONS = [
-    ("cover", "Book cover for a French political thriller titled '0.92 — Le Diléviathan'. Dark blue-black background, the number 0.92 in cold white digital font slightly glitching. Below it: 'Le Diléviathan' in thin sans-serif. A faint silhouette of the La Défense skyline. Neon blue highlights. Surveillance atmosphere. No people. 3:4 ratio. Professional quality."),
+    ("cover", "Book cover for 'Déliviathan — Nous sommes les gardiens' (Tome 1). Dark blue-black background, the number 0.92 in cold white digital font slightly glitching. Below it: 'Déliviathan — Nous sommes les gardiens' in thin sans-serif. A faint silhouette of the La Défense skyline. Neon blue highlights. Surveillance atmosphere. No people. 3:4 ratio. Professional quality."),
     
     ("act1_illusion", "Chapter header illustration: a campaign rally, empty chairs, a microphone stand, blue and red bunting. Abandoned market square at dawn. Political atmosphere. Dark teal and muted red tones. Wide shot. No people."),
     
