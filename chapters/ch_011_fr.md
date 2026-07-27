@@ -9,9 +9,9 @@ La voiture s'arrêta devant un mur de pierre. Zara coupa le moteur. Le silence t
 
 — On marche à partir d'ici, dit-elle.
 
-Gabriel ouvrit la portière. L'air sentait le foin humide et la terre retournée. Ses jambes tremblaient après six heures de route, les virages serrés, les changements de voiture dans des parkings de supermarché déserts. Il claqua la portière. Le bruit rebondit contre la colline.
+Gabriel poussa la portière. L'air sentait le foin humide et la terre retournée. Ses jambes tremblaient après six heures de route, les virages serrés, les changements de voiture dans des parkings de supermarché déserts. Il claqua la portière. Le bruit rebondit contre la colline.
 
-Zara contourna le capot. Elle portait un sac à dos noir, celui qu'elle avait sorti du coffre avant d'abandonner la deuxième voiture dans un champ de maïs. Elle ne regarda pas Gabriel. Elle marcha vers le mur, trouva une brèche, disparut.
+Zara contourna le capot. Elle portait un sac à dos noir, celui qu'elle avait sorti du coffre avant d'abandonner la deuxième voiture dans un champ de maïs. Elle n'accorda pas un regard à Gabriel. Elle marcha vers le mur, trouva une brèche, disparut.
 
 Il la suivit. Ses chaussures glissaient sur les pierres mouillées. L'herbe était haute, trempée de rosée. Ses mollets brûlaient.
 
@@ -23,13 +23,13 @@ Elle poussa la porte. Elle ne grinça pas : elle n'avait plus de gonds. Elle tom
 
 L'odeur le frappa d'abord : foin pourri, pierre froide, poussière. Et quelque chose d'autre, plus ancien : de la suie, des cendres, comme si la maison avait brûlé un jour et qu'on n'avait jamais nettoyé.
 
-Zara sortit une lampe torche de son sac. Le faisceau coupa l'obscurité. Une table. Des chaises renversées. Une cheminée noire de crasse. Des traces de pas dans la poussière : récents, plusieurs paires.
+Zara tira une lampe torche de son sac. Le faisceau coupa l'obscurité. Une table. Des chaises renversées. Une cheminée noire de crasse. Des traces de pas dans la poussière : récents, plusieurs paires.
 
 — Les autres arrivent, dit-elle. On a deux heures avant l'aube.
 
-Gabriel s'assit par terre. Le sol était froid. Il sentait l'humidité traverser son pantalon. Il ne bougea pas.
+Gabriel se laissa tomber par terre. Le sol était froid. L'humidité traversait son pantalon. Il ne bougea pas.
 
-Zara alluma une bougie. La flamme vacilla, jeta des ombres sur les murs. Elle posa la bougie sur la table, puis sortit une carte de son sac : une carte papier, pliée, les bords usés. Elle l'étala.
+Zara alluma une bougie. La flamme vacilla, jeta des ombres sur les murs. Elle déposa la bougie sur la table, puis extirpa une carte de son sac : une carte papier, pliée, les bords usés. Elle l'étala.
 
 — Demain, on va devoir se déplacer. Loin. Hors de France, peut-être.
 
@@ -47,7 +47,7 @@ Gabriel se souvint de Malik. La dernière fois qu'il l'avait vu, c'était dans l
 
 — Il va parler ?
 
-Zara leva les yeux. La flamme de la bougie dansait dans ses pupilles.
+Zara leva la tête. La flamme de la bougie dansait dans ses pupilles.
 
 — Tout le monde parle, Gabriel. C'est une question de temps.
 
@@ -59,7 +59,7 @@ Les autres arrivèrent à l'aube. Étienne entra le premier, les épaules rentr�
 
 Le bébé pleurait. Un son aigu, régulier, comme une alarme.
 
-Étienne s'assit à la table. Il posa le talkie-walkie devant lui. Il le regarda longtemps.
+Étienne s'assit à la table. Il cala le talkie-walkie devant lui. Il le fixa longtemps.
 
 — Il ne répond plus, dit-il.
 
@@ -77,7 +77,7 @@ Gabriel attendit. Personne ne parla.
 
 — Comment ça ?
 
-Étienne le regarda. Ses yeux étaient vides.
+Étienne le dévisagea. Ses yeux étaient vides.
 
 — Tu sais ce qui fait plus mal qu'un coup ? demanda-t-il. L'incertitude. Ils mettent Malik dans une cellule. Ils ne le touchent pas. Ils lui donnent à manger, à boire. Ils sont polis. Ils lui disent : *On sait que tu vas parler. C'est juste une question de temps. Plus tu attends, plus ça devient difficile pour toi. Pour ta famille.* Et ils laissent le silence faire le travail.
 
@@ -105,7 +105,7 @@ Elle désigna la pièce d'un geste large. La poussière. Les planches. Le bébé
 
 ---
 
-Gabriel s'assit à l'écart. Près de la fenêtre condamnée. Il regardait les planches, les clous rouillés, la lumière qui filtrait par les interstices.
+Gabriel observait les planches, les clous rouillés, la lumière qui filtrait par les interstices.
 
 Il écoutait.
 
@@ -131,21 +131,21 @@ Solène et Zara se disputaient. Leurs voix montaient, se croisaient, se heurtaie
 
 — On est déjà aveugles.
 
-Étienne n'intervenait pas. Il regardait le talkie-walkie. Il le tournait entre ses doigts. Il le posait. Le reprenait.
+Étienne n'intervenait pas. Il fixait le talkie-walkie. Il le tournait entre ses doigts. Il le posait. Le reprenait.
 
 — On peut pas décider maintenant, dit-il enfin. Pas comme ça. Pas à jeun. Il faut manger. Il faut dormir. Ensuite, on décide.
 
-Il se leva. Il sortit. La porte tomba derrière lui.
+Il se dressa. Il quitta la pièce. La porte tomba derrière lui.
 
 Le silence revint. Le bébé s'était endormi.
 
-Gabriel resta assis près de la fenêtre. Il regardait la poussière danser dans les rayons de lumière.
+Gabriel demeurait assis près de la fenêtre. Il suivait des yeux la poussière qui dansait dans les rayons de lumière.
 
-Il pensa à la tour. À la salle des serveurs. À Malik qui était resté pour effacer les logs. À ce qu'il avait dit : *Vous partez. Je reste.*
+Il revit la tour. La salle des serveurs. Malik qui était resté pour effacer les logs. Ce qu'il avait dit : *Vous partez. Je reste.*
 
-Il pensa à son nom. À son visage. À sa mère à Nice.
+Il songea à son nom. À son visage. À sa mère à Nice.
 
-Il pensa à lui-même. À sa campagne. Aux meetings. Aux interviews. Aux articles. À la photo de lui sur les affiches, avec le sourire confiant, les yeux qui regardaient droit devant.
+Son esprit dériva vers lui-même. Sa campagne. Les meetings. Les interviews. Les articles. La photo de lui sur les affiches, avec le sourire confiant, les yeux qui regardaient droit devant.
 
 Il avait cru que ça servait à quelque chose. Que son nom, sa voix, son histoire : que tout ça comptait.
 
@@ -159,7 +159,7 @@ Il avait pris leur couverture. Il avait attiré l'attention. Il avait fait son d
 
 Et maintenant Malik était dans une cellule quelque part, et sa mère à Nice était peut-être déjà en train de recevoir un appel.
 
-Gabriel regarda ses mains. Elles tremblaient un peu.
+Gabriel contempla ses mains. Elles tremblaient un peu.
 
 ---
 
@@ -193,7 +193,7 @@ Il trouva Étienne dehors, assis sur un muret de pierre sèche. Le vieil homme f
 
 — C'est pour ça que je dois partir.
 
-Étienne le regarda. Sous ses paupières lourdes, ses yeux restaient vifs.
+Étienne l'observa. Sous ses paupières lourdes, ses yeux restaient vifs.
 
 — On a toujours été des cibles, Gabriel. La question, c'est pas de savoir si on est visibles. La question, c'est de savoir si on est des cibles qui comptent.
 
@@ -201,15 +201,15 @@ Il marqua une pause.
 
 — Tu comptes encore. Mais seulement si tu arrêtes de penser comme un candidat et que tu commences à penser comme une arme.
 
-Gabriel resta silencieux. Les mots lui glissaient dessus comme l'eau sur la pierre.
+Gabriel se tut. Les mots lui glissaient dessus comme l'eau sur la pierre.
 
 — Je sais pas ce que ça veut dire, dit-il.
 
 — Tu vas apprendre.
 
-Étienne se leva. Il rentra dans la ferme. La porte tomba derrière lui.
+Étienne se dressa. Il rentra dans la ferme. La porte tomba derrière lui.
 
-Gabriel resta assis sur le muret.
+Gabriel demeura assis sur le muret.
 
 ---
 
@@ -217,7 +217,7 @@ Les heures passèrent. Le ciel gris ne changea pas. Pas de soleil. Pas de pluie.
 
 Gabriel marcha. Il fit le tour de la ferme. Un puits bouché. Un hangar effondré. Des ruches abandonnées, les cadres vides, la cire durcie. Un champ labouré il y a longtemps, les sillons à moitié effacés par les herbes.
 
-Il s'assit sur un rocher. Il regarda les collines.
+Il s'installa sur un rocher. Il balaya les collines du regard.
 
 Rien. Pas de voitures. Pas d'avions. Pas de bruit de moteur. Pas de ronronnement de data center dans le lointain. Juste le vent. Juste les pierres. Juste les arbres qui pliaient sous la brise.
 
@@ -225,7 +225,7 @@ Il avait grandi à Paris. Il avait toujours vécu dans le bruit. Les sirènes, l
 
 Mais ici, le silence était différent. Ce n'était pas un vide. C'était une présence. Quelque chose qui écoutait.
 
-Il pensa à son grand-père.
+Son grand-père lui revint.
 
 L'atelier d'imprimerie, rue des Francs-Bourgeois. L'odeur de l'encre et du papier. La presse mécanique, lourde, noire, qui cognait contre le sol à chaque tirage. Son grand-père qui travaillait en silence, les mains tachées, les yeux fixés sur la page qui se remplissait.
 
@@ -237,17 +237,17 @@ Mais les mots étaient restés. Quelque part. Dans la tête des gens qui les ava
 
 Gabriel se demanda ce que son grand-père aurait fait, à sa place. S'il aurait parlé sur la place publique. S'il aurait attiré l'attention. S'il aurait accepté d'être un symbole.
 
-Ou s'il serait resté dans l'ombre, à imprimer des mots que personne ne lirait, parce que c'était la seule chose qu'il savait faire.
+Ou s'il serait resté dans l'ombre, à imprimer des mots que personne ne lirait, parce que c'était la seule chose qu'il maîtrisait.
 
 Le soleil commença à descendre derrière les collines. Le ciel prit une couleur cuivrée, puis violette, puis noire.
 
 Gabriel ne bougea pas.
 
-Il regarda les étoiles apparaître une par une. D'abord les plus brillantes. Puis les autres. Puis toutes.
+Il vit les étoiles apparaître une par une. D'abord les plus brillantes. Puis les autres. Puis toutes.
 
 Il n'avait pas vu les étoiles depuis longtemps. À Paris, elles étaient invisibles, noyées dans la pollution lumineuse. Ici, elles étaient partout. Des milliers. Des millions.
 
-Il pensa à ce que Lucien avait dit. *Le jeu n'existe plus.*
+Les mots de Lucien résonnèrent en lui. *Le jeu n'existe plus.*
 
 Peut-être que c'était vrai. Peut-être que le jeu n'avait jamais existé. Peut-être que tout ça : la campagne, les meetings, les interviews, les affiches : n'avait été qu'une distraction. Un bruit de fond. Un moyen de l'occuper pendant que le vrai travail se faisait ailleurs.
 
@@ -261,7 +261,7 @@ Il n'avait pas de réponse.
 
 ---
 
-Quelque chose bougea dans l'obscurité. Un bruit de pas sur les pierres. Zara s'approcha. Elle s'assit à côté de lui, sans parler.
+Quelque chose bougea dans l'obscurité. Un bruit de pas sur les pierres. Zara s'approcha. Elle s'installa à côté de lui, sans parler.
 
 Ils restèrent longtemps comme ça. Le vent soufflait. Les étoiles tournaient lentement au-dessus d'eux.
 
@@ -275,7 +275,7 @@ Ils restèrent longtemps comme ça. Le vent soufflait. Les étoiles tournaient l
 
 Zara ne répondit pas. Elle tira quelque chose de sa poche : une barre de céréales, emballage froissé. Elle la tendit à Gabriel.
 
-Il la prit. Il la regarda. Il ne l'ouvrit pas.
+Il la prit. Il l'examina. Il ne la déballa pas.
 
 — Tu veux savoir ce que je faisais avant ? demanda Zara.
 
@@ -319,7 +319,7 @@ Gabriel sentit un froid lui monter le long de la colonne.
 
 — Personne n'a rien su. C'était dans les conditions générales. Personne ne lit les conditions générales.
 
-Zara se leva. Elle regarda les étoiles.
+Zara se dressa. Elle fixa les étoiles.
 
 — Je suis partie. J'ai emporté les données. Je les ai données à des journalistes. Personne n'a publié. Trop risqué. Trop compliqué. Trop de pression des avocats.
 
@@ -333,37 +333,37 @@ Elle se tourna vers Gabriel.
 
 Elle rentra dans la ferme. Ses pas crissaient sur les pierres.
 
-Gabriel resta seul. La barre de céréales dans sa main. Les étoiles au-dessus de lui. Le vent qui soufflait.
+Gabriel demeura seul. La barre de céréales dans sa main. Les étoiles au-dessus de lui. Le vent qui soufflait.
 
 ---
 
-Il ouvrit la barre. Il mordit dedans. C'était sec, sucré, sans goût.
+Il déchira l'emballage. Il mordit dedans. C'était sec, sucré, sans goût.
 
 Il mâcha lentement. Il avala.
 
-Il pensa à ce que Zara avait dit. Aux algorithmes. Aux prédictions. Aux assurances.
+Les paroles de Zara lui revinrent. Aux algorithmes. Aux prédictions. Aux assurances.
 
-Il pensa à tout ce qu'il avait fait en ligne. Toutes ses recherches. Tous ses messages. Tous ses likes.
+Il mesura tout ce qu'il avait fait en ligne. Toutes ses recherches. Tous ses messages. Tous ses likes.
 
-Quelqu'un les avait lus. Quelqu'un les avait vendus. Quelqu'un avait su des choses sur lui qu'il ne savait pas lui-même.
+Quelqu'un les avait lus. Quelqu'un les avait vendus. Quelqu'un avait su des choses sur lui qu'il ignorait lui-même.
 
 Et maintenant Malik était dans une cellule, et sa mère à Nice était peut-être déjà en train de recevoir un appel, et les algorithmes tournaient, tournaient, tournaient, et personne ne pouvait les arrêter.
 
 Gabriel finit la barre. Il froissa l'emballage. Il le mit dans sa poche.
 
-Il regarda les étoiles encore un moment.
+Il leva les yeux vers les étoiles encore un moment.
 
-Puis il se leva. Il rentra dans la ferme.
+Puis il se redressa. Il rentra dans la ferme.
 
 La bougie brûlait encore. Les autres étaient endormis, enroulés dans des couvertures, le bébé contre la poitrine de sa mère. Étienne dormait la bouche ouverte, le talkie-walkie serré dans sa main.
 
-Zara était assise près de la fenêtre. Elle ne dormait pas. Elle regardait le noir.
+Zara était assise près de la fenêtre. Elle ne dormait pas. Elle scrutait le noir.
 
-Gabriel s'assit en face d'elle. Il posa ses mains sur la table.
+Gabriel prit place en face d'elle. Il plaqua ses mains sur la table.
 
 — Qu'est-ce qu'on fait demain ? demanda-t-il.
 
-Zara le regarda longtemps.
+Zara plongea son regard dans le sien longtemps.
 
 — On continue, dit-elle.
 
@@ -375,7 +375,7 @@ Elle souffla la bougie.
 
 L'obscurité tomba.
 
-Gabriel resta dans le noir, les mains à plat sur la table, à écouter le souffle des dormeurs, le vent dans les arbres, le silence des collines.
+Gabriel demeura dans le noir, les mains à plat sur la table, à écouter le souffle des dormeurs, le vent dans les arbres, le silence des collines.
 
 Quelque part, dans une cellule, Malik parlait peut-être déjà.
 
@@ -387,4 +387,4 @@ Mais ça n'avait plus d'importance.
 
 Ce qui comptait, c'était ce qu'il allait faire maintenant.
 
-Et il ne savait pas encore ce que c'était.
+Et il ignorait encore ce que c'était.
