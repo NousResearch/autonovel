@@ -14,9 +14,11 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
-JUDGE_MODEL = os.environ.get("AUTONOVEL_JUDGE_MODEL", "claude-sonnet-4-6")
-API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-API_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
+from llm_config import resolve as _resolve_llm
+_LLM = _resolve_llm("judge", default="claude-sonnet-4-6")
+JUDGE_MODEL = _LLM.model
+API_KEY = _LLM.api_key
+API_BASE = _LLM.api_base
 CHAPTERS_DIR = BASE_DIR / "chapters"
 
 def call_model(prompt, max_tokens=1500):

@@ -31,9 +31,11 @@ load_dotenv(BASE_DIR / ".env")
 
 # Judge uses Opus 4.6 (harsh, critical). Writer uses Sonnet 4.6 (fast, long context).
 # Intentionally different to avoid self-congratulation.
-JUDGE_MODEL = os.environ.get("AUTONOVEL_JUDGE_MODEL", "claude-opus-4-6")
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-API_BASE_URL = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
+from llm_config import resolve as _resolve_llm
+_LLM = _resolve_llm("judge", default="claude-opus-4-6")
+JUDGE_MODEL = _LLM.model
+ANTHROPIC_API_KEY = _LLM.api_key
+API_BASE_URL = _LLM.api_base
 
 # Beta header to unlock 1M context window on both Opus 4.6 and Sonnet 4.6
 ANTHROPIC_BETA = "context-1m-2025-08-07"

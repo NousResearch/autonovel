@@ -18,9 +18,11 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
-WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6-20250217")
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-API_BASE_URL = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
+from llm_config import resolve as _resolve_llm
+_LLM = _resolve_llm("writer", default="claude-sonnet-4-6-20250217")
+WRITER_MODEL = _LLM.model
+ANTHROPIC_API_KEY = _LLM.api_key
+API_BASE_URL = _LLM.api_base
 ANTHROPIC_BETA = "context-1m-2025-08-07"
 
 
