@@ -1,7 +1,11 @@
-# Chapitre 4 : Le Boîtier Noir
+# Le Boîtier Noir
+> *« Le pouvoir est désormais bicéphale et mutagène. Léviathan a deux têtes, l'une orchestre le chaud pendant que l'autre code le système. »*
+> 
+> — Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire (Seuil, 2025)*
+
 *Mai, J-45, un mois et demi avant l'élection*
 
-> **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2026). Dans son essai, Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.
+> **Note de l'auteur.** Le terme *Diléviathan* est emprunté à Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2025). Dans son essai, Asma Mhalla forge ce mot-valise pour décrire la fusion de l'État autoritaire (le Léviathan de Hobbes) et des géants de la Big Tech (le *digital*) en une seule entité de contrôle : un pouvoir hybride, sans visage, dont la souveraineté s'exerce par la donnée et l'algorithme plutôt que par la loi et la force. Ce roman s'inspire directement de sa grille d'analyse.
 
 Gabriel compta les fissures au plafond.
 
@@ -286,5 +290,3 @@ Dehors, les lampadaires brûlaient.
 Dedans, quelque chose changeait.
 
 Il n'était plus seul.
-
-[^1]: **Note de l'auteur.** Le terme *Dileviathan* est emprunte a Asma Mhalla, *Cyberpunk* (Seuil, 2026). Mhalla forge ce mot-valise pour decrire la fusion de l'Etat autoritaire (le Leviathan de Hobbes) et des geants de la Big Tech (le *digital*) en une seule entite de controle : un pouvoir hybride, sans visage, dont la souverainete s'exerce par la donnee et l'algorithme plutot que par la loi et la force.

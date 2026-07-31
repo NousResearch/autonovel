@@ -1,4 +1,8 @@
-# Chapitre 19 : Le Virus
+# Le Virus
+> *« Ce ne sont pas les machines qui ont changé le monde, mais les idées et les hommes qui les contrôlent. »*
+> 
+> — Norbert Wiener, *The Human Use of Human Beings (Houghton Mifflin, 1950)*
+
 *Juin, J-0, soir de l'élection*
 
 Les trois premiers jours, sa mère ne posa aucune question.

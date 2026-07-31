@@ -1,4 +1,8 @@
-# Chapitre 10 : Le Fantôme dans la Machine
+# Le Fantôme dans la Machine
+> *« Que peut faire un ordinateur ? Tout dépend de ce qu'on y met. »*
+> 
+> — Joseph Weizenbaum, *Computer Power and Human Reason (W.H. Freeman, 1976)*
+
 *Juin, J-14, deux semaines avant l'élection*
 
 La tour radio se dressait au sommet d'une colline que personne ne cultivait plus. Les ronces avaient mangé le chemin d'accès. Les poteaux électriques penchaient comme des ivrognes. Gabriel avait dû se garer à cinq cents mètres et marcher dans l'herbe mouillée, ses chaussures de ville s'enfonçant dans la terre rouge.

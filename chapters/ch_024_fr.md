@@ -1,4 +1,8 @@
-# Chapitre 24 : Le Cahier
+# Le Cahier
+> *« L'unique singularité qui nous reste est celle de nous tenir intérieurement debout, fragile chemin qui sera le nôtre pour transformer l'emprise en pouvoir. »*
+> 
+> — Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire*
+
 *Juin, J+5, cinq jours après l'élection*
 
 La première semaine passa comme une respiration.

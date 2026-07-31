@@ -1,4 +1,8 @@
-# Chapitre 1 : Soixante-Douze
+# Soixante-Douze
+> *« Le problème c'est que le prix du pain, la sécurité, la santé, tout dépend d'une croissance qui ne peut pas être infinie. »*
+> 
+> — Albert Camus, *Discours de Suède*, 1958
+
 *Avril, J-63, deux mois avant l'élection*
 
 Le marché de Saint-Étienne sentait le café brûlé et les croissants réchauffés. Gabriel Moreau serrait des mains depuis deux heures, la paume déjà moite sous la toile bleue du chapiteau. Le boulanger du stand **8** lui parlait des prix de l'électricité: trente pour cent d'augmentation en un an, ses factures qui doublaient, son fils qui cherchait du travail à Lyon.
@@ -12,9 +16,9 @@ Roussel secoua la tête, les doigts encore enfarinés.
 
 — On nous écoute depuis vingt ans. On veut quelqu'un qui parle.
 
-Gabriel hocha la tête. Il avait entendu ça aussi, trente-deux fois depuis ce matin. Il posa la main sur l'épaule du boulanger: un geste rode par dix ans de meetings, mais dont la chaleur, contre toute attente, restait sincère. Les deux pouvaient coexister.
+Gabriel hocha la tête. Il avait entendu ça aussi, trente-deux fois depuis ce matin. Il posa la main sur l'épaule du boulanger: un geste rodé par dix ans de meetings, mais dont la chaleur, contre toute attente, restait sincère. Les deux pouvaient coexister.
 
-— Alors je parlerai. Mais d'abord, je termine ma tournée de pains au chocolat. Vous les faites encore avec du beurre?
+— Alors je parlerai. Mais d'abord, je termine ma dégustation de pains au chocolat. Vous les faites encore avec du beurre?
 
 Roussel sourit malgré lui. C'était quelque chose. La fille du boulanger, six ou sept ans, tirait sur la manche de son père. Ses doigts collaient de confiture de fraise. Gabriel s'accroupit devant elle.
 
@@ -121,12 +125,12 @@ Elle lui tendit son téléphone. L'écran affichait son fil X/Twitter, actualis�
 
 — Scrolle.
 
-Il scrolled. Les commentaires défilaient:
+Il scrollait. Les commentaires défilaient:
 *traître*,
 *vendu*,
 *encore un politicien qui ment*
 
-. Mille deux cents réactions en vingt minutes. Des partages. Des citations. Le hashtag #MoreauCasseLesVieux commençait à apparaître.
+ Mille deux cents réactions en vingt minutes. Des partages. Des citations. Le hashtag #MoreauCasseLesVieux commençait à apparaître.
 
 — Je n'ai jamais dit ça, dit Gabriel.
 
@@ -142,7 +146,7 @@ Il scrolled. Les commentaires défilaient:
 
 Il lança la vidéo. Son visage, ses gestes, sa voix. Les mots étaient différents: pas beaucoup, juste assez.
 *Réformer* devenu *couper*.
-*Adapter* devenu *supprimer*. Le sens glissait, imperceptiblement, comme une porte qui dérive de ses gonds.
+*Adapter* devenu *supprimer*. Le sens glissait, imperceptiblement, comme une ombre qui s'étire à la fin du jour.
 
 Il appuya sur *Répondre*. Tapa:
 *Je n'ai jamais dit ça. La vidéo est modifiée. Voici le discours original.*

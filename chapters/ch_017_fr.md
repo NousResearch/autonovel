@@ -1,4 +1,8 @@
-# Chapitre 17 : Le Piège
+# Le Piège
+> *« La servitude volontaire est le piège où nous nous prenons nous-mêmes. »*
+> 
+> — Étienne de La Boétie, *Discours de la servitude volontaire*, 1576
+
 *Juin, J-3, trois jours avant l'élection*
 
 Le parking sentait l'essence et le béton humide.

@@ -1,4 +1,8 @@
-# Chapitre 11 : Le Miroir Brûlant
+# Le Miroir Brûlant
+> *« Le nouveau totalitarisme ne se cache pas dans des camps, mais dans nos interfaces et nos réseaux. »*
+> 
+> — Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire*
+
 *Juin, J-12, deux semaines avant l'élection*
 
 > **Note de l'auteur.** Le « miroir brûlant » est une métaphore utilisée par certains théoriciens de la surveillance pour décrire le moment où un système de contrôle devient visible à ceux qu'il contrôle. Comme un miroir qui reflète la lumière du soleil sur un point précis, la surveillance concentre l'attention là où elle devrait rester invisible. Quand le miroir brûle, c'est que le système a échoué à se cacher.

@@ -1,4 +1,8 @@
-# Chapitre 14 : Le prix de l'attention
+# Le prix de l'attention
+> *« La démocratie est devenue la dictature des flux permanents — un flux chasse l'autre, rien ne se vaut, le citoyen devient drogué du contenu. »*
+> 
+> — Asma Mhalla, *Conférence Cyberpunk*
+
 *Juin, J-9, neuf jours avant l'élection*
 
 Le cabinet d'avocats sentait le papier neuf et le désinfectant. Gabriel attendait dans une salle aux murs gris, une fenêtre unique donnant sur une cour intérieure où personne ne marchait. L'avocate s'appelait Delphine Chassagne. Elle était venue du bureau que l'Archipel avait à Lyon : une femme d'une cinquantaine d'années, les cheveux courts, les lunettes posées bas sur le nez.

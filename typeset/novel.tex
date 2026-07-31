@@ -9,6 +9,24 @@
 \usepackage{titlesec}
 \usepackage{hyperref}
 \usepackage{lettrine}
+\usepackage{csquotes}
+\usepackage{longtable}
+\usepackage[T1]{fontenc}
+\usepackage{eso-pic}
+\renewcommand{\contentsname}{Sommaire}
+
+% Shorter footnote rule (from left to half page)
+\renewcommand{\footnoterule}{\vspace*{-3pt}\noindent\hrule width 0.5\textwidth\vspace*{2.6pt}}
+
+% Suppress chapter numbers from TOC
+\makeatletter
+\renewcommand{\l@chapter}[2]{%
+  \@dottedtocline{0}{0em}{0em}{\textnormal{#1}}{\textnormal{#2}}%
+}
+\makeatother
+
+% No blank pages anywhere
+\let\cleardoublepage\clearpage
 
 \setstretch{1.12}
 \setlength{\parindent}{1.5em}
@@ -17,7 +35,7 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE]{\small\textsc{Déliviathan}}
+\fancyhead[LE]{\small\textsc{Diléviathan}}%
 \fancyhead[RO]{\small\textit{\leftmark}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0pt}
@@ -40,13 +58,13 @@
   {\vspace*{1in}\footnotesize\textsc{chapitre \thechapter}}
   {4pt}
   {\Large\itshape}
-  [\vspace{8pt}{\small--- $\diamond$ ---}\vspace{0.5in}]
+  [\vspace{8pt}{\small--- * * * ---}\vspace{0.5in}]
 
 \titlespacing*{\chapter}{0pt}{0pt}{0pt}
 \renewcommand{\chaptermark}[1]{\markboth{#1}{}}
 
 \hypersetup{
-  pdftitle={Déliviathan — Nous sommes les gardiens},
+  pdftitle={Diléviathan — Nous sommes les gardiens},
   pdfauthor={Christophe Wiest},
   pdfsubject={Roman},
   hidelinks
@@ -54,13 +72,13 @@
 
 \begin{document}
 
-\frontmatter
-
-% Cover page
+% Cover page — full bleed (eso-pic places at absolute page coordinates)
 \thispagestyle{empty}
-\newgeometry{margin=0pt}
-\noindent\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{/root/autonovel/covers/cover.png}
-\restoregeometry
+\null
+\AddToShipoutPictureFG*{%
+  \AtPageLowerLeft{%
+    \includegraphics[width=\paperwidth,height=\paperheight]{/root/autonovel/covers/cover.png}}%
+}
 \clearpage
 
 % Title page
@@ -68,19 +86,13 @@
 \begin{center}
 \vspace*{2in}
 
-{\Huge\textbf{0.92}}\\[0.3in]
+{\Huge\textbf{DILÉVIATHAN}}\\[0.3in]
 
-{\large\textsc{Déliviathan}}\\[0.15in]
+{\Huge\itshape Nous sommes les gardiens}\\[0.3in]
 
-{\small\textit{— Cycle —}}\\[0.25in]
+{\small\itshape Tome 1}\\[0.5in]
 
-{\Large Nous sommes les gardiens}\\[0.3in]
-
-{\small\textit{Tome 1}}\\[0.5in]
-
-{\small------\quad$\diamond$\quad------}\\[0.5in]
-
-{\large\textit{Roman}}\\[1in]
+{\small--- * * * ---}\\[0.5in]
 
 {\Large Christophe Wiest}\\[1.5in]
 
@@ -88,20 +100,70 @@
 \clearpage
 
 % Table of contents
+\bgroup
+\makeatletter
+\renewcommand{\numberline}[1]{}
+\makeatother
 \tableofcontents
+\egroup
 \clearpage
 
-\mainmatter
+% Preface — one page
+\pagenumbering{arabic}
+\thispagestyle{plain}
+\chapter*{Note de l'auteur}
+\addcontentsline{toc}{chapter}{Note de l'auteur}
+
+\small
+
+Ce roman est une fiction. Les mécanismes qu'il décrit ne le sont pas : saturation cognitive, fusion de l'État et des géants de la technologie, dissolution du débat public dans le flux algorithmique.
+
+\medskip
+
+L'idée du \textit{Diléviathan} me vient des travaux d'Asma Mhalla, politologue et autrice de \textit{Cyberpunk : Le nouveau système totalitaire} (Seuil, 2026). Elle forge ce mot-valise en contractant \textit{digital} et \textit{Léviathan}. Il désigne l'alliance du \textit{Big State} et du \textit{Big Tech} : un pouvoir hybride qui ne s'exerce plus par la loi mais par l'architecture des systèmes qui captent notre attention, formatent nos perceptions, court-circuitent notre capacité à penser seuls.
+
+\medskip
+
+Le \textit{Diléviathan}, c'est le moment où la politique devient une fonctionnalité applicative. Où chaque citoyen est électeur, produit et soldat d'une guerre cognitive continue. Où la démocratie garde sa forme, urnes, campagnes, débats, mais perd sa substance, remplacée par un simulacre administré depuis des data-centers.
+
+\medskip
+
+Ce roman transpose ces idées dans une France présidentielle de 2027. Gabriel Moreau est un candidat qui découvre que le jeu est truqué depuis le début. Ce n'est pas un héros. C'est un homme qui refuse de consentir. Les concepts sont d'Asma Mhalla, qui nous invite à regarder ce qui est déjà là. Que ce livre reste une fiction.
+
+\clearpage
+
+% Colophon page
+\thispagestyle{empty}
+\null\vfill
+\begin{center}
+\small\itshape
+Ce texte a été écrit avec l'aide d'une intelligence artificielle Open Source — Mistral NeMo. L'histoire, les idées et les mots sont miens ; la machine m'assistait pour construire un arc romanesque cohérent.
+\end{center}
+\vfill
+\begin{center}
+\textbf{Christophe Wiest}\\[2pt]
+\small Juillet 2026
+\end{center}
+\vfill
+
+\makeatletter\@mainmattertrue\makeatother
 
 \input{chapters_content.tex}
 
 \backmatter
 
+% Closing page
 \thispagestyle{empty}
 \vspace*{3in}
 \begin{center}
-{\small------\quad$\diamond$\quad------}\\[0.3in]
+{\small------\quad* * *\quad------}\\[0.3in]
 {\small\textit{Les graines poussaient.}}
 \end{center}
+\clearpage
+
+% Annexes
+\chapter*{Annexes}
+\addcontentsline{toc}{chapter}{Annexes}
+\input{/root/autonovel/typeset/annexes_content.tex}
 
 \end{document}

@@ -10,7 +10,7 @@ OUTFILE="$BUILD/0.92.md"
 # Title
 cat > "$OUTFILE" << 'TITLE'
 % 0.92
-% Déliviathan — Nous sommes les gardiens
+% Diléviathan — Nous sommes les gardiens
 % Christophe Wiest — Juillet 2026
 
 \newpage

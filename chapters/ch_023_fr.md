@@ -1,4 +1,8 @@
-# Chapitre 23 : La Cage
+# La Cage
+> *« La surveillance est le business model de l'internet. »*
+> 
+> — Bruce Schneier, *Data and Goliath (W. W. Norton, 2015)*
+
 *Juin, J+4, quatre jours après l'élection*
 
 Le sol était froid sous ses pieds nus.

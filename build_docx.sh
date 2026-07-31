@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build .docx of "Déliviathan — T1 : Nous sommes les gardiens"
+# Build .docx of "Diléviathan — T1 : Nous sommes les gardiens"
 set -e
 cd /root/autonovel
 BUILD="/tmp/novel_build"
@@ -14,7 +14,7 @@ OUTFILE="$BUILD/Deliviathan_Nous_sommes_les_gardiens.md"
 # Title page
 cat > "$OUTFILE" << 'TITLE'
 % 0.92
-% Déliviathan — Nous sommes les gardiens
+% Diléviathan — Nous sommes les gardiens
 % Christophe Wiest — Juillet 2026
 
 \newpage

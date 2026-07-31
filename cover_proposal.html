@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diléviathan — Couverture</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; background: #0a0a0f;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .cover {
+    width: 794px; height: 1123px; /* A4 at 96dpi */
+    position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 30% 20%, #0d1b2a 0%, #0a0a12 40%, #050510 100%);
+    box-shadow: 0 0 60px rgba(0,0,0,0.8);
+  }
+
+  /* City skyline overlay */
+  .cityscape {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 45%; opacity: 0.15;
+    background:
+      /* Tour VIVRE centrale */
+      linear-gradient(180deg, transparent 0%, rgba(0,200,255,0.08) 30%, rgba(0,200,255,0.02) 100%) no-repeat 50% 0 / 80px 80%,
+      /* Silhouettes */
+      repeating-linear-gradient(90deg,
+        transparent 0px, transparent 12px,
+        rgba(10,25,40,0.3) 12px, rgba(10,25,40,0.3) 14px,
+        transparent 14px, transparent 18px,
+        rgba(10,25,40,0.5) 18px, rgba(10,25,40,0.5) 20px,
+        transparent 20px, transparent 25px,
+        rgba(5,15,30,0.4) 25px, rgba(5,15,30,0.4) 27px,
+        transparent 27px, transparent 32px,
+        rgba(10,25,40,0.3) 32px, rgba(10,25,40,0.3) 35px,
+        transparent 35px, transparent 40px
+      );
+    mask-image: linear-gradient(to top, black 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 60%, transparent 100%);
+  }
+
+  /* Circuit board traces */
+  .circuits {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    opacity: 0.06;
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 30px, rgba(0,200,255,0.3) 30px, rgba(0,200,255,0.3) 31px),
+      repeating-linear-gradient(90deg, transparent, transparent 35px, rgba(0,200,255,0.2) 35px, rgba(0,200,255,0.2) 36px),
+      repeating-linear-gradient(45deg, transparent, transparent 60px, rgba(0,200,255,0.1) 60px, rgba(0,200,255,0.1) 61px);
+  }
+
+  /* The Eye — VIVRE logo stylized */
+  .eye {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 180px; height: 100px;
+    border: 1.5px solid rgba(0,200,255,0.08);
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(0,200,255,0.05), inset 0 0 40px rgba(0,200,255,0.03);
+  }
+  .eye::after {
+    content: ''; position: absolute;
+    top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 12px; height: 12px;
+    background: rgba(0,200,255,0.06);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(0,200,255,0.1);
+  }
+
+  /* Scan line effect */
+  .scanlines {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(0deg,
+      transparent, transparent 2px,
+      rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px
+    );
+    pointer-events: none;
+  }
+
+  /* Content layers */
+  .content {
+    position: relative; z-index: 10;
+    display: flex; flex-direction: column;
+    justify-content: space-between;
+    height: 100%; padding: 80px 60px 50px;
+  }
+
+  .top-section {
+    text-align: center;
+  }
+
+  .cycle-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px; letter-spacing: 6px; text-transform: uppercase;
+    color: rgba(0,200,255,0.4);
+    margin-bottom: 30px;
+  }
+
+  .title-main {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 62px;
+    letter-spacing: 12px;
+    text-transform: uppercase;
+    color: #00ccff;
+    text-shadow:
+      0 0 10px rgba(0,200,255,0.8),
+      0 0 30px rgba(0,200,255,0.4),
+      0 0 60px rgba(0,200,255,0.2),
+      2px 0 0 rgba(255,0,100,0.3),
+      -1px 0 0 rgba(0,100,255,0.3);
+    margin-bottom: 8px;
+    line-height: 1.1;
+  }
+
+  .title-main .accent {
+    color: rgba(255,60,120,0.3);
+    text-shadow: none;
+  }
+
+  .subtitle-container {
+    margin-top: 15px;
+  }
+
+  .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 26px;
+    color: rgba(200,220,240,0.85);
+    letter-spacing: 4px;
+    text-shadow: 0 0 20px rgba(0,200,255,0.15);
+  }
+
+  .volume {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: rgba(0,200,255,0.25);
+    margin-top: 12px;
+  }
+
+  .divider {
+    width: 60px; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(0,200,255,0.3), transparent);
+    margin: 20px auto;
+  }
+
+  .bottom-section {
+    text-align: center;
+  }
+
+  .author {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 22px;
+    color: rgba(200,220,240,0.6);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .author-divider {
+    width: 40px; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(0,200,255,0.15), transparent);
+    margin: 12px auto;
+  }
+
+  .small-note {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 7px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(0,200,255,0.15);
+  }
+
+  /* Top-right corner detail */
+  .corner-detail {
+    position: absolute; top: 30px; right: 30px;
+    width: 40px; height: 40px;
+    border-top: 1px solid rgba(0,200,255,0.06);
+    border-right: 1px solid rgba(0,200,255,0.06);
+  }
+  .corner-detail-bl {
+    position: absolute; bottom: 30px; left: 30px;
+    width: 40px; height: 40px;
+    border-bottom: 1px solid rgba(0,200,255,0.06);
+    border-left: 1px solid rgba(0,200,255,0.06);
+  }
+
+  /* RGB glitch line */
+  .glitch-line {
+    position: absolute; top: 38%; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+      transparent 10%,
+      rgba(255,0,100,0.08) 25%, rgba(0,200,255,0.08) 50%, rgba(255,0,100,0.08) 75%,
+      transparent 90%
+    );
+    opacity: 0.5;
+  }
+
+  @media print {
+    body { background: white; }
+    .cover { box-shadow: none; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="circuits"></div>
+  <div class="cityscape"></div>
+  <div class="eye"></div>
+  <div class="glitch-line"></div>
+  <div class="scanlines"></div>
+  <div class="corner-detail"></div>
+  <div class="corner-detail-bl"></div>
+
+  <div class="content">
+    <div class="top-section">
+      <div class="cycle-label">Cycle</div>
+      <div class="title-main">
+        DILÉVIATHAN
+      </div>
+      <div class="divider"></div>
+      <div class="subtitle-container">
+        <div class="subtitle">Nous sommes les gardiens</div>
+        <div class="volume">Tome 1</div>
+      </div>
+    </div>
+
+    <div class="bottom-section">
+      <div class="author-divider"></div>
+      <div class="author">Christophe Wiest</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

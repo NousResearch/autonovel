@@ -1,4 +1,8 @@
-# Chapitre 8 : La double vie
+# La double vie
+> *« L'homme est un loup pour l'homme. »*
+> 
+> — Thomas Hobbes, *Léviathan*, 1651
+
 *Juin, J-21, trois semaines avant l'élection*
 
 > **Note de l'auteur.** La notion de « souveraineté cognitive » telle qu'elle apparaît dans les manifestes de l'Archipel s'inspire des travaux d'Asma Mhalla sur l'attention comme bien commun et des critiques d'Antonio Gramsci sur l'hégémonie culturelle. Dans les discours de Gabriel, elle devient un mot d'ordre mal compris, un signifiant vide qui attend d'être rempli par la catastrophe.
@@ -488,5 +492,3 @@ Mais il savait qu'un jour, il le ferait.
 Il se demanda si, ce jour-là, sa mère le reconnaîtrait encore.
 
 Il se demanda s'il se reconnaîtrait lui-même.
-
-[^1]: **Note de l'auteur.** La *souverainete cognitive* est un concept politique qui designe le droit d'une societe a controler les infrastructures cognitives (algorithmes, reseaux sociaux, systemes de recommandation) qui faconnent l'attention et l'opinion publiques. Ce concept s'inspire des travaux d'Asma Mhalla sur la fusion Big Tech-Etat et de la critique gramscienne de l'hegemonie culturelle.

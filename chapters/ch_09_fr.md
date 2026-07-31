@@ -1,4 +1,8 @@
-# Chapitre 9 : Le Départ
+# Le Départ
+> *« Partir, c'est mourir un peu. »*
+> 
+> — Edmond Haraucourt, *Rondel de l'adieu* (1890)
+
 *Juin, J-18, trois semaines avant l'élection*
 
 Les néons du QG de campagne bourdonnaient comme des insectes mourants.

@@ -1,4 +1,8 @@
-# Chapitre 22 : La Dernière Minute
+# La Dernière Minute
+> *« À chaque minute, nous décidons de l'avenir. »*
+> 
+> — Italo Calvino, *Leçons américaines*, 1988
+
 *Juin, J+3, trois jours après l'élection*
 
 Il ne bougea pas.
@@ -926,7 +930,6 @@ Il sourit.
 Il s'allongea sur le lit.
 
 Il ferma les yeux.
-
 
 *Les graines sont plantées.*
 

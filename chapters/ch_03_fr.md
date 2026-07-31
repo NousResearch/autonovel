@@ -1,4 +1,8 @@
-# Chapitre 3 : La Cathédrale de Verre
+# La Cathédrale de Verre
+> *« L'espace est fondamental dans toute forme de pouvoir. »*
+> 
+> — Michel Foucault, *Surveiller et punir*, 1975
+
 *Avril, J-55, deux mois avant l'élection*
 
 Gabriel avait téléphoné le matin, depuis la cabine du tabac rue de Rennes. Un geste vieux de vingt ans : le combiné collé à l'oreille, la pièce qui glissait dans la fente. Il avait demandé à parler à la Division des Affaires Publiques de VIVRE. Il avait dit s'appeler Gabriel Moreau, conseiller municipal, intéressé par un partenariat public-privé pour l'infrastructure numérique du 14e arrondissement.
@@ -181,7 +185,7 @@ Gabriel lut les premiers.
 
 *LEROY, Julien — 29 ans — Lyon 3 — Score: 0.81*
 
-*MOREAU, Gabriel — 38 ans — Paris 14 — Score: 0.92*
+MOREAU, Gabriel — 38 ans — Paris 14 — Score: 0.92
 
 Il arrêta de respirer.
 

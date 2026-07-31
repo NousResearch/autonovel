@@ -1,4 +1,8 @@
-# Chapitre 20 : La Préparation
+# La Préparation
+> *« La volonté de préparer la guerre n'est pas la même chose que la volonté de la faire. »*
+> 
+> — Raymond Aron, *Paix et guerre entre les nations (Calmann-Lévy, 1962)*
+
 *Juin, J+1, lendemain de l'élection*
 
 > **Note de l'auteur.** Le concept de *couche de sécurité* dans les systèmes d'information de VIVRE s'inspire des travaux de Bruce Schneier sur la sécurité en profondeur. La faille dans le générateur de nombres aléatoires est une attaque documentée dans la littérature sur la cryptographie — les générateurs pseudo-aléatoires utilisés dans les systèmes embarqués présentent souvent des biais statistiques exploitables.

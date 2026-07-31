@@ -1,5 +1,5 @@
 % 0.92
-% Déliviathan — Nous sommes les gardiens
+% Diléviathan — Nous sommes les gardiens
 % Christophe Wiest — Juillet 2026
 
 \newpage
@@ -20,7 +20,7 @@ Roussel secoua la tête, les doigts encore enfarinés.
 
 — On nous écoute depuis vingt ans. On veut quelqu'un qui parle.
 
-— Alors je parlerai. Mais d'abord, je termine ma tournée de pains au chocolat. Vous les faites encore avec du beurre ?
+— Alors je parlerai. Mais d'abord, je termine ma dégustation de pains au chocolat. Vous les faites encore avec du beurre ?
 
 Roussel sourit malgré lui.
 
@@ -142,7 +142,7 @@ Il scrolla. Les commentaires défilaient : *traître*, *vendu*, *encore un polit
 
 — Je sais, Gabriel. Mais c'est ce qui est écrit.
 
-Il regarda la vidéo. Son visage, ses gestes, sa voix. Les mots étaient différents — pas beaucoup, juste assez. *Réformer* devenu *couper*. *Adapter* devenu *supprimer*. Le sens glissait, imperceptiblement, comme une porte qui dérive de ses gonds.
+Il regarda la vidéo. Son visage, ses gestes, sa voix. Les mots étaient différents — pas beaucoup, juste assez. *Réformer* devenu *couper*. *Adapter* devenu *supprimer*. Le sens glissait, imperceptiblement, comme une ombre qui s'étire à la fin du jour.
 
 Il appuya sur *Répondre*. Tapa : *Je n'ai jamais dit ça. La vidéo est modifiée. Voici le discours original.* Publia.
 
@@ -231,7 +231,7 @@ Chapitre 2 : Sémaphore
 ======================
 
 
-L'entrepôt sentait le café brûlé et la poussière de chantier. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise de Lyon qui n'éclairait rien.
+L'entrepôt sentait encore le carton frais, la poussière de plâtre et la colle des premières affiches. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise qui n'éclairait rien.
 
 Gabriel était assis au bout d'une table pliante, une tasse en carton entre les mains. Ses doigts tremblaient encore un peu. Le panneau. L'ombre. Le discours qui tournait en boucle.
 

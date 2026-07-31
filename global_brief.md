@@ -1,4 +1,4 @@
-# Global Revision Brief — Nous sommes les gardiens (Déliviathan, T1)
+# Global Revision Brief — Nous sommes les gardiens (Diléviathan, T1)
 
 Ce brief s'applique à TOUS les chapitres. Chaque chapitre doit être révisé pour les points suivants :
 

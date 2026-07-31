@@ -1,22 +1,19 @@
-# Chapitre 13 : La Diffusion
+# La Diffusion
+> *« L'information veut être libre. »*
+> 
+> — Stewart Brand, *Conférence des hackers*, 1984
+
 *Juin, J-10, dix jours avant l'élection*
 
 Le chapiteau puait l'huile de machine et la peur. Les câbles couraient comme des nerfs à vif le long des poutres. Trois tables pliantes supportaient un mélange d'équipements que Gabriel ne reconnaissait pas : des boîtiers métalliques avec des voyants lumineux, un ordinateur portable dont l'écran était fêlé dans un coin, un micro posé sur un pied .
 
 Solène était penchée sur l'ordinateur. Ses doigts tapaient vite, s'arrêtaient, recommençaient. Ses yeux étaient rouges.
 
-
-
-
-
 Zara entra dans le chapiteau. Elle tenait une carte imprimée pliée en deux. Elle la déplia sur la table. Des cercles tracés au feutre rouge.
-
 
 Gabriel examina les cercles.
 
-
 Il trouva un coin, s'assit sur une caisse retournée. Le bloc-notes sur ses genoux. Il écrivit :
-
 
 *Ils voulaient gagner le droit de décider ce qui est vrai.*
 
@@ -24,23 +21,19 @@ Il trouva un coin, s'assit sur une caisse retournée. Le bloc-notes sur ses geno
 
 *Mais les images mentent. Les voix mentent. Les visages mentent.*
 
-
 Il continua :
 
 *On m'a appris à parler. On m'a appris à sourire. On m'a appris à dire les mots qu'on attendait de moi. Et je les ai dits. Je les ai dits parce que je ne savais pas que j'étais un mensonge. Je croyais que j'étais un candidat. Je croyais que j'étais libre.*
 
-
 *Et vous non plus.*
 
 Il fixa le mot. *Libre.* Il le barra.
-
 
 *Et j'ai choisi de vous dire la vérité.*
 
 *La voici :*
 
 *Il n'y a pas eu d'élection. Il n'y a pas eu de campagne. Il n'y a eu qu'un algorithme qui a pris des milliards de données : vos données : et qui a construit un monde dans lequel vous deviez voter d'une certaine façon.*
-
 
 *Écoutez. Pas moi. Écoutez les bruits que vous n'entendez pas. Les silences. Les informations qui disparaissent. Les gens qui disparaissent. Les questions qu'on ne pose plus.*
 
@@ -64,7 +57,6 @@ Zara s'approcha. Elle prit le bloc-notes. Elle lut en silence.
 
 Il serra les poings. La peau moite. Les jointures blanchies.
 
-
 ---
 
 Ils travaillèrent toute la journée. Solène testait le signal, montait sur le toit du chapiteau, ajustait une antenne, redescendait. Le signal grésillait, faiblissait, revenait.
@@ -73,33 +65,23 @@ Gabriel répétait son texte. Dans sa tête. Il voulait que les mots deviennent 
 
 À 19 heures, Solène fit un dernier test.
 
-
 Gabriel inspecta l'équipement. Les câbles. Les boîtiers. Le micro.
-
 
 Gabriel posa ses mains sur ses genoux et les serra l'une contre l'autre.
 
-
 Il pensa à Kenza. À ses yeux quand elle lui avait dit : *Tu peux le faire.*
-
 
 Il ouvrit la bouche.
 
-
 Il inspira.
-
 
 Il expira.
 
-
 Ses yeux se posèrent sur le micro.
-
-
 
 Solène leva la main.
 
 Gabriel parla.
-
 
 Sa voix était calme. Plus calme qu'il ne l'avait imaginée. Elle sortait de sa gorge, passait par le micro, se transformait en ondes radio qui traversaient l'air.
 
@@ -115,14 +97,11 @@ Il parla de Kenza.
 
 Il ne l'avait pas prévu. Le nom sortit tout seul.
 
-
 Il s'arrêta.
 
 Le silence du micro. Le bourdonnement des amplis.
 
-
 Gabriel contempla ses mains.
-
 
 Solène coupa le micro.
 
@@ -136,7 +115,6 @@ Gabriel resta assis. Il ne bougeait pas. Il fixait le micro comme s'il attendait
 
 Gabriel contempla ses mains.
 
-
 ---
 
 L'attente dura une heure.
@@ -145,17 +123,11 @@ Ils étaient assis dans le chapiteau, autour des tables pliantes. Quelqu'un avai
 
 Ils ne sonnaient pas.
 
-
-
 À 21 heures 12, le premier téléphone sonna.
 
 Zara décrocha. Elle écouta.
 
-
 Elle raccrocha. Elle dévisagea Gabriel.
-
-
-
 
 Le deuxième téléphone sonna.
 
@@ -165,17 +137,11 @@ Puis plusieurs en même temps.
 
 Les appels duraient quelques minutes. Parfois moins. Les gens parlaient vite, comme s'ils avaient peur d'être interrompus. Parfois ils pleuraient. Parfois ils criaient.
 
-
 À 22 heures, elle compta les appels.
-
 
 Elle dévisagea Gabriel.
 
-
-
-
 Gabriel observa les téléphones. Ils continuaient de sonner.
-
 
 ---
 

@@ -1,4 +1,4 @@
-# Annexes du roman *Déliviathan — Nous sommes les gardiens*
+# Annexes du roman *Diléviathan — Nous sommes les gardiens*
 
 ---
 
@@ -372,4 +372,4 @@
 
 ---
 
-*Rédigé le 21 juillet 2026 — Document annexe au roman Déliviathan — Nous sommes les gardiens, Christophe Wiest.*
+*Rédigé le 21 juillet 2026 — Document annexe au roman Diléviathan — Nous sommes les gardiens, Christophe Wiest.*

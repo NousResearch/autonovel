@@ -1,4 +1,8 @@
-# Chapitre 15 : La Fracture
+# La Fracture
+> *« Les algorithmes d'aujourd'hui sont les lois de demain. »*
+> 
+> — Cathy O'Neil, *Weapons of Math Destruction (Crown, 2016)*
+
 *Juin, J-7, une semaine avant l'élection*
 
 La chambre avait une odeur de farine et de levure.

@@ -1,6 +1,6 @@
 # RAPPORT DU PANEL DE LECTURE
 
-## « Déliviathan — Nous sommes les gardiens » — Christophe Wiest
+## « Diléviathan — Nous sommes les gardiens » — Christophe Wiest
 
 ---
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate book cover for Déliviathan — T1 : Nous sommes les gardiens using Gemini / Imagen."""
+"""Generate book cover for Diléviathan — T1 : Nous sommes les gardiens using Gemini / Imagen."""
 import os, sys
 from google import genai
 
@@ -11,7 +11,7 @@ PROMPTS = [
     "Book cover for a French political thriller titled '0.92'. Minimalist design. A dark blue-black background. The number 0.92 in cold white digital font, slightly glitching. Below it, smaller: 'LE DILÉVIATHAN'. A faint silhouette of the La Défense skyline in glass and steel. Neon blue highlights. Atmosphere of surveillance, data, control. No people. Cinematic lighting. High contrast. 3:4 aspect ratio. Professional book cover quality.",
     
     # Cover 2: The Cathedral of Glass
-    "Book cover for 'Déliviathan — Nous sommes les gardiens' (Tome 1). A skyscraper of mirrored glass at dusk, La Défense, Paris. The building reflects a distorted cityscape. In the glass, the faint ghostly reflection of a man's face. The number 0.92 appears as a glitch in the reflection. Dark blue, cyan, steel grey. Political thriller atmosphere. Surveillance state. 3:4 aspect ratio. Professional book cover.",
+    "Book cover for 'Diléviathan — Nous sommes les gardiens' (Tome 1). A skyscraper of mirrored glass at dusk, La Défense, Paris. The building reflects a distorted cityscape. In the glass, the faint ghostly reflection of a man's face. The number 0.92 appears as a glitch in the reflection. Dark blue, cyan, steel grey. Political thriller atmosphere. Surveillance state. 3:4 aspect ratio. Professional book cover.",
     
     # Cover 3: The hand and the screen
     "Book cover. Close-up of a man's hand reaching toward a glowing screen. The screen shows 0.92 in red digital numbers. The hand casts a long shadow. Dark background. Cold blue and red lighting. French political thriller. Dystopian. 'LE DILÉVIATHAN' in small sharp font at bottom. 3:4 aspect ratio. Professional book cover quality.",

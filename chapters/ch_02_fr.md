@@ -1,11 +1,15 @@
-# Chapitre 2 : Sémaphore
+# Sémaphore
+> *« La guerre n'est que la simple continuation de la politique par d'autres moyens. »*
+> 
+> — Carl von Clausewitz, *De la guerre*, 1832
+
 *Avril, J-60, deux mois avant l'élection*
 
-L'entrepôt sentait le café brûlé et la poussière de chantier. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise de Lyon qui n'éclairait rien.
+L'entrepôt sentait encore le carton frais, la poussière de plâtre et la colle des premières affiches. Des câbles électriques pendaient du plafond comme des lianes mortes, et les fenêtres, sales, laissaient entrer une lumière grise qui n'éclairait rien.
 
 Gabriel était assis au bout d'une table pliante, une tasse en carton entre les mains, la tête encore pleine des images de la veille. Le panneau. L'ombre. Le discours qui tournait en boucle.
 
-Marianne faisait face à une dizaine de volontaires, un marqueur à la main, le tableau blanc derrière elle couvert de chiffres. Elle avait les traits tendus, les yeux cernés, les cheveux attachés en queue-de-cheval serrée comme une armure.
+Marianne faisait face à une dizaine de volontaires, un marqueur à la main, le tableau blanc derrière elle couvert de chiffres. Elle avait les traits tendus, les yeux cernés, les cheveux attachés en queue-de-cheval serrée comme un casque ajusté pour le combat.
 
 — Donc, résumons. Gabriel est à quatorze pour cent, contre dix-sept le mois dernier.
 

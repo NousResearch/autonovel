@@ -1,4 +1,8 @@
-# Chapitre 6 : Le Canal Mort
+# Le Canal Mort
+> *« Il n'y a pas de document de culture qui ne soit aussi un document de barbarie. »*
+> 
+> — Walter Benjamin, *Sur le concept d'histoire*, 1940
+
 *Mai, J-28, un mois avant l'élection*
 
 Les trois premiers jours, Gabriel ne fit rien.
@@ -176,7 +180,6 @@ Le métal était froid. Lisse. La surface mate ne réfléchissait pas la lumièr
 Il le cala sur le tableau de bord. l'examina.
 
 Il attendit.
-
 
 Il n'y avait pas de réponse à attendre. Il n'y avait que lui, le boîtier, et la route vide.
 
