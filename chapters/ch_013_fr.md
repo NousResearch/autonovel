@@ -1,7 +1,7 @@
 # La Diffusion
-> *« L'information veut être libre. »*
+> *« D'un côté, l'information veut être chère parce qu'elle a tant de valeur. L'information exacte au bon endroit peut changer votre vie. D'un autre côté, l'information veut être libre, parce que le coût de sa diffusion ne cesse de baisser. On a donc ces deux forces qui s'opposent. »*
 > 
-> — Stewart Brand, *Conférence des hackers*, 1984
+> — Stewart Brand, *The Whole Earth Software Review*, 1985
 
 *Juin, J-10, dix jours avant l'élection*
 

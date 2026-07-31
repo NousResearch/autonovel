@@ -25,7 +25,7 @@
 | **9** | Le Départ | « Partir, c'est mourir un peu. » | **Edmond Haraucourt** | *Rondel de l'adieu* | 1890 |
 | **10** | Le Fantôme dans la Machine | « Qu'est-ce qu'un ordinateur ? Un ordinateur, qu'est-ce que ça peut faire ? Tout dépend de ce qu'on y met. » | **Gilles Deleuze** | *Deux régimes de fous : Textes et entretiens 1975-1995*, « Qu'est-ce que l'acte de création ? » (Éditions de Minuit) | 2003 |
 | **12** | La Lettre | « Écrire, c'est toujours s'adresser à quelqu'un, c'est chercher à se faire entendre. » | **Eugène Ionesco** | *Notes et contre-notes* (Gallimard) | 1962 |
-| **13** | La Diffusion | « L'information veut être libre. » | **Stewart Brand** | Conférence des hackers (cité dans *The Hacker Ethic*, Himanen) | 1984 |
+| **13** | La Diffusion | « D'un côté, l'information veut être chère parce qu'elle a tant de valeur. L'information exacte au bon endroit peut changer votre vie. D'un autre côté, l'information veut être libre, parce que le coût de sa diffusion ne cesse de baisser. On a donc ces deux forces qui s'opposent. » | **Stewart Brand** | *The Whole Earth Software Review* | 1985 |
 | **15** | La Fracture | « Les algorithmes d'aujourd'hui sont les lois de demain. » | **Cathy O'Neil** | *Weapons of Math Destruction* (Crown) | 2016 |
 | **16** | Le Signal | « L'espérance est une forme de responsabilité. » | **Paul Virilio** | *L'Accident originel* (Galilée) | 2005 |
 | **17** | Le Piège | « La servitude volontaire est le piège où nous nous prenons nous-mêmes. » (inspiré de La Boétie) | **Étienne de La Boétie** | *Discours de la servitude volontaire* | 1576 |
