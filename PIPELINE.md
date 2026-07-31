@@ -1,5 +1,16 @@
 # AUTONOVEL: Reproducible Novel Pipeline
 
+## ⚠️ STATUT — GÉNÉRATION PDF EN PAUSE (31/07/2026)
+
+**À CE STADE : NE PAS générer le PDF** (ne pas lancer `build_latex.py` / `build_pdf.sh`).
+
+Seules les **SOURCES** sont maintenues à jour :
+- `chapters/ch_*_fr.md` (épigraphes, contenu)
+- `citations_proposees.md` (table de traçabilité des citations)
+- `typeset/` (le tex sera régénéré au moment de la production)
+
+La génération du PDF se fera **PLUS TARD**, uniquement sur **demande explicite de l'auteur**.
+
 ## Overview
 
 This document captures the full automated pipeline for generating,
