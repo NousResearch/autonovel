@@ -1,7 +1,7 @@
 # Le Piège
-> *« La servitude volontaire est le piège où nous nous prenons nous-mêmes. »*
+> *« Les hommes combattent pour leur servitude comme s'il s'agissait de leur salut. »*
 > 
-> — Étienne de La Boétie, *Discours de la servitude volontaire*, 1576
+> — Baruch Spinoza, *Traité théologico-politique*, Préface, 1670
 
 *Juin, J-3, trois jours avant l'élection*
 

@@ -28,7 +28,7 @@
 | **13** | La Diffusion | « D'un côté, l'information veut être chère parce qu'elle a tant de valeur. L'information exacte au bon endroit peut changer votre vie. D'un autre côté, l'information veut être libre, parce que le coût de sa diffusion ne cesse de baisser. On a donc ces deux forces qui s'opposent. » | **Stewart Brand** | *The Whole Earth Software Review* | 1985 |
 | **15** | La Fracture | « Les algorithmes d'aujourd'hui sont les lois de demain. » | **Cathy O'Neil** | *Weapons of Math Destruction* (Crown) | 2016 |
 | **16** | Le Signal | « L'espérance n'est pas une résignation crédule. Elle est une exigence et une responsabilité. » | **Jean-Marie Domenach** | *Ce que je crois* (Grasset) | 1978 |
-| **17** | Le Piège | « La servitude volontaire est le piège où nous nous prenons nous-mêmes. » (inspiré de La Boétie) | **Étienne de La Boétie** | *Discours de la servitude volontaire* | 1576 |
+| **17** | Le Piège | « Les hommes combattent pour leur servitude comme s'il s'agissait de leur salut. » | **Baruch Spinoza** | *Traité théologico-politique* (préface) | 1670 |
 | **18** | La nuit noire | « Là où croît le péril, croît aussi ce qui sauve. » | **Friedrich Hölderlin** | *Patmos* (poème) — repris par Heidegger | 1803 |
 | **19** | Le Virus | « Ce ne sont pas les machines qui ont changé le monde, mais les idées et les hommes qui les contrôlent. » | **Norbert Wiener** | *The Human Use of Human Beings* (Houghton Mifflin) | 1950 |
 | **20** | La Préparation | « La volonté de préparer la guerre n'est pas la même chose que la volonté de la faire. » | **Raymond Aron** | *Paix et guerre entre les nations* (Calmann-Lévy) | 1962 |
