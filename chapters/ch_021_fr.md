@@ -1,7 +1,7 @@
 # La Cathédrale Encore
-> *« Nous sommes tous des prisonniers de notre propre histoire. »*
+> *« Imaginez maintenant un homme qui soit privé de ses êtres chers, de sa maison, de ses habits, de tout enfin, littéralement de tout ce qu'il possède : ce sera un homme vide, réduit à la souffrance et au besoin, dénué de tout discernement et de tout jugement, car il arrive facilement, à qui a tout perdu, de se perdre lui-même. »*
 > 
-> — Primo Levi, *Si c'est un homme (Julliard, 1947)*
+> — Primo Levi, *Si c'est un homme*, chapitre 1 (« Le voyage »)
 
 *Juin, J+2, deux jours après l'élection*
 

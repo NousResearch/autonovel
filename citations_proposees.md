@@ -32,7 +32,7 @@
 | **18** | La nuit noire | « Là où croît le péril, croît aussi ce qui sauve. » | **Friedrich Hölderlin** | *Patmos* (poème) — repris par Heidegger | 1803 |
 | **19** | Le Virus | « Le danger de la machine pour la société ne vient pas de la machine elle-même, mais de ce que l'homme en fait. » | **Norbert Wiener** | *Cybernétique et société* | 1950 |
 | **20** | La Préparation | « Le moyen de la dissuasion n'est pas le moyen de faire la guerre, mais d'empêcher qu'elle ait lieu. » | **Raymond Aron** | *Penser la guerre, Clausewitz* (Gallimard) | 1976 |
-| **21** | La Cathédrale Encore | « Nous sommes tous des prisonniers de notre propre histoire. » | **Primo Levi** | *Si c'est un homme* (Einaudi / trad. fr. Julliard) | 1947 |
+| **21** | La Cathédrale Encore | « Imaginez maintenant un homme qui soit privé de ses êtres chers, de sa maison, de ses habits, de tout enfin, littéralement de tout ce qu'il possède : ce sera un homme vide, réduit à la souffrance et au besoin, dénué de tout discernement et de tout jugement, car il arrive facilement, à qui a tout perdu, de se perdre lui-même. » | **Primo Levi** | *Si c'est un homme*, chapitre 1 « Le voyage » (Einaudi / trad. fr. Julliard) | 1947 |
 | **22** | La Dernière Minute | « À chaque minute, nous décidons de l'avenir. » | **Italo Calvino** | *Lezioni americane* (Six memos pour le prochain millénaire) | 1988 |
 | **23** | La Cage | « La surveillance est le business model de l'internet. » | **Bruce Schneier** | *Data and Goliath* (W. W. Norton) | 2015 |
 
