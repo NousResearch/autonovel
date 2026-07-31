@@ -1,7 +1,7 @@
 # La Lettre
-> *« Écrire, c'est toujours une lettre à quelqu'un. »*
+> *« Écrire, c'est toujours s'adresser à quelqu'un, c'est chercher à se faire entendre. »*
 > 
-> — Hannah Arendt, *Correspondance avec Karl Jaspers*
+> — Eugène Ionesco, *Notes et contre-notes*, 1962
 
 *Juin, J-10, dix jours avant l'élection*
 
