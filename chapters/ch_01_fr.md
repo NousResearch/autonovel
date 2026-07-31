@@ -1,7 +1,7 @@
 # Soixante-Douze
-> *« Le problème c'est que le prix du pain, la sécurité, la santé, tout dépend d'une croissance qui ne peut pas être infinie. »*
+> *« Chaque génération, sans doute, se croit vouée à refaire le monde. La mienne sait pourtant qu'elle ne le refera pas. Mais sa tâche est peut-être plus grande. Elle consiste à empêcher que le monde ne se défasse. »*
 > 
-> — Albert Camus, *Discours de Suède*, 1958
+> — Albert Camus, *Discours de Suède*, 1957
 
 *Avril, J-63, deux mois avant l'élection*
 

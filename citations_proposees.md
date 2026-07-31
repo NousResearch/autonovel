@@ -16,7 +16,7 @@
 
 | Chap | Titre | Citation | Auteur | Œuvre | Année |
 |:----:|:------|:---------|:-------|:------|:-----:|
-| **1** | Soixante-Douze | « Le problème c'est que le prix du pain, la sécurité, la santé, tout dépend d'une croissance qui ne peut pas être infinie. » | **Albert Camus** | *Discours de Suède* (Gallimard) | 1958 |
+| **1** | Soixante-Douze | « Chaque génération, sans doute, se croit vouée à refaire le monde. La mienne sait pourtant qu'elle ne le refera pas. Mais sa tâche est peut-être plus grande. Elle consiste à empêcher que le monde ne se défasse. » | **Albert Camus** | *Discours de Suède* (Gallimard) | 1957 |
 | **2** | Sémaphore | « La guerre n'est que la simple continuation de la politique par d'autres moyens. » | **Carl von Clausewitz** | *De la guerre* | 1832 |
 | **3** | La Cathédrale de Verre | « L'architecture, c'est le discours du pouvoir. » — adaptation de « L'espace est fondamental dans toute forme de pouvoir. » | **Michel Foucault** | *Surveiller et punir* (Gallimard) | 1975 |
 | **5** | Le Stade du Miroir | « Le stade du miroir est une identification au sens propre : la transformation produite chez le sujet quand il assume une image. » | **Jacques Lacan** | *Écrits* (Seuil) | 1966 |
