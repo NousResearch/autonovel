@@ -1,7 +1,7 @@
 # Le Virus
-> *« Ce ne sont pas les machines qui ont changé le monde, mais les idées et les hommes qui les contrôlent. »*
+> *« Le danger de la machine pour la société ne vient pas de la machine elle-même, mais de ce que l'homme en fait. »*
 > 
-> — Norbert Wiener, *The Human Use of Human Beings (Houghton Mifflin, 1950)*
+> — Norbert Wiener, *Cybernétique et société*, 1950
 
 *Juin, J-0, soir de l'élection*
 

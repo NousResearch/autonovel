@@ -30,7 +30,7 @@
 | **16** | Le Signal | « L'espérance n'est pas une résignation crédule. Elle est une exigence et une responsabilité. » | **Jean-Marie Domenach** | *Ce que je crois* (Grasset) | 1978 |
 | **17** | Le Piège | « Les hommes combattent pour leur servitude comme s'il s'agissait de leur salut. » | **Baruch Spinoza** | *Traité théologico-politique* (préface) | 1670 |
 | **18** | La nuit noire | « Là où croît le péril, croît aussi ce qui sauve. » | **Friedrich Hölderlin** | *Patmos* (poème) — repris par Heidegger | 1803 |
-| **19** | Le Virus | « Ce ne sont pas les machines qui ont changé le monde, mais les idées et les hommes qui les contrôlent. » | **Norbert Wiener** | *The Human Use of Human Beings* (Houghton Mifflin) | 1950 |
+| **19** | Le Virus | « Le danger de la machine pour la société ne vient pas de la machine elle-même, mais de ce que l'homme en fait. » | **Norbert Wiener** | *Cybernétique et société* | 1950 |
 | **20** | La Préparation | « La volonté de préparer la guerre n'est pas la même chose que la volonté de la faire. » | **Raymond Aron** | *Paix et guerre entre les nations* (Calmann-Lévy) | 1962 |
 | **21** | La Cathédrale Encore | « Nous sommes tous des prisonniers de notre propre histoire. » | **Primo Levi** | *Si c'est un homme* (Einaudi / trad. fr. Julliard) | 1947 |
 | **22** | La Dernière Minute | « À chaque minute, nous décidons de l'avenir. » | **Italo Calvino** | *Lezioni americane* (Six memos pour le prochain millénaire) | 1988 |
