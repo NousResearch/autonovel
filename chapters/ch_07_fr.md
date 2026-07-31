@@ -1,7 +1,7 @@
 # L'Archipel
 > *« Le premier acte de résistance est de nommer les choses pour reprendre du pouvoir. Vient ensuite la discipline de la curiosité, la résistance à la fatigue et à l'indifférence. »*
 > 
-> — Asma Mhalla, *Conférence Cyberpunk*, 2025
+> — Asma Mhalla, *Entretien avec Pierre Coutelle, Librairie Mollat*, 24/10/2025
 
 *Mai, J-28, un mois avant l'élection*
 

@@ -5,7 +5,7 @@
 | Chap | Titre | Citation | Source |
 |:----:|:------|:---------|:-------|
 | **4** | Le Boîtier Noir | « Le pouvoir est désormais bicéphale et mutagène. Léviathan a deux têtes, l'une orchestre le chaud pendant que l'autre code le système. » | *Cyberpunk : Le nouveau système totalitaire* (Seuil, 2025) — conférence de présentation |
-| **7** | L'Archipel | « Le premier acte de résistance est de nommer les choses pour reprendre du pouvoir. Vient ensuite la discipline de la curiosité, la résistance à la fatigue et à l'indifférence. » | Conférence *Cyberpunk* (2025) |
+| **7** | L'Archipel | « Le premier acte de résistance est de nommer les choses pour reprendre du pouvoir. Vient ensuite la discipline de la curiosité, la résistance à la fatigue et à l'indifférence. » | *Entretien avec Pierre Coutelle, Librairie Mollat* (24/10/2025) |
 | **11** | Le Miroir Brûlant | « Le nouveau totalitarisme ne se cache pas dans des camps, mais dans nos interfaces et nos réseaux. » | *Cyberpunk : Le nouveau système totalitaire* |
 | **14** | Le prix de l'attention | « La démocratie est devenue la dictature des flux permanents — un flux chasse l'autre, rien ne se vaut, le citoyen devient drogué du contenu. » | Conférence *Cyberpunk* |
 | **24** | Le Cahier | « L'unique singularité qui nous reste est celle de nous tenir intérieurement debout, fragile chemin qui sera le nôtre pour transformer l'emprise en pouvoir. » | *Cyberpunk : Le nouveau système totalitaire* |
