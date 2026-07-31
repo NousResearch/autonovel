@@ -1,7 +1,7 @@
 # Le Signal
-> *« L'espérance est une forme de responsabilité. »*
+> *« L'espérance n'est pas une résignation crédule. Elle est une exigence et une responsabilité. »*
 > 
-> — Paul Virilio, *L'Accident originel (Galilée, 2005)*
+> — Jean-Marie Domenach, *Ce que je crois*, Grasset, 1978
 
 *Juin, J-5, cinq jours avant l'élection*
 
