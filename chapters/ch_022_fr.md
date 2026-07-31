@@ -1,7 +1,7 @@
 # La Dernière Minute
-> *« À chaque minute, nous décidons de l'avenir. »*
+> *« L'avenir ne nous apparaît plus comme totalement déterminé par le passé ; il comporte une part d'imprévisible et de création. »*
 > 
-> — Italo Calvino, *Leçons américaines*, 1988
+> — Henri Bergson, *La Pensée et le Mouvement*, Félix Alcan, 1934
 
 *Juin, J+3, trois jours après l'élection*
 

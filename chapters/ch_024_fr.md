@@ -1,7 +1,7 @@
 # Le Cahier
-> *« L'unique singularité qui nous reste est celle de nous tenir intérieurement debout, fragile chemin qui sera le nôtre pour transformer l'emprise en pouvoir. »*
+> *« Il faut repenser la démocratie non pas comme une structure figée, mais comme un effort permanent pour rester debout face aux nouvelles formes de puissance. »*
 > 
-> — Asma Mhalla, *Cyberpunk : Le nouveau système totalitaire*
+> — Asma Mhalla, *Technopolitique*, Seuil, 2024
 
 *Juin, J+5, cinq jours après l'élection*
 

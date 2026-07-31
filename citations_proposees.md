@@ -8,7 +8,7 @@
 | **7** | L'Archipel | « Le premier acte de résistance est de nommer les choses pour reprendre du pouvoir. Vient ensuite la discipline de la curiosité, la résistance à la fatigue et à l'indifférence. » | *Entretien avec Pierre Coutelle, Librairie Mollat* (24/10/2025) |
 | **11** | Le Miroir Brûlant | « Le nouveau totalitarisme ne se cache pas dans des camps, mais dans nos interfaces et nos réseaux. » | *Cyberpunk : Le nouveau système totalitaire* |
 | **14** | Le prix de l'attention | « La démocratie est devenue la dictature des flux permanents — un flux chasse l'autre, rien ne se vaut, le citoyen devient drogué du contenu. » | Conférence *Cyberpunk* |
-| **24** | Le Cahier | « L'unique singularité qui nous reste est celle de nous tenir intérieurement debout, fragile chemin qui sera le nôtre pour transformer l'emprise en pouvoir. » | *Cyberpunk : Le nouveau système totalitaire* |
+| **24** | Le Cahier | « Il faut repenser la démocratie non pas comme une structure figée, mais comme un effort permanent pour rester debout face aux nouvelles formes de puissance. » | **Asma Mhalla** | *Technopolitique* (Seuil) | 2024 |
 
 ---
 
@@ -33,7 +33,7 @@
 | **19** | Le Virus | « Le danger de la machine pour la société ne vient pas de la machine elle-même, mais de ce que l'homme en fait. » | **Norbert Wiener** | *Cybernétique et société* | 1950 |
 | **20** | La Préparation | « Le moyen de la dissuasion n'est pas le moyen de faire la guerre, mais d'empêcher qu'elle ait lieu. » | **Raymond Aron** | *Penser la guerre, Clausewitz* (Gallimard) | 1976 |
 | **21** | La Cathédrale Encore | « Imaginez maintenant un homme qui soit privé de ses êtres chers, de sa maison, de ses habits, de tout enfin, littéralement de tout ce qu'il possède : ce sera un homme vide, réduit à la souffrance et au besoin, dénué de tout discernement et de tout jugement, car il arrive facilement, à qui a tout perdu, de se perdre lui-même. » | **Primo Levi** | *Si c'est un homme*, chapitre 1 « Le voyage » (Einaudi / trad. fr. Julliard) | 1947 |
-| **22** | La Dernière Minute | « À chaque minute, nous décidons de l'avenir. » | **Italo Calvino** | *Lezioni americane* (Six memos pour le prochain millénaire) | 1988 |
+| **22** | La Dernière Minute | « L'avenir ne nous apparaît plus comme totalement déterminé par le passé ; il comporte une part d'imprévisible et de création. » | **Henri Bergson** | *La Pensée et le Mouvement* (Félix Alcan, recueil d'essais 1903-1923) | 1934 |
 | **23** | La Cage | « La surveillance est le business model de l'internet. » | **Bruce Schneier** | *Data and Goliath* (W. W. Norton) | 2015 |
 
 ---
