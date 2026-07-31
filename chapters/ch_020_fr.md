@@ -1,7 +1,7 @@
 # La Préparation
-> *« La volonté de préparer la guerre n'est pas la même chose que la volonté de la faire. »*
+> *« Le moyen de la dissuasion n'est pas le moyen de faire la guerre, mais d'empêcher qu'elle ait lieu. »*
 > 
-> — Raymond Aron, *Paix et guerre entre les nations (Calmann-Lévy, 1962)*
+> — Raymond Aron, *Penser la guerre, Clausewitz*, 1976
 
 *Juin, J+1, lendemain de l'élection*
 
