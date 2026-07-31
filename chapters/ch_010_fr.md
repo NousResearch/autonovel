@@ -1,7 +1,7 @@
 # Le Fantôme dans la Machine
-> *« Que peut faire un ordinateur ? Tout dépend de ce qu'on y met. »*
+> *« Qu'est-ce qu'un ordinateur ? Un ordinateur, qu'est-ce que ça peut faire ? Tout dépend de ce qu'on y met. »*
 > 
-> — Joseph Weizenbaum, *Computer Power and Human Reason (W.H. Freeman, 1976)*
+> — Gilles Deleuze, *Deux régimes de fous : Textes et entretiens 1975-1995*, « Qu'est-ce que l'acte de création ? », Éditions de Minuit, 2003
 
 *Juin, J-14, deux semaines avant l'élection*
 

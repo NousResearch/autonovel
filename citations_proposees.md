@@ -23,7 +23,7 @@
 | **6** | Le Canal Mort | « Il n'y a pas de document de culture qui ne soit aussi un document de barbarie. » | **Walter Benjamin** | *Sur le concept d'histoire* (thèse VII) | 1940 |
 | **8** | La double vie | « L'homme est un loup pour l'homme. » | **Thomas Hobbes** | *Léviathan* | 1651 |
 | **9** | Le Départ | « Partir, c'est mourir un peu. » | **Edmond Haraucourt** | *Rondel de l'adieu* | 1890 |
-| **10** | Le Fantôme dans la Machine | « Que peut faire un ordinateur ? La question n'est pas plus intéressante que : que peut faire un moulin à viande ? — tout dépend de ce qu'on y met. » | **Joseph Weizenbaum** | *Computer Power and Human Reason* (San Francisco, W.H. Freeman) | 1976 |
+| **10** | Le Fantôme dans la Machine | « Qu'est-ce qu'un ordinateur ? Un ordinateur, qu'est-ce que ça peut faire ? Tout dépend de ce qu'on y met. » | **Gilles Deleuze** | *Deux régimes de fous : Textes et entretiens 1975-1995*, « Qu'est-ce que l'acte de création ? » (Éditions de Minuit) | 2003 |
 | **12** | La Lettre | « Écrire, c'est toujours une lettre à quelqu'un. C'est confier un message à la mer. » | **Hannah Arendt** | Correspondance avec Karl Jaspers (trad. fr. Payot) | années 1950-60 |
 | **13** | La Diffusion | « L'information veut être libre. » | **Stewart Brand** | Conférence des hackers (cité dans *The Hacker Ethic*, Himanen) | 1984 |
 | **15** | La Fracture | « Les algorithmes d'aujourd'hui sont les lois de demain. » | **Cathy O'Neil** | *Weapons of Math Destruction* (Crown) | 2016 |
