@@ -37,19 +37,20 @@ def call_writer(prompt, max_tokens=16000):
     resp.raise_for_status()
     return resp.json()["content"][0]["text"]
 
-seed = (BASE_DIR / "seed.txt").read_text()
-world = (BASE_DIR / "world.md").read_text()
-characters = (BASE_DIR / "characters.md").read_text()
-mystery = (BASE_DIR / "MYSTERY.md").read_text()
-craft = (BASE_DIR / "CRAFT.md").read_text()
+def build_prompt(base_dir):
+    seed = (base_dir / "seed.txt").read_text(encoding="utf-8")
+    world = (base_dir / "world.md").read_text(encoding="utf-8")
+    characters = (base_dir / "characters.md").read_text(encoding="utf-8")
+    mystery = (base_dir / "MYSTERY.md").read_text(encoding="utf-8")
+    craft = (base_dir / "CRAFT.md").read_text(encoding="utf-8")
 
-# Voice Part 2 only
-voice = (BASE_DIR / "voice.md").read_text()
-voice_lines = voice.split('\n')
-part2_start = next(i for i, l in enumerate(voice_lines) if 'Part 2' in l)
-voice_part2 = '\n'.join(voice_lines[part2_start:])
+    # Voice Part 2 only
+    voice = (base_dir / "voice.md").read_text(encoding="utf-8")
+    voice_lines = voice.split('\n')
+    part2_start = next(i for i, l in enumerate(voice_lines) if 'Part 2' in l)
+    voice_part2 = '\n'.join(voice_lines[part2_start:])
 
-prompt = f"""Build a complete chapter outline for this fantasy novel. Target: 22-26 chapters,
+    return f"""Build a complete chapter outline for this fantasy novel. Target: 22-26 chapters,
 ~80,000 words total (~3,000-4,000 words per chapter).
 
 SEED CONCEPT:
@@ -129,6 +130,35 @@ CONSTRAINTS:
 - The foreshadowing ledger must have plant-to-payoff distances of at least 3 chapters
 """
 
-print("Calling writer model...", file=sys.stderr)
-result = call_writer(prompt)
-print(result)
+
+def main(base_dir=None):
+    base_dir = base_dir or BASE_DIR
+    part1_snapshot = base_dir / ".outline_part1.md"
+
+    # Load inputs and build the prompt first, so a missing/unreadable input
+    # file (seed.txt, world.md, etc.) fails loudly without touching the
+    # existing snapshot.
+    prompt = build_prompt(base_dir)
+
+    # Clear any stale part-1 snapshot from a prior foundation iteration before
+    # calling the model. The snapshot is gitignored, so `git reset --hard`
+    # during foundation retries does not remove it — if this run fails before
+    # reaching the write below, a leftover snapshot from an earlier iteration
+    # could otherwise be picked up by gen_outline_part2.py.
+    part1_snapshot.unlink(missing_ok=True)
+
+    print("Calling writer model...", file=sys.stderr)
+    result = call_writer(prompt)
+
+    out_path = base_dir / "outline.md"
+    out_path.write_text(result, encoding="utf-8")
+    # Snapshot so gen_outline_part2.py has a stable part-1 handoff even if
+    # outline.md already holds a previous run's merged part1+part2 content.
+    part1_snapshot.write_text(result, encoding="utf-8")
+    print(f"Saved to {out_path}", file=sys.stderr)
+    print(result)
+    return result
+
+
+if __name__ == "__main__":
+    main()
