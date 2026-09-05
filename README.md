@@ -15,10 +15,18 @@ See the `autonovel/bells` branch.
 
 ## Quick Start
 
+Prerequisite: a running [Ollama](https://ollama.com) server. Install it,
+then pull a model:
+
+```bash
+ollama pull llama3.1     # or any chat model you prefer
+ollama serve             # serves the API at http://localhost:11434
+```
+
 ```bash
 # Clone and setup
 git clone <repo-url> && cd autonovel
-cp .env.example .env    # Add your API keys
+cp .env.example .env    # Set your model name (and optional fal.ai / ElevenLabs keys)
 
 # Install dependencies
 uv sync
@@ -46,9 +54,9 @@ retry if not. Forward progress over perfection.
 Adversarial editing → apply cuts → reader panel → generate briefs →
 rewrite chapters. Plateau detection stops the loop when scores stabilize.
 
-### Phase 3b: Opus Review Loop
-Send the full manuscript to Claude Opus for dual-persona review
-(literary critic + professor of fiction). Parse actionable items.
+### Phase 3b: Review Loop
+Send the full manuscript to the review model (local Ollama) for
+dual-persona review (literary critic + professor of fiction). Parse actionable items.
 Fix the top issues. Repeat until the reviewer runs out of major items.
 
 ### Phase 4: Export
@@ -85,7 +93,7 @@ See [PIPELINE.md](PIPELINE.md) for the full technical specification.
 | `adversarial_edit.py` | "Cut 500 words" analysis → classified cuts |
 | `compare_chapters.py` | Head-to-head Elo tournament |
 | `reader_panel.py` | 4-persona novel-level evaluation |
-| `review.py` | Opus dual-persona review with stopping conditions |
+| `review.py` | Dual-persona manuscript review with stopping conditions |
 
 ### Revision
 | Tool | Purpose |
@@ -147,7 +155,8 @@ ART:
   landing/index.html     — Responsive landing page template
 
 CONFIG:
-  .env.example           — API keys (Anthropic, fal.ai, ElevenLabs)
+  .env.example           — Ollama model config + optional fal.ai / ElevenLabs keys
+  ollama_client.py       — Shared Ollama Chat API client (all model calls)
   pyproject.toml         — Python dependencies
 ```
 
@@ -178,10 +187,10 @@ downstream). The pipeline tracks propagation debts in `state.json`.
 2. **LLM Judge** (`evaluate.py`, separate model): scores prose quality,
    voice adherence, character distinctiveness, beat coverage.
 
-### The Opus Review Loop
+### The Review Loop
 
-After automated revision cycles, the full manuscript goes to Claude Opus
-with this prompt:
+After automated revision cycles, the full manuscript goes to the review
+model with this prompt:
 
 > "Read the below novel. Review it first as a literary critic and then
 > as a professor of fiction. Give specific, actionable suggestions for
@@ -193,18 +202,24 @@ loop continues until the reviewer's items are mostly qualified hedges rather tha
 
 ---
 
-## API Keys
+## Models & API Keys
 
-The pipeline uses three external services:
+The core pipeline runs against a local [Ollama](https://ollama.com)
+server — no API key, nothing leaves your machine. Two optional external
+services cover art and audio.
 
-| Service | Key | Used for |
-|---------|-----|----------|
-| Anthropic | `ANTHROPIC_API_KEY` | Writing, evaluation, review (Sonnet + Opus) |
+| Service | Config | Used for |
+|---------|--------|----------|
+| Ollama (local) | `OLLAMA_BASE_URL`, `OLLAMA_MODEL` (+ `AUTONOVEL_WRITER_MODEL`, `AUTONOVEL_JUDGE_MODEL`, `AUTONOVEL_REVIEW_MODEL`) | Writing, evaluation, review |
 | fal.ai | `FAL_KEY` | Cover art and ornament generation (Nano Banana 2) |
 | ElevenLabs | `ELEVENLABS_API_KEY` | Multi-voice audiobook generation |
 
-Copy `.env.example` to `.env` and fill in your keys. Only the Anthropic
-key is required for the core pipeline. Art and audiobook are optional.
+Copy `.env.example` to `.env`. All model calls go through
+`ollama_client.py`, which posts to `http://localhost:11434/api/chat` by
+default (override with `OLLAMA_BASE_URL`). Set `OLLAMA_MODEL` to any model
+you have pulled; the per-role `AUTONOVEL_*_MODEL` variables let the judge
+and review models differ from the writer. Only a running Ollama server is
+required for the core pipeline — art and audiobook are optional.
 
 ---
 
