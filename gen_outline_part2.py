@@ -6,6 +6,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import get_length
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -27,28 +28,35 @@ def call_writer(prompt, max_tokens=16000):
         timeout=600,
     )
 
-part1 = open('/tmp/outline_output.md').read()
+part1 = (BASE_DIR / "outline.md").read_text()
 mystery = (BASE_DIR / "MYSTERY.md").read_text()
+length = get_length()
 
-prompt = f"""Here are the first 17 chapters of a 24-chapter outline for "The Second Son of the House of Bells."
-The outline was cut off mid-chapter-17. Continue from where it left off, then complete chapters 18-24,
-then write the Foreshadowing Ledger.
+prompt = f"""Below is a chapter outline for a novel. The finished outline should
+run about {length['chapters']} chapters ({length['total']} words total). It may be
+complete, or it may have been cut off before the final chapters and/or before the
+Foreshadowing Ledger.
+
+Your job:
+  1. If any chapters are missing between the last one present and the story's
+     planned ending, write them -- continuing seamlessly in the SAME format and
+     voice as the existing chapters, honoring the act structure already set up.
+  2. Carry the established arc to a satisfying close: the low point, the turn, the
+     climax (resolved using elements the outline already established), and a final
+     image that mirrors and transforms the opening image.
+  3. Then write the Foreshadowing Ledger.
+
+Do NOT restate chapters that are already present -- only add what's missing.
+Do NOT introduce a new premise; complete THIS story.
 
 THE OUTLINE SO FAR:
 {part1}
 
-THE CENTRAL MYSTERY (for reference):
+THE CENTRAL MYSTERY (author reference -- informs the payoffs):
 {mystery}
 
-REMAINING STRUCTURE NEEDED:
-
-Ch 17 (complete it): Maret confrontation -- she reveals the truth about the void
-Ch 18: Dark Night of the Soul -- Cass processes what he's learned
-Ch 19: Break Into Three -- new information or perspective changes everything  
-Ch 20-21: Gathering forces, making a plan
-Ch 22: The climax at the Bell Tower -- Cass answers the question
-Ch 23: Aftermath and resolution
-Ch 24: Final Image (mirror of Opening Image)
+Each new chapter needs: POV, Location, Save the Cat beat, % mark, Emotional arc,
+Try-fail cycle, Beats, Plants, Payoffs, Character movement, The lie, Word count target.
 
 Then write:
 
@@ -61,14 +69,18 @@ Include at LEAST 15 threads. Types: object, dialogue, action, symbolic, structur
 Plant-to-payoff distance must be at least 3 chapters.
 
 REMEMBER:
-- The climax uses the fourth option: Cass amplifies the question into audible range
-  so the city can hear and answer for themselves
-- This doesn't free Perin directly (Stability Trap -- not everything resolves cleanly)
-- Cass's lie must be fully shattered by the climax
-- Final Image should mirror Ch 1's Opening Image but show transformation
-- At least one quiet chapter in the back half
+- The climax must resolve using elements already established -- no deus ex machina.
+- Consequences are real: not everything resolves cleanly.
+- The protagonist's core lie must be fully confronted by the climax.
+- The final image should mirror the opening image but show transformation.
+- At least one quiet, character-focused chapter in the back half.
 """
 
 print("Calling writer model...", file=sys.stderr)
 result = call_writer(prompt)
+# Append the completion + ledger to the outline written by gen_outline.py.
+outline_path = BASE_DIR / "outline.md"
+existing = outline_path.read_text().rstrip()
+outline_path.write_text(existing + "\n\n" + result.lstrip() + "\n")
+print(f"Appended completion + ledger to {outline_path}", file=sys.stderr)
 print(result)

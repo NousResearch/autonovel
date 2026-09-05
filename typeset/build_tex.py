@@ -2,9 +2,16 @@
 """Build LaTeX source from chapter files."""
 import re
 import os
+import sys
+from pathlib import Path
 
-CHAPTERS_DIR = "/home/jeffq/autonovel/chapters"
-OUT_DIR = "/home/jeffq/autonovel/typeset"
+BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
+from novel import get_title  # noqa: E402
+
+CHAPTERS_DIR = str(BASE_DIR / "chapters")
+OUT_DIR = str(BASE_DIR / "typeset")
+AUTHOR = os.environ.get("AUTONOVEL_AUTHOR", "Claude Hermes")
 
 def latex_escape(t):
     t = t.replace('&', '\\&')
@@ -78,7 +85,7 @@ def make_drop_cap(latex_body):
     after_first = para_text[1:]
     
     # Find the rest of the first word to put in the lettrine second arg
-    # e.g. "Cass was awake" -> lettrine{C}{ass} was awake
+    # e.g. "Once she woke" -> lettrine{O}{nce} she woke
     space_idx = after_first.find(' ')
     if space_idx > 0:
         word_rest = after_first[:space_idx]
@@ -90,8 +97,17 @@ def make_drop_cap(latex_body):
     drop = f"\\lettrine[lines=2, lhang=0.1, nindent=0.2em]{{{first_letter}}}{{{word_rest}}}{para_rest}"
     return drop + '\n\n' + rest
 
+def chapter_numbers():
+    nums = []
+    for name in os.listdir(CHAPTERS_DIR):
+        m = re.match(r"ch_(\d+)\.md$", name)
+        if m:
+            nums.append(int(m.group(1)))
+    return sorted(nums)
+
+
 chapters_tex = []
-for n in range(1, 20):
+for n in chapter_numbers():
     path = os.path.join(CHAPTERS_DIR, f"ch_{n:02d}.md")
     with open(path) as f:
         text = f.read()
@@ -135,4 +151,14 @@ content = '\n\\clearpage\n\n'.join(chapters_tex)
 with open(os.path.join(OUT_DIR, "chapters_content.tex"), 'w') as f:
     f.write(content)
 
+# Write title/author macros derived from seed.txt for novel.tex to use.
+book_title = get_title()
+metadata = (
+    f"\\newcommand{{\\booktitle}}{{{latex_escape(book_title)}}}\n"
+    f"\\newcommand{{\\bookauthor}}{{{latex_escape(AUTHOR)}}}\n"
+)
+with open(os.path.join(OUT_DIR, "metadata.tex"), 'w') as f:
+    f.write(metadata)
+
 print(f"\nWrote {len(chapters_tex)} chapters to typeset/chapters_content.tex")
+print(f"Wrote title/author macros to typeset/metadata.tex ({book_title!r} / {AUTHOR!r})")

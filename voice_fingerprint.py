@@ -14,39 +14,56 @@ from collections import Counter
 BASE_DIR = Path(__file__).parent
 CHAPTERS_DIR = BASE_DIR / "chapters"
 
-# The three vocabulary wells from voice.md
-WELL_MUSICAL = {
-    "pitch", "tone", "interval", "chord", "note", "key", "octave", "fifth",
-    "third", "fourth", "second", "seventh", "flat", "sharp", "harmonic",
-    "resonance", "frequency", "vibration", "hum", "ring", "struck", "bell",
-    "bells", "clapper", "tuning", "tuned", "tune", "scale", "melody",
-    "rhythm", "beat", "measure", "rest", "composition", "composed", "sang",
-    "sung", "sing", "singing", "voice", "voices", "choir", "acoustic",
-    "acoustics", "sound", "sounds", "silence", "silent", "dissonance",
-    "consonance", "resolution", "resolve", "resolving", "progression",
-    "cadence", "tempo", "refrain", "notation", "codex", "fugue", "phrase",
-}
+# Vocabulary "wells" are the novel-specific semantic fields whose balance this
+# tool tracks across chapters. They are NOT hardcoded to any one novel: define
+# them per-novel in voice_wells.json (next to this script), e.g.
+#
+#   {
+#     "domain1": {"label": "magic",  "words": ["pitch", "tone", ...]},
+#     "domain2": {"label": "trade",  "words": ["bronze", "forge", ...]},
+#     "body":    {"label": "body",   "words": ["hand", "eyes", ...]}
+#   }
+#
+# If the file is absent, the two domain wells are empty (their metrics read 0)
+# and BODY falls back to the universal physical/sensory set below -- so the
+# tool still runs and reports its structural metrics for any novel.
 
-WELL_TRADE = {
-    "bronze", "metal", "iron", "copper", "alloy", "forge", "lathe",
-    "clapper", "gauge", "caliper", "oil", "linseed", "flux", "casting",
-    "mold", "anvil", "hammer", "file", "workshop", "bench", "tools",
-    "tool", "craft", "frame", "frames", "wax", "polish", "grain",
-    "wood", "stone", "limestone", "coin", "coins", "contract", "contracts",
-    "clause", "binding", "ratification", "petition", "ledger", "registry",
-    "license", "licensed", "broker", "brokers", "merchant", "trade",
-}
-
-WELL_BODY = {
+WELL_BODY_DEFAULT = {
     "eye", "eyes", "hand", "hands", "chest", "ribs", "jaw", "teeth",
     "tongue", "mouth", "throat", "shoulder", "shoulders", "back", "spine",
     "bone", "bones", "skin", "palm", "finger", "fingers", "thigh",
     "knee", "feet", "foot", "breath", "breathing", "pulse", "heart",
     "stomach", "gut", "temple", "temples", "skull", "wrist", "arm",
-    "neck", "needle", "pain", "ache", "pressure", "tremor", "shaking",
+    "neck", "pain", "ache", "pressure", "tremor", "shaking",
     "shake", "shook", "steady", "still", "flinch", "tense", "tight",
     "cold", "warm", "heat", "sweat",
 }
+
+
+def _load_wells():
+    """Load per-novel vocabulary wells from voice_wells.json if present."""
+    cfg_path = BASE_DIR / "voice_wells.json"
+    domain1_label, domain2_label = "domain1", "domain2"
+    domain1, domain2 = set(), set()
+    body = set(WELL_BODY_DEFAULT)
+    if cfg_path.exists():
+        try:
+            cfg = json.loads(cfg_path.read_text())
+            d1 = cfg.get("domain1", {})
+            d2 = cfg.get("domain2", {})
+            bd = cfg.get("body", {})
+            domain1 = {w.lower() for w in d1.get("words", [])}
+            domain2 = {w.lower() for w in d2.get("words", [])}
+            domain1_label = d1.get("label", domain1_label)
+            domain2_label = d2.get("label", domain2_label)
+            if bd.get("words"):
+                body = {w.lower() for w in bd["words"]}
+        except (json.JSONDecodeError, AttributeError) as e:
+            print(f"WARNING: could not parse voice_wells.json ({e}); using defaults")
+    return domain1, domain2, body, domain1_label, domain2_label
+
+
+WELL_DOMAIN1, WELL_DOMAIN2, WELL_BODY, WELL_D1_LABEL, WELL_D2_LABEL = _load_wells()
 
 # Abstract vs concrete noun indicators
 ABSTRACT_INDICATORS = {
@@ -73,10 +90,10 @@ def analyze_chapter(path):
     para_lengths = [len(p.split()) for p in paragraphs]
     
     # Vocabulary well counts
-    musical_count = sum(1 for w in lower_words if w in WELL_MUSICAL)
-    trade_count = sum(1 for w in lower_words if w in WELL_TRADE)
+    domain1_count = sum(1 for w in lower_words if w in WELL_DOMAIN1)
+    domain2_count = sum(1 for w in lower_words if w in WELL_DOMAIN2)
     body_count = sum(1 for w in lower_words if w in WELL_BODY)
-    total_well = musical_count + trade_count + body_count or 1
+    total_well = domain1_count + domain2_count + body_count or 1
     
     # Abstract noun density
     abstract_count = sum(1 for w in lower_words if w in ABSTRACT_INDICATORS)
@@ -127,8 +144,8 @@ def analyze_chapter(path):
         "long_sentences_pct": round(long_sents / len(sentences) * 100, 1) if sentences else 0,
         "avg_paragraph_length": round(statistics.mean(para_lengths), 1) if para_lengths else 0,
         "paragraph_length_std": round(statistics.stdev(para_lengths), 1) if len(para_lengths) > 1 else 0,
-        "well_musical_pct": round(musical_count / total_well * 100, 1),
-        "well_trade_pct": round(trade_count / total_well * 100, 1),
+        "well_domain1_pct": round(domain1_count / total_well * 100, 1),
+        "well_domain2_pct": round(domain2_count / total_well * 100, 1),
         "well_body_pct": round(body_count / total_well * 100, 1),
         "well_total_per_1k": round(total_well / word_count * 1000, 1) if word_count > 0 else 0,
         "abstract_per_1k": round(abstract_count / word_count * 1000, 1) if word_count > 0 else 0,
@@ -140,13 +157,28 @@ def analyze_chapter(path):
         "simile_density": round((like_count + as_count) / (word_count / 1000), 1) if word_count > 0 else 0,
     }
 
+def chapter_numbers():
+    """Sorted chapter numbers that exist on disk (any novel length)."""
+    nums = []
+    for p in CHAPTERS_DIR.glob("ch_*.md"):
+        m = re.match(r"ch_(\d+)\.md$", p.name)
+        if m:
+            nums.append(int(m.group(1)))
+    return sorted(nums)
+
+
 def main():
     results = {}
-    for ch in range(1, 25):
+    chapters = chapter_numbers()
+    for ch in chapters:
         path = CHAPTERS_DIR / f"ch_{ch:02d}.md"
         if path.exists():
             results[f"ch_{ch:02d}"] = analyze_chapter(path)
-    
+
+    if not results:
+        print("No chapters found in", CHAPTERS_DIR)
+        return
+
     # Compute novel-wide averages
     all_vals = list(results.values())
     avg = {}
@@ -174,16 +206,18 @@ def main():
                         outliers[ch_key].append(f"{key}: {r[key]} ({direction}, z={z:.1f})")
     
     # Print summary
+    d1 = f"{WELL_D1_LABEL[:4]}%"
+    d2 = f"{WELL_D2_LABEL[:4]}%"
     print("VOICE FINGERPRINT")
     print("=" * 70)
-    print(f"{'Ch':<8} {'Words':<7} {'AvgSnt':<7} {'CV':<6} {'Frag%':<7} {'Long%':<7} {'Dial%':<7} {'Mus%':<6} {'Trd%':<6} {'Bod%':<6} {'AbsPK':<6} {'HeStrt':<7}")
-    for ch in range(1, 25):
+    print(f"{'Ch':<8} {'Words':<7} {'AvgSnt':<7} {'CV':<6} {'Frag%':<7} {'Long%':<7} {'Dial%':<7} {d1:<6} {d2:<6} {'Bod%':<6} {'AbsPK':<6} {'HeStrt':<7}")
+    for ch in chapters:
         key = f"ch_{ch:02d}"
         r = results[key]
-        print(f"  {ch:<6} {r['word_count']:<7} {r['avg_sentence_length']:<7} {r['sentence_length_cv']:<6} {r['fragments_pct']:<7} {r['long_sentences_pct']:<7} {r['dialogue_ratio']:<7} {r['well_musical_pct']:<6} {r['well_trade_pct']:<6} {r['well_body_pct']:<6} {r['abstract_per_1k']:<6} {r['he_start_pct']:<7}")
-    
+        print(f"  {ch:<6} {r['word_count']:<7} {r['avg_sentence_length']:<7} {r['sentence_length_cv']:<6} {r['fragments_pct']:<7} {r['long_sentences_pct']:<7} {r['dialogue_ratio']:<7} {r['well_domain1_pct']:<6} {r['well_domain2_pct']:<6} {r['well_body_pct']:<6} {r['abstract_per_1k']:<6} {r['he_start_pct']:<7}")
+
     r = results["novel_average"]
-    print(f"  {'AVG':<6} {r['word_count']:<7} {r['avg_sentence_length']:<7} {r['sentence_length_cv']:<6} {r['fragments_pct']:<7} {r['long_sentences_pct']:<7} {r['dialogue_ratio']:<7} {r['well_musical_pct']:<6} {r['well_trade_pct']:<6} {r['well_body_pct']:<6} {r['abstract_per_1k']:<6} {r['he_start_pct']:<7}")
+    print(f"  {'AVG':<6} {r['word_count']:<7} {r['avg_sentence_length']:<7} {r['sentence_length_cv']:<6} {r['fragments_pct']:<7} {r['long_sentences_pct']:<7} {r['dialogue_ratio']:<7} {r['well_domain1_pct']:<6} {r['well_domain2_pct']:<6} {r['well_body_pct']:<6} {r['abstract_per_1k']:<6} {r['he_start_pct']:<7}")
     
     print(f"\n\nOUTLIERS (>1.5σ from mean):")
     for ch_key in sorted(outliers.keys()):

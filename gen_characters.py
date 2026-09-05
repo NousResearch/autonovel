@@ -9,6 +9,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import load_voice_part2
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -35,10 +36,7 @@ seed = (BASE_DIR / "seed.txt").read_text()
 world = (BASE_DIR / "world.md").read_text()
 
 # Voice Part 2 only
-voice = (BASE_DIR / "voice.md").read_text()
-voice_lines = voice.split('\n')
-part2_start = next(i for i, l in enumerate(voice_lines) if 'Part 2' in l)
-voice_part2 = '\n'.join(voice_lines[part2_start:])
+voice_part2 = load_voice_part2()
 
 prompt = f"""Build a complete character registry for this fantasy novel. This is CHARACTERS.MD --
 the definitive reference for WHO exists in this story, what drives them, how they speak,
@@ -75,43 +73,33 @@ Rules: Want and Need must be IN TENSION. Lie statable in one sentence.
 7. Metaphor domain  8. Directness vs indirectness
 Test: Remove dialogue tags. Can you tell who's speaking?
 
-BUILD THE REGISTRY WITH AT LEAST THESE CHARACTERS:
+DERIVE THE CAST FROM THE SEED AND WORLD. Do not invent a different premise --
+build the specific people this story needs. Include AT LEAST:
 
-1. **Cass Bellwright** (protagonist, POV character)
+1. **The protagonist / POV character** (as implied by the seed)
    - Full wound/want/need/lie chain
    - Three sliders with justification
    - Arc type (positive/negative/flat)
    - Detailed speech pattern (8 dimensions)
-   - Physical habits and tells
+   - Physical habits and tells (some arising from their role/gift, if any)
    - At least 2 secrets
    - Key relationships mapped
 
-2. **Eddan Bellwright** (father)
-   - Same depth as Cass
-   - His relationship to the sealed journals, the shaking hands
-   - What he knows and what he's hiding
+2. **A primary antagonist or opposing force, personified**
+   - Not a cartoon villain -- someone whose interests genuinely conflict
+     with the protagonist's
+   - Their own wound/want/need/lie (they should be understandable)
 
-3. **Perin Bellwright** (brother) 
-   - Even though he's absent for much of the story, he needs full depth
-   - What actually happened with the Corda contract
-   - His presence through absence
+3. **The key supporting characters the seed's central conflict requires**
+   - Family, allies, rivals, institutional figures -- whoever the plot needs
+   - At least one character connected to the protagonist by blood, history,
+     or obligation, whose situation drives the stakes
+   - Give each a clear thematic role and a reason to exist in the plot
 
-4. **Maret Corda** (antagonist)
-   - Not a villain -- someone whose interests conflicts with Cass's
-   - Her own wound/want/need/lie (she should be understandable)
+4. **1-2 additional characters** the story needs to feel populated and real
+   (a peer, a mentor, an insider with divided loyalties, etc.)
 
-5. **Rector Suvaine** (Academy Chancellor)
-   - The institutional antagonist -- the system personified
-   - She believes she's protecting Cantamura
-
-6. **Torvald Hess** (Compact leader)
-   - The outsider perspective on the system
-   - What he represents thematically
-
-7. **At least 1-2 additional characters** that the story needs
-   - A peer/friend for Cass at the Academy?
-   - Someone at the House of Corda who knows Perin?
-   - A Court Singer with divided loyalties?
+Aim for roughly 5-8 named characters total, scaled to the story.
 
 FOR EACH CHARACTER INCLUDE:
 - Name, age, role
@@ -129,12 +117,14 @@ IMPORTANT:
 - Characters must INTERCONNECT. Their wants should conflict with each other.
 - Every secret should be something that would CHANGE the story if revealed.
 - Speech patterns must be distinct enough to pass the no-tags test.
-- Give Cass habits that come from his gift (the pain, the constant listening).
-- The father's shaking hands should connect to something specific.
-- Maret Corda should be as fully realized as Cass -- a worthy antagonist.
+- Give the protagonist habits that come from their role, gift, or situation.
+- Physical tells should connect to something specific in the character's history.
+- The antagonist should be as fully realized as the protagonist -- a worthy opponent.
 - Target ~3000-4000 words. Dense character work, not padding.
 """
 
 print("Calling writer model...", file=sys.stderr)
 result = call_writer(prompt)
+(BASE_DIR / "characters.md").write_text(result)
+print(f"Saved to {BASE_DIR / 'characters.md'}", file=sys.stderr)
 print(result)

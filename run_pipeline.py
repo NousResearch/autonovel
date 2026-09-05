@@ -250,6 +250,9 @@ def run_foundation(state: dict) -> dict:
         state["iteration"] = i
 
         # 1. Generate planning documents
+        step("Generating voice identity...")
+        uv_run("gen_voice.py", timeout=300)
+
         step("Generating world bible...")
         uv_run("gen_world.py", timeout=300)
 

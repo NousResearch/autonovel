@@ -1,9 +1,26 @@
 #!/usr/bin/env python3
-"""Batch draft chapters with quick slop fix and spot-check evals."""
+"""Batch draft chapters with quick slop fix and spot-check evals.
+
+Usage: run_drafts.py [start] [end]
+  start/end default to 1 and the number of chapters in outline.md.
+"""
 import subprocess
 import sys
 import re
 import json
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent
+
+
+def outline_chapter_count(default=24):
+    """Count '### Ch N' entries in outline.md (fallback to a default)."""
+    outline = BASE_DIR / "outline.md"
+    if outline.exists():
+        n = len(re.findall(r'(?m)^###\s+Ch\s+\d+', outline.read_text()))
+        if n:
+            return n
+    return default
 
 def run(cmd, timeout=600):
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout)
@@ -30,9 +47,17 @@ def spot_eval(ch):
         return float(m_overall.group(1)), int(m_raw.group(1))
     return None, None
 
-# Chapters to draft
-chapters = list(range(11, 25))
-spot_check_chapters = {13, 17, 20, 24}  # midpoint, all-is-lost, break-into-3, finale
+# Chapters to draft: [start] [end] from argv, else 1..(outline chapter count).
+total = outline_chapter_count()
+start = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+end = int(sys.argv[2]) if len(sys.argv) > 2 else total
+chapters = list(range(start, end + 1))
+# Spot-check evals at roughly the quarter marks (midpoint, 3/4, finale, etc.).
+if chapters:
+    marks = {chapters[len(chapters) * q // 4 - 1] for q in (1, 2, 3, 4)}
+    spot_check_chapters = marks
+else:
+    spot_check_chapters = set()
 
 results = []
 
@@ -72,7 +97,7 @@ for ch in chapters:
     results.append((ch, words, slop['slop_penalty'], score))
     
     # Git commit
-    run(f"cd /home/jeffq/autonovel && git add chapters/ch_{ch:02d}.md state.json")
+    run(f"git add chapters/ch_{ch:02d}.md state.json")
     
     # Update state.json
     with open("state.json") as f:

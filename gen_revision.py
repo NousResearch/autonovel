@@ -9,6 +9,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import get_title
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -49,7 +50,7 @@ def main():
     old_path = BASE_DIR / "chapters" / f"ch_{ch_num:02d}.md"
     old_text = old_path.read_text() if old_path.exists() else "(no existing draft)"
     
-    prompt = f"""Rewrite Chapter {ch_num} of "The Second Son of the House of Bells."
+    prompt = f"""Rewrite Chapter {ch_num} of "{get_title()}".
 
 REVISION BRIEF (follow this exactly):
 {brief}

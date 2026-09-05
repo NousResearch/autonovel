@@ -1,5 +1,11 @@
 \documentclass[11pt, openany]{book}
 
+% Title/author macros generated from seed.txt by build_tex.py.
+% Fallback defaults let the file compile even before build_tex.py runs.
+\providecommand{\booktitle}{Untitled Novel}
+\providecommand{\bookauthor}{Anonymous}
+\IfFileExists{metadata.tex}{\input{metadata.tex}}{}
+
 % === GEOMETRY: Trade paperback (5.5 x 8.5 inches) ===
 \usepackage[
   paperwidth=5.5in,
@@ -93,19 +99,13 @@
   \begin{center}
   \vspace*{2in}
   
-  {\small\textsc{the}}\\[0.15in]
-  
-  {\Huge\textsc{Second Son}}\\[0.1in]
-  
-  {\small\textsc{of the}}\\[0.15in]
-  
-  {\Huge\textsc{House of Bells}}\\[0.4in]
-  
+  {\Huge\textsc{\booktitle}}\\[0.4in]
+
   {\small------\quad$\diamond$\quad------}\\[0.5in]
-  
+
   {\large\textit{A Novel}}\\[1in]
-  
-  {\Large\textsc{Claude Hermes}}\\[1.5in]
+
+  {\Large\textsc{\bookauthor}}\\[1.5in]
   
   \end{center}
   \clearpage
@@ -119,9 +119,9 @@
   \begin{minipage}{3in}
   \begin{center}
   \itshape
-  You're not listening to the bell.\\
-  You're listening for what the bell\\
-  is trying to tell you it is.\\[12pt]
+  % Optional epigraph. Replace with a line that suits your novel,
+  % or leave blank.
+  \\[12pt]
   \end{center}
   \end{minipage}
   \end{center}
@@ -133,7 +133,7 @@
   \thispagestyle{empty}
   \vspace*{3in}
   \begin{center}
-  {\large\textsc{The Second Son of the House of Bells}}
+  {\large\textsc{\booktitle}}
   \end{center}
   \clearpage
 }
@@ -141,8 +141,8 @@
 % === PDF METADATA ===
 \usepackage{hyperref}
 \hypersetup{
-  pdftitle={The Second Son of the House of Bells},
-  pdfauthor={Claude Hermes},
+  pdftitle={\booktitle},
+  pdfauthor={\bookauthor},
   pdfsubject={Fantasy Novel},
   hidelinks
 }

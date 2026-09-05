@@ -51,11 +51,13 @@ They should explore different:
 
 DO NOT just vary the same concept. Each should look like it came from a DIFFERENT designer.
 
-Examples of the range I want:
-  Direction 1: "Abstract — a single bronze bell cross-section rendered as a geological diagram, layers of metal shown like strata, the sound wave visible as concentric rings. Monochrome with one warm accent. Linocut style."
-  Direction 2: "Figurative — a boy's hands on a workbench, seen from above. Bronze filings, a pitch-gauge, a letter half-unfolded. Photorealistic, shallow depth of field. Warm lamplight."
-  Direction 3: "Typographic — the title constructed from overlapping sound waves, the letterforms vibrating. Pure geometry. Black on cream."
-  Direction 4: "Atmospheric — a limestone bowl city seen from the rim at dawn, tiny and detailed, the bell tower as the only vertical element. Watercolor. Pale gold and gray."
+Examples of the RANGE I want (these illustrate variety of approach only --
+draw the actual subject matter from THIS novel's world and style brief above,
+not from these examples):
+  Direction 1: "Abstract — the story's central object rendered as a technical or geological cross-section, its hidden structure exposed as layers or rings. Monochrome with one accent. Linocut style."
+  Direction 2: "Figurative — the protagonist's hands at their work, seen from above, surrounded by the specific tools of their craft. Photorealistic, shallow depth of field, warm directional light."
+  Direction 3: "Typographic — the title constructed from a motif central to the world, the letterforms shaped by it. Pure geometry. Two colors only."
+  Direction 4: "Atmospheric — the primary setting seen from a distance at dawn, tiny and detailed, one defining landmark as the vertical anchor. Watercolor, restrained palette."
 
 Output a JSON array of {n} objects, each with:
   "direction": one-word label (e.g. "abstract", "figurative", "atmospheric")

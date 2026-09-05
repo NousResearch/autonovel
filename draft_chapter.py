@@ -10,6 +10,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import get_title, get_length
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -77,7 +78,7 @@ def main():
     else:
         prev_tail = "(first chapter -- no previous)"
     
-    prompt = f"""Write Chapter {chapter_num} of "The Second Son of the House of Bells."
+    prompt = f"""Write Chapter {chapter_num} of "{get_title()}".
 
 VOICE DEFINITION (follow this exactly):
 {voice}
@@ -98,17 +99,20 @@ CHARACTER REGISTRY (reference for speech patterns and behavior):
 {characters}
 
 WRITING INSTRUCTIONS:
-1. Write the COMPLETE chapter. Target ~3,200 words. Do not truncate or summarize.
-2. Third-person limited, past tense, locked to Cass's POV.
+1. Write the COMPLETE chapter. Target ~{get_length()['wpc']:,} words. Do not truncate or summarize.
+2. Use the POV and tense defined in the voice and outline, locked to this
+   chapter's POV character. Do not head-hop.
 3. Hit ALL numbered beats from the outline in order.
 4. Plant ALL foreshadowing elements listed under "Plants."
-5. Show sensory detail: what Cass hears, smells, feels physically.
-6. The under-note causes specific physical pain (needle behind left eye, not vague discomfort).
+5. Show sensory detail: what the POV character hears, smells, feels physically.
+6. Any pain, sensation, or special perception should be specific and concrete,
+   not vague discomfort -- grounded in the body and in this world's rules.
 7. Dialogue follows the speech patterns defined in characters.md.
 8. No banned words from voice.md Part 1 guardrails.
 9. No AI fiction tells: no "a sense of," no "couldn't help but feel," no "eyes widened."
 10. Vary sentence length. Short sentences for impact. Longer ones to build.
-11. Metaphors from Cass's experience: sound, bronze, craft, the body's response to pitch.
+11. Metaphors should come from the POV character's own experience, expertise,
+    and world -- not from a thesaurus or generic imagery.
 12. Trust the reader. Don't explain what scenes mean. Let them land.
 13. Start the chapter in scene, not with exposition. End on a moment, not a summary.
 
@@ -128,9 +132,9 @@ PATTERNS TO AVOID (these have been flagged in previous chapters):
 20. VARY paragraph length deliberately. Never more than 3 consecutive
     paragraphs of similar length. Include at least one 1-2 sentence
     paragraph and one 6+ sentence paragraph.
-21. END the chapter differently from previous chapters. Do NOT end with
-    Cass outside listening to his father work. Find the ending that
-    belongs to THIS chapter specifically.
+21. END the chapter differently from previous chapters. Do NOT reuse a
+    recurring closing image or gesture from earlier chapters. Find the
+    ending that belongs to THIS chapter specifically.
 22. INCLUDE at least one moment that surprises -- a character saying
     the wrong thing, an emotional beat arriving early or late, a detail
     that doesn't fit the expected pattern. Predictable excellence is
@@ -140,7 +144,8 @@ PATTERNS TO AVOID (these have been flagged in previous chapters):
     summary (narrator compressing time).
 24. DIALOGUE should sound like speech, not prose. Characters should
     occasionally stumble, interrupt, trail off, or say something
-    slightly wrong. A 14-year-old does not speak in polished epigrams.
+    slightly wrong. Real people rarely speak in polished epigrams --
+    match each character's age, register, and state of mind.
 
 Write the chapter now. Full text, beginning to end.
 """

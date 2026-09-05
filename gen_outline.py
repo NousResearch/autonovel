@@ -6,6 +6,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import load_voice_part2, get_length
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -35,13 +36,11 @@ mystery = (BASE_DIR / "MYSTERY.md").read_text()
 craft = (BASE_DIR / "CRAFT.md").read_text()
 
 # Voice Part 2 only
-voice = (BASE_DIR / "voice.md").read_text()
-voice_lines = voice.split('\n')
-part2_start = next(i for i, l in enumerate(voice_lines) if 'Part 2' in l)
-voice_part2 = '\n'.join(voice_lines[part2_start:])
+voice_part2 = load_voice_part2()
+length = get_length()
 
-prompt = f"""Build a complete chapter outline for this fantasy novel. Target: 22-26 chapters,
-~80,000 words total (~3,000-4,000 words per chapter).
+prompt = f"""Build a complete chapter outline for this fantasy novel. Target: {length['chapters']} chapters,
+{length['total']} words total (~{length['wpc_range']} words per chapter).
 
 SEED CONCEPT:
 {seed}
@@ -71,8 +70,8 @@ State the percentage marks for the key novel.
 
 For EACH chapter, provide:
 ### Ch N: [Title]
-- **POV:** (always Cass, third-person limited)
-- **Location:** Which districts/locations
+- **POV:** POV character and mode, consistent with the voice doc's POV/tense
+- **Location:** Which locations/regions
 - **Save the Cat beat:** Which beat this chapter serves (Opening Image, Setup, Catalyst, etc.)
 - **% mark:** Where this falls in the novel
 - **Emotional arc:** Starting emotion → ending emotion
@@ -80,9 +79,9 @@ For EACH chapter, provide:
 - **Beats:** 3-5 specific scene beats that must happen
 - **Plants:** Foreshadowing elements planted in this chapter
 - **Payoffs:** Foreshadowing elements that pay off here
-- **Character movement:** What changes for Cass (or other characters) by chapter's end
-- **The lie:** How Cass's lie ("if I master the system, I can fix things from inside") is
-  reinforced or challenged in this chapter
+- **Character movement:** What changes for the POV character (or others) by chapter's end
+- **The lie:** How the protagonist's core lie (the false belief they hold, drawn
+  from characters.md) is reinforced or challenged in this chapter
 - **~Word count target:** for pacing
 
 ## Foreshadowing Ledger
@@ -92,34 +91,37 @@ A table tracking every planted thread:
 
 Include at LEAST 15 threads. Types: object, dialogue, action, symbolic, structural.
 
-KEY PLOT ARCHITECTURE:
+KEY PLOT ARCHITECTURE (derive the SPECIFICS from the seed, world, and characters):
 
-Act I (Ch 1-6ish): Establish Cass's world, his pain, his gift, the Academy, his family.
-Plant the mystery early (the locked room, the forbidden bells, father's tremor).
-Catalyst: something forces Cass to investigate Perin's contract.
+Act I (~first quarter): Establish the protagonist's world, their wound and want,
+the central speculative element, and the status quo. Plant the central mystery or
+tension early. Catalyst: an event that forces the protagonist into the main conflict.
 
-Act II Part 1 (Ch 7-12ish): Investigation. Cass digs into the Corda contract, encounters
-Maret, allies with Torvald and Lenne, begins hearing the harmonic more clearly.
-Midpoint: Cass learns a partial truth that changes his approach (false victory or defeat).
+Act II Part 1 (~second quarter): Rising action and investigation/pursuit of the want.
+The protagonist gains allies and encounters the opposing force. Midpoint: a partial
+truth or reversal that changes their approach (false victory or false defeat).
 
-Act II Part 2 (Ch 13-18ish): Pressure mounts. Maret moves against the Bellwrights.
-Father's secrets begin to surface. Cass's lie is increasingly unsustainable.
-All Is Lost: Cass confronts his father and learns the full truth.
+Act II Part 2 (~third quarter): Pressure mounts. The opposition moves against the
+protagonist. Secrets surface. The protagonist's lie becomes increasingly unsustainable.
+All Is Lost: the low point, where the protagonist confronts the full truth.
 
-Act III (Ch 19-24ish): Cass understands the question. Must choose how to answer.
-The climax plays out using the established intervals of Tonal Law.
-The resolution shows the aftermath of his choice.
+Act III (~final quarter): The protagonist understands what the story has really been
+asking. They must choose how to answer. The climax resolves using elements the story
+has already established. The resolution shows the aftermath of the choice.
 
 CONSTRAINTS:
-- The climax must be mechanically resolvable using established Tonal Law intervals
-- Cass's investigation should feel like a mystery plot overlaid on a coming-of-age arc
-- The Stability Trap: bad things must stay bad. Not everything resolves cleanly.
-- Perin must appear in person at some point (not just in memory/letters)
-- At least 3 chapters should be "quiet" -- character-focused, low-action, emotionally rich
-- Vary the try-fail types: 60%+ should be "yes-but" or "no-and"
-- The foreshadowing ledger must have plant-to-payoff distances of at least 3 chapters
+- The climax must be resolvable using elements (rules, objects, relationships) the
+  outline has already established -- no deus ex machina.
+- The central plot should braid with the protagonist's internal/emotional arc.
+- Consequences must be real: not everything resolves cleanly.
+- Any character who matters to the climax must appear in person before it.
+- At least 3 chapters should be "quiet" -- character-focused, low-action, emotionally rich.
+- Vary the try-fail types: 60%+ should be "yes-but" or "no-and".
+- The foreshadowing ledger must have plant-to-payoff distances of at least 3 chapters.
 """
 
 print("Calling writer model...", file=sys.stderr)
 result = call_writer(prompt)
+(BASE_DIR / "outline.md").write_text(result)
+print(f"Saved to {BASE_DIR / 'outline.md'}", file=sys.stderr)
 print(result)

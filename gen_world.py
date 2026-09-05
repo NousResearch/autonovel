@@ -9,6 +9,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import load_voice_part2
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -33,13 +34,10 @@ def call_writer(prompt, max_tokens=16000):
     )
 
 seed = (BASE_DIR / "seed.txt").read_text()
-voice = (BASE_DIR / "voice.md").read_text()
 craft = (BASE_DIR / "CRAFT.md").read_text()
 
 # Extract voice Part 2 only (the novel-specific voice)
-voice_lines = voice.split('\n')
-part2_start = next(i for i, l in enumerate(voice_lines) if 'Part 2' in l)
-voice_part2 = '\n'.join(voice_lines[part2_start:])
+voice_part2 = load_voice_part2()
 
 prompt = f"""Build a complete world bible for this fantasy novel. This is the WORLD.MD file -- 
 the definitive reference for everything that EXISTS in this world. A writer should be able 
@@ -68,36 +66,39 @@ A timeline of major events. Focus on events that create PRESENT-DAY tensions.
 Include the founding myth, key turning points, and recent events that matter to the plot.
 
 ## Magic System
-### Hard Rules (Tonal Law)
-Specific, testable rules. What intervals do what. What progressions bind.
-What happens when you break the rules. Include COSTS and LIMITATIONS prominently.
+### Hard Rules
+The core speculative system from the seed, stated as specific, testable rules.
+What it does, what binds or triggers it, what happens when the rules are broken.
+Include COSTS and LIMITATIONS prominently.
 
-### Soft Magic (Cass's Gift)
-What he perceives, how it works, what it costs HIM specifically.
-This should be mysterious but have consistent internal logic.
+### Soft Magic / Special Perception (if any)
+Any less-systematized abilities or perceptions central characters have: what
+is perceived, how it works, what it costs the perceiver specifically.
+Mysterious but with consistent internal logic. Omit if the story has none.
 
 ### Societal Implications
-How does tonal law shape: governance, commerce, education, class structure,
-crime, family life, childhood, aging, disability?
+How does the magic/speculative system shape: governance, commerce, education,
+class structure, crime, family life, childhood, aging, disability?
 
 ## Geography
-Cantamura's physical layout, districts, the natural amphitheater's acoustic properties.
-Neighboring places (at least 2-3). Sensory signatures for each location.
+The primary setting's physical layout and districts/regions, with the specific
+physical and sensory properties that define it. Neighboring places (at least
+2-3). A sensory signature for each location.
 
 ## Factions & Politics
 Who holds power, who wants it, who's being crushed by it.
 At least 3-4 factions with opposing interests.
 
 ## Bestiary / Flora / Natural World
-What's unique about the natural world in and around Cantamura?
+What's unique about the natural world in and around the primary setting?
 
 ## Cultural Details
 Customs, taboos, festivals, food, clothing, coming-of-age rituals.
 Things that make daily life feel SPECIFIC.
 
 ## Internal Consistency Rules
-Hard constraints a writer must not violate. The physics of sound in this world.
-What's possible and what's not.
+Hard constraints a writer must not violate. The governing physics/logic of
+this world's core system. What's possible and what's not.
 
 IMPORTANT:
 - Be SPECIFIC. Not "the city has districts" but name them, describe them, 
@@ -115,4 +116,6 @@ IMPORTANT:
 
 print("Calling writer model...", file=sys.stderr)
 result = call_writer(prompt)
+(BASE_DIR / "world.md").write_text(result)
+print(f"Saved to {BASE_DIR / 'world.md'}", file=sys.stderr)
 print(result)

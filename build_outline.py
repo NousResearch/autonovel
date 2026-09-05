@@ -12,6 +12,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import chapter_numbers
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -45,8 +46,8 @@ def main():
     characters = (BASE_DIR / "characters.md").read_text()[:3000]
     
     entries = []
-    
-    for ch in range(1, 20):
+
+    for ch in chapter_numbers():
         path = CHAPTERS_DIR / f"ch_{ch:02d}.md"
         text = path.read_text()
         wc = len(text.split())

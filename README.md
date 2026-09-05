@@ -15,28 +15,99 @@ See the `autonovel/bells` branch.
 
 ## Quick Start
 
-Prerequisite: a running [Ollama](https://ollama.com) server. Install it,
-then pull a model:
+### 1. Start Ollama (the local model engine)
+
+Install [Ollama](https://ollama.com), pull a model, and leave it running.
+Nothing in the pipeline works without it — and no API key is required.
 
 ```bash
 ollama pull llama3.1     # or any chat model you prefer
 ollama serve             # serves the API at http://localhost:11434
 ```
 
+### 2. Install the project
+
 ```bash
-# Clone and setup
 git clone <repo-url> && cd autonovel
-cp .env.example .env    # Set your model name (and optional fal.ai / ElevenLabs keys)
+uv sync                 # install Python dependencies
+cp .env.example .env    # optional — only for cover art / audiobook keys
+```
 
-# Install dependencies
-uv sync
+`.env` is optional: the core novel pipeline needs no keys. Add `FAL_KEY`
+(cover art) or `ELEVENLABS_API_KEY` (audiobook) only if you want those
+export extras.
 
-# Generate a seed concept (or write your own in seed.txt)
+### 3. Write your seed
+
+`seed.txt` is the only file you write. Put a title on the first line, then
+the premise. Add an optional `LENGTH:` line to size the book.
+
+```
+The Salt Cartographers
+LENGTH: novella
+HOOK: In a desert that was once a sea, mapmakers read the salt to find hidden water.
+WORLD: Endless salt flats; cities built in dry harbors.
+MAGIC/COST: Reading salt-memory ages the reader.
+TENSION: One cartographer must choose between selling a map and saving a town.
+THEME: What do we owe the places that made us?
+```
+
+Or brainstorm concepts with the model and paste one in:
+
+```bash
 uv run python seed.py
+```
 
-# Run the full pipeline
+### 4. Run the pipeline
+
+```bash
+uv run python run_pipeline.py --from-scratch     # full run: seed → finished book
+```
+
+Or run one phase at a time (recommended the first time, so you can inspect
+each stage before continuing):
+
+```bash
+uv run python run_pipeline.py --phase foundation   # world, characters, outline, voice, canon
+uv run python run_pipeline.py --phase drafting     # write + score each chapter
+uv run python run_pipeline.py --phase revision     # adversarial edits, reader panel, review
+uv run python run_pipeline.py --phase export       # outline rebuild, art, audiobook, typeset
+```
+
+**Model choice matters.** `llama3.1` (8B) will *run*, but a full-length
+novel is demanding — a larger local model produces much better prose. Set
+different models per role without touching code:
+
+```bash
+AUTONOVEL_WRITER_MODEL=qwen2.5:32b \
+AUTONOVEL_JUDGE_MODEL=llama3.1 \
 uv run python run_pipeline.py --from-scratch
 ```
+
+**Expect a long run.** A full novel is hundreds of model calls (foundation
+loops plus a draft and several revision passes per chapter). On a local
+machine that is hours, not minutes — start with `--phase foundation` to
+confirm you like the world and outline first, or pick a shorter `LENGTH`.
+
+### Writing your own novel
+
+`seed.txt` is the only file you need to write. Put your premise there
+(a title on the first line, then hook / world / magic+cost / tension /
+theme — the format `seed.py` prints). Everything downstream — voice,
+world, characters, outline, canon, chapters, evaluation, cover, and
+typeset title — is derived from it, so no code changes are needed to
+write a different book.
+
+**Length.** Pick how long the book is with a `LENGTH:` line in `seed.txt`
+(or the `AUTONOVEL_LENGTH` env var): `short-story` (~5k words),
+`novelette` (~12k), `novella` (~30k), `novel` (~80k, default), or `epic`
+(~130k). It sets the outline's chapter count and per-chapter word target;
+the drafting and revision loops adapt automatically.
+
+Optional per-novel tuning: `voice_wells.json`
+(vocabulary fields for `voice_fingerprint.py`) and `audiobook_voices.json`
+(speaker→voice casting for the audiobook). Set `AUTONOVEL_TITLE` /
+`AUTONOVEL_AUTHOR` to override the derived title/author.
 
 ---
 
@@ -73,12 +144,14 @@ See [PIPELINE.md](PIPELINE.md) for the full technical specification.
 | Tool | Purpose |
 |------|---------|
 | `seed.py` | Generate seed concepts |
+| `gen_voice.py` | Seed → voice.md Part 2 (per-novel voice identity) |
 | `gen_world.py` | Seed → world bible |
 | `gen_characters.py` | Seed + world → character registry |
 | `gen_outline.py` | Outline with beats and foreshadowing |
-| `gen_outline_part2.py` | Foreshadowing ledger |
+| `gen_outline_part2.py` | Complete the outline + foreshadowing ledger |
 | `gen_canon.py` | Cross-reference hard facts |
-| `voice_fingerprint.py` | Voice analysis and discovery |
+| `voice_fingerprint.py` | Voice analysis (per-novel wells via `voice_wells.json`) |
+| `novel.py` | Shared helpers: derive title/premise/voice from `seed.txt` |
 
 ### Drafting
 | Tool | Purpose |

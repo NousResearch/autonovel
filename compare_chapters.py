@@ -17,6 +17,7 @@ from datetime import datetime
 from dotenv import load_dotenv
 
 from ollama_client import chat
+from novel import chapter_numbers
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -185,7 +186,7 @@ def main():
         print(json.dumps(result, indent=2))
     else:
         # Full tournament
-        chapters = list(range(1, 25))
+        chapters = chapter_numbers()
         ranking, elo, matchups = run_tournament(chapters)
         
         print(f"\n{'='*50}")
