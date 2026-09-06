@@ -89,6 +89,18 @@ loops plus a draft and several revision passes per chapter). On a local
 machine that is hours, not minutes — start with `--phase foundation` to
 confirm you like the world and outline first, or pick a shorter `LENGTH`.
 
+**If a step times out** (e.g. `gen_world.py … timed out after 300s`), the
+model just needs more time than the step allows. All timeouts are scaled by
+`AUTONOVEL_TIMEOUT_FACTOR` (default `2`) — raise it for slow or CPU-only
+hardware:
+
+```bash
+AUTONOVEL_TIMEOUT_FACTOR=4 uv run python run_pipeline.py --phase foundation
+```
+
+It also helps to warm the model first (`ollama run <model> ""`) so the first
+call doesn't pay model-load time on top of generation.
+
 ### Writing your own novel
 
 `seed.txt` is the only file you need to write. Put your premise there
@@ -98,13 +110,34 @@ world, characters, outline, canon, chapters, evaluation, cover, and
 typeset title — is derived from it, so no code changes are needed to
 write a different book.
 
-**Length.** Pick how long the book is with a `LENGTH:` line in `seed.txt`
-(or the `AUTONOVEL_LENGTH` env var): `short-story` (~5k words),
-`novelette` (~12k), `novella` (~30k), `novel` (~80k, default), or `epic`
-(~130k). It sets the outline's chapter count and per-chapter word target;
-the drafting and revision loops adapt automatically.
+### Choosing the length
 
-Optional per-novel tuning: `voice_wells.json`
+Pick how long the book is. The preset sets the outline's chapter count and
+the per-chapter word target; the drafting and revision loops adapt to
+whatever the outline produces.
+
+| Preset | Chapters | Words/chapter | ~Total |
+|--------|----------|---------------|--------|
+| `short-story` | 1 | ~5,000 | ~5k |
+| `novelette` | 3–5 | ~3,000 | ~12k |
+| `novella` | 8–12 | ~3,000 | ~30k |
+| `novel` *(default)* | 22–26 | ~3,200 | ~80k |
+| `epic` | 30–40 | ~3,500 | ~130k |
+
+Set it either way (env var wins if both are present; unknown values warn
+and fall back to `novel`):
+
+```bash
+# In seed.txt — keeps seed.txt as the only file you edit:
+LENGTH: novella
+
+# Or as a one-off override for a single run:
+AUTONOVEL_LENGTH=novella uv run python run_pipeline.py --from-scratch
+```
+
+### Optional per-novel tuning
+
+`voice_wells.json`
 (vocabulary fields for `voice_fingerprint.py`) and `audiobook_voices.json`
 (speaker→voice casting for the audiobook). Set `AUTONOVEL_TITLE` /
 `AUTONOVEL_AUTHOR` to override the derived title/author.

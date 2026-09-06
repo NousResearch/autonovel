@@ -113,13 +113,31 @@ def step(text: str):
 # Helpers: subprocess execution
 # ---------------------------------------------------------------------------
 
+def _timeout_factor() -> float:
+    """Scale every subprocess timeout. Local models are slow, so this defaults
+    to 2x; raise AUTONOVEL_TIMEOUT_FACTOR for slower hardware."""
+    try:
+        f = float(os.environ.get("AUTONOVEL_TIMEOUT_FACTOR", "2"))
+        return f if f > 0 else 2.0
+    except (TypeError, ValueError):
+        return 2.0
+
+
+TIMEOUT_FACTOR = _timeout_factor()
+
+
 def run_tool(cmd: str, timeout: int = 600, check: bool = False) -> subprocess.CompletedProcess:
     """
     Run a tool as a subprocess, capturing output.
     Uses shell=True so callers can pass full command strings.
     Returns CompletedProcess; never raises unless check=True.
+
+    The timeout is scaled by AUTONOVEL_TIMEOUT_FACTOR (default 2), with a small
+    headroom over the model call's own timeout so the clearer HTTP error
+    surfaces first.
     """
-    step(f"RUN: {cmd}")
+    timeout = int(timeout * TIMEOUT_FACTOR) + 30
+    step(f"RUN: {cmd}  (timeout {timeout}s)")
     try:
         result = subprocess.run(
             cmd, shell=True, capture_output=True, text=True,

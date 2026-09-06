@@ -23,6 +23,23 @@ OLLAMA_BASE_URL = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434").rs
 DEFAULT_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.1")
 
 
+def _timeout_factor():
+    """Multiplier applied to every request timeout.
+
+    Local models are much slower than a hosted API, so timeouts default to 2x
+    the value each caller passes. Raise AUTONOVEL_TIMEOUT_FACTOR for slow
+    hardware (e.g. 4 for CPU-only), or lower it for fast setups.
+    """
+    try:
+        f = float(os.environ.get("AUTONOVEL_TIMEOUT_FACTOR", "2"))
+        return f if f > 0 else 2.0
+    except (TypeError, ValueError):
+        return 2.0
+
+
+TIMEOUT_FACTOR = _timeout_factor()
+
+
 def chat(
     prompt,
     *,
@@ -44,7 +61,8 @@ def chat(
         json_mode:   If True, ask Ollama to constrain output to valid JSON
                      (``format: "json"``). Callers keep their own JSON-parsing
                      safeguards on top of this.
-        timeout:     Request timeout in seconds.
+        timeout:     Base request timeout in seconds; the effective timeout is
+                     this times AUTONOVEL_TIMEOUT_FACTOR (default 2).
 
     Returns:
         The assistant response text (str).
@@ -70,6 +88,10 @@ def chat(
     if json_mode:
         payload["format"] = "json"
 
-    resp = httpx.post(f"{OLLAMA_BASE_URL}/api/chat", json=payload, timeout=timeout)
+    resp = httpx.post(
+        f"{OLLAMA_BASE_URL}/api/chat",
+        json=payload,
+        timeout=timeout * TIMEOUT_FACTOR,
+    )
     resp.raise_for_status()
     return resp.json()["message"]["content"]

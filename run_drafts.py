@@ -4,6 +4,7 @@
 Usage: run_drafts.py [start] [end]
   start/end default to 1 and the number of chapters in outline.md.
 """
+import os
 import subprocess
 import sys
 import re
@@ -11,6 +12,19 @@ import json
 from pathlib import Path
 
 BASE_DIR = Path(__file__).parent
+
+
+def _timeout_factor():
+    """Scale subprocess timeouts (default 2x) to match the model-call timeouts
+    in ollama_client; raise AUTONOVEL_TIMEOUT_FACTOR for slow hardware."""
+    try:
+        f = float(os.environ.get("AUTONOVEL_TIMEOUT_FACTOR", "2"))
+        return f if f > 0 else 2.0
+    except (TypeError, ValueError):
+        return 2.0
+
+
+TIMEOUT_FACTOR = _timeout_factor()
 
 
 def outline_chapter_count(default=24):
@@ -23,6 +37,7 @@ def outline_chapter_count(default=24):
     return default
 
 def run(cmd, timeout=600):
+    timeout = int(timeout * TIMEOUT_FACTOR) + 30
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout)
     return r.stdout + r.stderr, r.returncode
 
