@@ -24,11 +24,16 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
 
 BASE_DIR = Path(__file__).parent
+# Load .env before reading any AUTONOVEL_* settings (e.g. TIMEOUT_FACTOR) so
+# config in .env applies to the orchestrator, not just the child scripts.
+load_dotenv(BASE_DIR / ".env")
 STATE_FILE = BASE_DIR / "state.json"
 RESULTS_FILE = BASE_DIR / "results.tsv"
 CHAPTERS_DIR = BASE_DIR / "chapters"
