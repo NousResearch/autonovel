@@ -77,16 +77,22 @@ def _timeout_factor():
 TIMEOUT_FACTOR = _timeout_factor()
 
 
-def _require_key(env_name):
+def default_model(provider=None):
+    """The default model for a provider (the current provider if None)."""
+    prov = (provider or PROVIDER).strip().lower()
+    return _DEFAULT_MODELS.get(prov, _DEFAULT_MODELS["ollama"])
+
+
+def _require_key(env_name, provider):
     key = os.environ.get(env_name, "")
     if not key:
         raise RuntimeError(
-            f"{env_name} is not set, but AUTONOVEL_PROVIDER={PROVIDER!r} requires it."
+            f"{env_name} is not set, but the {provider!r} provider requires it."
         )
     return key
 
 
-def _post_json(url, *, headers=None, json=None, timeout):
+def _post_json(url, *, headers=None, json=None, timeout, provider):
     """POST and return parsed JSON, surfacing the server's error body on
     failure. httpx's raise_for_status() discards the body, but providers put
     the actual reason there (e.g. Ollama returns {"error": "..."} with a 500),
@@ -97,7 +103,7 @@ def _post_json(url, *, headers=None, json=None, timeout):
         if len(detail) > 800:
             detail = detail[:800] + " …"
         raise RuntimeError(
-            f"{PROVIDER} API error: HTTP {resp.status_code} from {url}"
+            f"{provider} API error: HTTP {resp.status_code} from {url}"
             + (f"\n{detail}" if detail else "")
         )
     return resp.json()
@@ -112,13 +118,14 @@ def chat(
     temperature=None,
     json_mode=False,
     timeout=600,
+    provider=None,
 ):
     """Send a single-turn chat and return the assistant's response text.
 
     Args:
         prompt:      User message content (str).
         system:      Optional system prompt (str).
-        model:       Model name; falls back to the provider's DEFAULT_MODEL.
+        model:       Model name; falls back to the provider's default model.
         max_tokens:  Output-token cap (mapped to each provider's field).
         temperature: Sampling temperature.
         json_mode:   Ask for JSON output where the provider supports it
@@ -126,30 +133,34 @@ def chat(
                      Anthropic has no such flag, so this is best-effort there
                      and callers keep their own JSON-parsing safeguards.
         timeout:     Base timeout in seconds; effective = timeout * TIMEOUT_FACTOR.
+        provider:    Override the backend for this one call (e.g. run the review
+                     step on a hosted model while the rest uses Ollama). Falls
+                     back to AUTONOVEL_PROVIDER.
     """
-    model = model or DEFAULT_MODEL
+    prov = (provider or PROVIDER).strip().lower()
+    model = model or default_model(prov)
     t = timeout * TIMEOUT_FACTOR
 
-    if PROVIDER == "ollama":
+    if prov == "ollama":
         return _chat_ollama(prompt, system, model, max_tokens, temperature, json_mode, t)
-    if PROVIDER == "openai":
+    if prov == "openai":
         return _chat_openai_compatible(
-            OPENAI_BASE_URL, _require_key("OPENAI_API_KEY"), {},
+            "openai", OPENAI_BASE_URL, _require_key("OPENAI_API_KEY", "openai"), {},
             prompt, system, model, max_tokens, temperature, json_mode, t)
-    if PROVIDER == "openrouter":
+    if prov == "openrouter":
         headers = {}
         if os.environ.get("OPENROUTER_SITE_URL"):
             headers["HTTP-Referer"] = os.environ["OPENROUTER_SITE_URL"]
         if os.environ.get("OPENROUTER_APP_NAME"):
             headers["X-Title"] = os.environ["OPENROUTER_APP_NAME"]
         return _chat_openai_compatible(
-            OPENROUTER_BASE_URL, _require_key("OPENROUTER_API_KEY"), headers,
-            prompt, system, model, max_tokens, temperature, json_mode, t)
-    if PROVIDER == "anthropic":
+            "openrouter", OPENROUTER_BASE_URL, _require_key("OPENROUTER_API_KEY", "openrouter"),
+            headers, prompt, system, model, max_tokens, temperature, json_mode, t)
+    if prov == "anthropic":
         return _chat_anthropic(prompt, system, model, max_tokens, temperature, json_mode, t)
 
     raise RuntimeError(
-        f"Unknown AUTONOVEL_PROVIDER={PROVIDER!r}. "
+        f"Unknown provider {prov!r} (from AUTONOVEL_PROVIDER or a per-role override). "
         f"Use one of: ollama, openai, openrouter, anthropic."
     )
 
@@ -174,11 +185,12 @@ def _chat_ollama(prompt, system, model, max_tokens, temperature, json_mode, time
     if json_mode:
         payload["format"] = "json"
 
-    data = _post_json(f"{OLLAMA_BASE_URL}/api/chat", json=payload, timeout=timeout)
+    data = _post_json(f"{OLLAMA_BASE_URL}/api/chat", json=payload,
+                      timeout=timeout, provider="ollama")
     return data["message"]["content"]
 
 
-def _chat_openai_compatible(base_url, api_key, extra_headers,
+def _chat_openai_compatible(provider, base_url, api_key, extra_headers,
                             prompt, system, model, max_tokens, temperature,
                             json_mode, timeout):
     messages = []
@@ -198,13 +210,13 @@ def _chat_openai_compatible(base_url, api_key, extra_headers,
     headers.update(extra_headers)
 
     data = _post_json(f"{base_url}/chat/completions", headers=headers,
-                      json=payload, timeout=timeout)
+                      json=payload, timeout=timeout, provider=provider)
     return data["choices"][0]["message"]["content"]
 
 
 def _chat_anthropic(prompt, system, model, max_tokens, temperature, json_mode, timeout):
     headers = {
-        "x-api-key": _require_key("ANTHROPIC_API_KEY"),
+        "x-api-key": _require_key("ANTHROPIC_API_KEY", "anthropic"),
         "anthropic-version": ANTHROPIC_VERSION,
         "content-type": "application/json",
     }
@@ -221,5 +233,5 @@ def _chat_anthropic(prompt, system, model, max_tokens, temperature, json_mode, t
     # parse safeguards handle it. json_mode is intentionally a no-op here.
 
     data = _post_json(f"{ANTHROPIC_BASE_URL}/v1/messages", headers=headers,
-                      json=payload, timeout=timeout)
+                      json=payload, timeout=timeout, provider="anthropic")
     return data["content"][0]["text"]

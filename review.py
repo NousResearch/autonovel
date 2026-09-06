@@ -20,47 +20,64 @@ from pathlib import Path
 from datetime import datetime
 from dotenv import load_dotenv
 
-from llm_client import chat, DEFAULT_MODEL
+from llm_client import chat, default_model
+from novel import get_title
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env", override=True)
 
-# Review model — configure a capable local model for literary analysis
-REVIEW_MODEL = os.environ.get("AUTONOVEL_REVIEW_MODEL", DEFAULT_MODEL)
+# The "Professor" (review) step. Assign it a more powerful model -- and even a
+# different provider -- than the writer/judge, since deep craft review benefits
+# most from the strongest model available:
+#   AUTONOVEL_REVIEW_PROVIDER  ollama | openai | openrouter | anthropic (optional)
+#   AUTONOVEL_REVIEW_MODEL     model name for that provider
+REVIEW_PROVIDER = os.environ.get("AUTONOVEL_REVIEW_PROVIDER") or None
+REVIEW_MODEL = os.environ.get("AUTONOVEL_REVIEW_MODEL") or default_model(REVIEW_PROVIDER)
 
 CHAPTERS_DIR = BASE_DIR / "chapters"
 LOGS_DIR = BASE_DIR / "edit_logs"
 
-REVIEW_PROMPT = """Read the below novel, "{title}". Review it first as a literary critic (like a newspaper book review) and then as a professor of fiction. In the later review, give specific, actionable suggestions for any defects you find. Be fair but honest. You don't *have* to find defects.
+REVIEW_PROMPT = """Read the below novel, "{title}". Review it as (1) a literary
+critic writing a fair, newspaper-style verdict, and (2) a professor of fiction
+giving specific, actionable craft suggestions. Be honest but fair -- you do NOT
+have to invent defects.
 
+Respond with a SINGLE JSON object, no markdown fences and no preamble:
+{{
+  "stars": <number 0-5, the critic's overall rating; half-steps like 4.5 allowed>,
+  "critic_summary": "<2-4 sentence verdict>",
+  "items": [
+    {{
+      "title": "<short name of the issue>",
+      "severity": "major" | "moderate" | "minor",
+      "type": "compression" | "addition" | "mechanical" | "structural" | "revision",
+      "qualified": <true if this is a hedged nitpick rather than a real defect>,
+      "chapter": <chapter number this applies to, or null>,
+      "suggestion": "<one concrete, actionable revision>"
+    }}
+  ]
+}}
+
+Only list genuine, actionable craft defects in "items", most important first.
+If the novel has none worth fixing, return "items": [].
+
+NOVEL:
 {manuscript}"""
 
 
-def call_opus(prompt, max_tokens=8000):
-    """Call the review model with the full manuscript."""
-    print(f"Sending to {REVIEW_MODEL} ({len(prompt):,} chars)...", file=sys.stderr)
+def call_review(prompt, max_tokens=8000):
+    """Call the review model (JSON mode) with the full manuscript."""
+    where = f"{REVIEW_PROVIDER}:{REVIEW_MODEL}" if REVIEW_PROVIDER else REVIEW_MODEL
+    print(f"Sending to {where} ({len(prompt):,} chars)...", file=sys.stderr)
     return chat(
         prompt,
         model=REVIEW_MODEL,
+        provider=REVIEW_PROVIDER,
         max_tokens=max_tokens,
         temperature=0.3,
+        json_mode=True,
         timeout=600,
     )
-
-
-def get_title():
-    """Extract novel title from first chapter or outline."""
-    outline = BASE_DIR / "outline.md"
-    if outline.exists():
-        first_line = outline.read_text().split("\n")[0]
-        title = first_line.lstrip("# ").strip()
-        if title:
-            return title
-    ch1 = CHAPTERS_DIR / "ch_01.md"
-    if ch1.exists():
-        first_line = ch1.read_text().split("\n")[0]
-        return first_line.lstrip("# ").strip()
-    return "Untitled Novel"
 
 
 def build_manuscript():
@@ -80,88 +97,80 @@ def build_manuscript():
     return manuscript
 
 
+def _extract_json(text):
+    """Pull the JSON object out of a model response (tolerates fences/prose)."""
+    text = text.strip()
+    if text.startswith("```"):
+        text = re.sub(r'^```\w*\n?', '', text)
+        text = re.sub(r'\n?```$', '', text)
+    start = text.find('{')
+    if start == -1:
+        raise ValueError("No JSON object found in review")
+    depth, in_str, esc = 0, False, False
+    for i in range(start, len(text)):
+        c = text[i]
+        if esc:
+            esc = False
+            continue
+        if c == '\\' and in_str:
+            esc = True
+            continue
+        if c == '"':
+            in_str = not in_str
+            continue
+        if in_str:
+            continue
+        if c == '{':
+            depth += 1
+        elif c == '}':
+            depth -= 1
+            if depth == 0:
+                return json.loads(text[start:i + 1], strict=False)
+    return json.loads(text[start:], strict=False)
+
+
+_VALID_SEVERITY = {"major", "moderate", "minor"}
+
+
 def parse_review(review_text):
-    """Parse a review into structured actionable items."""
+    """Parse a JSON review into the internal structured shape.
+
+    Robust to a model that wraps the JSON in prose or fails to return valid
+    JSON -- in that case it degrades to zero items (the human-readable copy is
+    still saved) rather than crashing the pipeline.
+    """
+    try:
+        data = _extract_json(review_text)
+    except (ValueError, json.JSONDecodeError) as e:
+        print(f"WARNING: could not parse review as JSON ({e}); treating as 0 items.",
+              file=sys.stderr)
+        data = {}
+
     items = []
-    
-    # Split into critic and professor sections
-    sections = re.split(r'(?:Professor|PROFESSOR|professor).*?(?:Review|Assessment|Analysis|Craft)', 
-                        review_text, maxsplit=1)
-    
-    critic_text = sections[0] if sections else review_text
-    professor_text = sections[1] if len(sections) > 1 else ""
-    
-    # Extract star rating
-    star_match = re.search(r'★+½?|(\d+\.?\d*)\s*/?\s*(?:out of\s*)?(?:five|5)', critic_text)
-    stars = None
-    if star_match:
-        star_str = star_match.group(0)
-        stars = star_str.count('★') + (0.5 if '½' in star_str else 0)
-    
-    # Extract professor's numbered items
-    # Look for patterns like "1. Title" or "Problem:" or "Suggestion:"
-    prof_items = re.split(r'\n(?=\d+\.\s+[A-Z])', professor_text)
-    
-    for section in prof_items:
-        if not section.strip():
+    for idx, it in enumerate(data.get("items") or [], 1):
+        if not isinstance(it, dict):
             continue
-        
-        # Extract the item title/number
-        title_match = re.match(r'(\d+)\.\s+(.+?)(?:\n|$)', section)
-        if not title_match:
-            continue
-        
-        num = int(title_match.group(1))
-        title = title_match.group(2).strip()
-        
-        # Classify severity based on language
-        text_lower = section.lower()
-        if any(w in text_lower for w in ['major', 'significant', 'primary', 'most important']):
-            severity = "major"
-        elif any(w in text_lower for w in ['minor', 'small', 'slight', 'cosmetic']):
-            severity = "minor"
-        else:
-            severity = "moderate"
-        
-        # Classify type
-        if any(w in text_lower for w in ['cut', 'compress', 'trim', 'reduce', 'consolidate']):
-            fix_type = "compression"
-        elif any(w in text_lower for w in ['add', 'expand', 'introduce', 'give', 'more']):
-            fix_type = "addition"  
-        elif any(w in text_lower for w in ['repetit', 'recurring', 'frequency', 'tic', 'gesture']):
-            fix_type = "mechanical"
-        elif any(w in text_lower for w in ['restructur', 'rearrang', 'move', 'reorganiz']):
-            fix_type = "structural"
-        else:
-            fix_type = "revision"
-        
-        # Check if this is qualified/hedged (diminishing returns signal)
-        qualified = any(phrase in text_lower for phrase in [
-            'individually fine', 'largely successful', 'each instance works',
-            'minor relative to', 'small complaint', 'costs of ambition',
-            'not a flaw', 'deliberate choice', 'thematically coherent'
-        ])
-        
-        # Extract specific suggestion
-        suggestion = ""
-        sugg_match = re.search(r'(?:Specific\s+)?[Ss]uggestion[s]?:?\s*\n?(.*?)(?=\n\d+\.|\n\n[A-Z]|\Z)', 
-                               section, re.DOTALL)
-        if sugg_match:
-            suggestion = sugg_match.group(1).strip()[:500]
-        
+        sev = str(it.get("severity", "moderate")).lower()
         items.append({
-            "number": num,
-            "title": title,
-            "severity": severity,
-            "type": fix_type,
-            "qualified": qualified,
-            "suggestion": suggestion,
-            "full_text": section.strip()[:1000],
+            "number": idx,
+            "title": (str(it.get("title", "")).strip() or f"Item {idx}"),
+            "severity": sev if sev in _VALID_SEVERITY else "moderate",
+            "type": str(it.get("type", "revision")).lower(),
+            "qualified": bool(it.get("qualified", False)),
+            "chapter": it.get("chapter"),
+            "suggestion": str(it.get("suggestion", "")).strip()[:500],
+            "full_text": json.dumps(it)[:1000],
         })
-    
+
+    stars = data.get("stars")
+    try:
+        stars = float(stars) if stars is not None else None
+    except (TypeError, ValueError):
+        stars = None
+
     return {
         "stars": stars,
-        "critic_summary": critic_text.strip()[:500],
+        "critic_summary": str(data.get("critic_summary", "")).strip()[:500],
         "professor_items": items,
         "total_items": len(items),
         "major_items": sum(1 for i in items if i["severity"] == "major"),
@@ -200,7 +209,7 @@ def cmd_review(args):
     
     prompt = REVIEW_PROMPT.format(title=title, manuscript=manuscript)
     
-    review_text = call_opus(prompt)
+    review_text = call_review(prompt)
     
     # Save raw review
     LOGS_DIR.mkdir(exist_ok=True)

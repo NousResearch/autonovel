@@ -12,7 +12,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from llm_client import chat, DEFAULT_MODEL
-from novel import chapter_numbers
+from novel import chapter_numbers, get_title
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
@@ -85,10 +85,10 @@ JSON only, no other text."""
     
     # Build new outline
     lines = []
-    lines.append("# THE SECOND SON OF THE HOUSE OF BELLS")
+    lines.append(f"# {get_title().upper()}")
     lines.append("## Chapter Outline (reflects actual novel as-written)")
     lines.append("")
-    lines.append(f"**23 chapters, {sum(e['words'] for e in entries):,} words**")
+    lines.append(f"**{len(entries)} chapters, {sum(e['words'] for e in entries):,} words**")
     lines.append("")
     lines.append("---")
     lines.append("")
@@ -152,7 +152,7 @@ JSON only, no other text."""
     lines.append("")
     lines.append("---")
     lines.append("")
-    lines.append("*Outline rebuilt from actual chapters, Cycle 5.*")
+    lines.append("*Outline rebuilt from the actual chapters.*")
     
     out = '\n'.join(lines)
     (BASE_DIR / "outline.md").write_text(out)
