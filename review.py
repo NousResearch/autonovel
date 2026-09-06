@@ -20,13 +20,13 @@ from pathlib import Path
 from datetime import datetime
 from dotenv import load_dotenv
 
-from ollama_client import chat
+from llm_client import chat, DEFAULT_MODEL
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env", override=True)
 
 # Review model — configure a capable local model for literary analysis
-REVIEW_MODEL = os.environ.get("AUTONOVEL_REVIEW_MODEL", os.environ.get("OLLAMA_MODEL", "llama3.1"))
+REVIEW_MODEL = os.environ.get("AUTONOVEL_REVIEW_MODEL", DEFAULT_MODEL)
 
 CHAPTERS_DIR = BASE_DIR / "chapters"
 LOGS_DIR = BASE_DIR / "edit_logs"

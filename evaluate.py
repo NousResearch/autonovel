@@ -29,10 +29,10 @@ BASE_DIR = Path(__file__).parent
 from dotenv import load_dotenv
 load_dotenv(BASE_DIR / ".env")
 
-from ollama_client import chat
+from llm_client import chat, DEFAULT_MODEL
 
 # Judge model. Kept distinct from the writer model to avoid self-congratulation.
-JUDGE_MODEL = os.environ.get("AUTONOVEL_JUDGE_MODEL", os.environ.get("OLLAMA_MODEL", "llama3.1"))
+JUDGE_MODEL = os.environ.get("AUTONOVEL_JUDGE_MODEL", DEFAULT_MODEL)
 
 CHAPTERS_DIR = BASE_DIR / "chapters"
 EVAL_LOG_DIR = BASE_DIR / "eval_logs"

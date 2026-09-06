@@ -32,7 +32,7 @@ import subprocess
 from pathlib import Path
 from dotenv import load_dotenv
 
-from ollama_client import chat
+from llm_client import chat, DEFAULT_MODEL
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env", override=True)
@@ -47,7 +47,7 @@ SVG_DIR = ART_DIR / "svg"
 STYLE_FILE = ART_DIR / "visual_style.json"
 PICKS_FILE = ART_DIR / "picks.json"
 
-WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", os.environ.get("OLLAMA_MODEL", "llama3.1"))
+WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", DEFAULT_MODEL)
 
 
 # ============================================================

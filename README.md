@@ -15,10 +15,15 @@ See the `autonovel/bells` branch.
 
 ## Quick Start
 
-### 1. Start Ollama (the local model engine)
+### 1. Pick a model provider
 
-Install [Ollama](https://ollama.com), pull a model, and leave it running.
-Nothing in the pipeline works without it — and no API key is required.
+All text generation runs through one provider, chosen with
+`AUTONOVEL_PROVIDER`: **`ollama`** (default, local, no key), **`openai`**,
+**`openrouter`**, or **`anthropic`**. See
+[Choosing a provider](#choosing-a-provider) below for the hosted options.
+
+The default is a local [Ollama](https://ollama.com) server — no API key,
+nothing leaves your machine. Install it, pull a model, and leave it running:
 
 ```bash
 ollama pull llama3.1     # or any chat model you prefer
@@ -30,12 +35,47 @@ ollama serve             # serves the API at http://localhost:11434
 ```bash
 git clone <repo-url> && cd autonovel
 uv sync                 # install Python dependencies
-cp .env.example .env    # optional — only for cover art / audiobook keys
+cp .env.example .env    # your local config (git-ignored)
 ```
 
-`.env` is optional: the core novel pipeline needs no keys. Add `FAL_KEY`
-(cover art) or `ELEVENLABS_API_KEY` (audiobook) only if you want those
-export extras.
+#### Configuring `.env`
+
+Every script automatically loads a `.env` file from the project root (via
+python-dotenv), so it's the one place to put your settings. Copy the
+annotated [`.env.example`](.env.example) to `.env` and edit the values you
+need — each line is `NAME=value`, and lines starting with `#` are comments
+(uncomment to enable):
+
+```ini
+# Provider for all text generation: ollama | openai | openrouter | anthropic
+AUTONOVEL_PROVIDER=ollama
+
+# Ollama (default) needs no key — just the model you pulled:
+OLLAMA_MODEL=llama3.1
+
+# For a hosted provider, set the provider + its key + a model, e.g.:
+# AUTONOVEL_PROVIDER=openai
+# OPENAI_API_KEY=sk-...
+# AUTONOVEL_WRITER_MODEL=gpt-4o
+
+# Optional knobs:
+# AUTONOVEL_LENGTH=novella          # book length preset
+# AUTONOVEL_TIMEOUT_FACTOR=4        # more time per step on slow hardware
+
+# Optional export extras:
+# FAL_KEY=...                       # cover art
+# ELEVENLABS_API_KEY=...            # audiobook
+```
+
+Notes:
+- `.env` is **git-ignored**, so your keys stay local — never commit it.
+- With the default `ollama` provider, `.env` is optional: the core pipeline
+  needs no keys. A hosted provider (or the art/audiobook extras) requires the
+  matching key here.
+- Any variable can also be set in your shell for a one-off run, e.g.
+  `AUTONOVEL_LENGTH=novella uv run python run_pipeline.py --from-scratch`.
+- See [Choosing a provider](#choosing-a-provider) for the full list of
+  provider variables.
 
 ### 3. Write your seed
 
@@ -261,8 +301,8 @@ ART:
   landing/index.html     — Responsive landing page template
 
 CONFIG:
-  .env.example           — Ollama model config + optional fal.ai / ElevenLabs keys
-  ollama_client.py       — Shared Ollama Chat API client (all model calls)
+  .env.example           — provider/model config + optional fal.ai / ElevenLabs keys
+  llm_client.py          — Shared LLM client (Ollama / OpenAI / OpenRouter / Anthropic)
   pyproject.toml         — Python dependencies
 ```
 
@@ -308,24 +348,52 @@ loop continues until the reviewer's items are mostly qualified hedges rather tha
 
 ---
 
-## Models & API Keys
+## Choosing a provider
 
-The core pipeline runs against a local [Ollama](https://ollama.com)
-server — no API key, nothing leaves your machine. Two optional external
-services cover art and audio.
+All text generation goes through one shared client, `llm_client.py`, and
+one env var picks the backend — `AUTONOVEL_PROVIDER`. The `chat()` interface
+is identical across providers, so nothing else changes.
+
+| `AUTONOVEL_PROVIDER` | Required key | Default model | Endpoint |
+|----------------------|--------------|---------------|----------|
+| `ollama` *(default)* | none (local) | `OLLAMA_MODEL` (`llama3.1`) | `OLLAMA_BASE_URL` `/api/chat` |
+| `openai` | `OPENAI_API_KEY` | `OPENAI_MODEL` (`gpt-4o-mini`) | `OPENAI_BASE_URL` `/chat/completions` |
+| `openrouter` | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` (`openai/gpt-4o-mini`) | `openrouter.ai/api/v1` |
+| `anthropic` | `ANTHROPIC_API_KEY` | `ANTHROPIC_MODEL` (`claude-3-5-sonnet-latest`) | `ANTHROPIC_BASE_URL` `/v1/messages` |
+
+Examples:
+
+```bash
+# OpenAI
+AUTONOVEL_PROVIDER=openai OPENAI_API_KEY=sk-... AUTONOVEL_WRITER_MODEL=gpt-4o \
+  uv run python run_pipeline.py --phase foundation
+
+# OpenRouter (one key, many models)
+AUTONOVEL_PROVIDER=openrouter OPENROUTER_API_KEY=sk-or-... \
+  AUTONOVEL_WRITER_MODEL=anthropic/claude-3.5-sonnet \
+  uv run python run_pipeline.py --from-scratch
+
+# Anthropic
+AUTONOVEL_PROVIDER=anthropic ANTHROPIC_API_KEY=sk-ant-... \
+  AUTONOVEL_WRITER_MODEL=claude-3-5-sonnet-latest \
+  uv run python run_pipeline.py --from-scratch
+```
+
+The per-role `AUTONOVEL_WRITER_MODEL` / `AUTONOVEL_JUDGE_MODEL` /
+`AUTONOVEL_REVIEW_MODEL` variables set models for each stage; unset roles
+fall back to the selected provider's default. JSON-mode is used natively on
+Ollama and OpenAI/OpenRouter; on Anthropic the prompts already ask for JSON
+and the parsers handle it. Set model names valid for your provider.
+
+### External services (optional)
 
 | Service | Config | Used for |
 |---------|--------|----------|
-| Ollama (local) | `OLLAMA_BASE_URL`, `OLLAMA_MODEL` (+ `AUTONOVEL_WRITER_MODEL`, `AUTONOVEL_JUDGE_MODEL`, `AUTONOVEL_REVIEW_MODEL`) | Writing, evaluation, review |
 | fal.ai | `FAL_KEY` | Cover art and ornament generation (Nano Banana 2) |
 | ElevenLabs | `ELEVENLABS_API_KEY` | Multi-voice audiobook generation |
 
-Copy `.env.example` to `.env`. All model calls go through
-`ollama_client.py`, which posts to `http://localhost:11434/api/chat` by
-default (override with `OLLAMA_BASE_URL`). Set `OLLAMA_MODEL` to any model
-you have pulled; the per-role `AUTONOVEL_*_MODEL` variables let the judge
-and review models differ from the writer. Only a running Ollama server is
-required for the core pipeline — art and audiobook are optional.
+Copy `.env.example` to `.env`. Only the LLM provider is required for the
+core pipeline — art and audiobook are optional.
 
 ---
 

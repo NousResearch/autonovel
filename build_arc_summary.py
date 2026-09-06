@@ -9,13 +9,13 @@ import re
 from pathlib import Path
 from dotenv import load_dotenv
 
-from ollama_client import chat
+from llm_client import chat, DEFAULT_MODEL
 from novel import get_title, get_premise
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env")
 
-WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", os.environ.get("OLLAMA_MODEL", "llama3.1"))
+WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", DEFAULT_MODEL)
 CHAPTERS_DIR = BASE_DIR / "chapters"
 
 
