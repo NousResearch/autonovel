@@ -39,6 +39,13 @@ PROVIDER = os.environ.get("AUTONOVEL_PROVIDER", "ollama").strip().lower()
 
 # --- Per-provider endpoints ---
 OLLAMA_BASE_URL = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
+# Ollama's default context window is small (~4096). The foundation/eval prompts
+# are large (all planning docs at once), so set this to your model's context
+# (e.g. 32768) to avoid overflow/runner errors. Unset = use the model default.
+try:
+    OLLAMA_NUM_CTX = int(os.environ["OLLAMA_NUM_CTX"]) if os.environ.get("OLLAMA_NUM_CTX") else None
+except ValueError:
+    OLLAMA_NUM_CTX = None
 OPENAI_BASE_URL = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
 OPENROUTER_BASE_URL = os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
 ANTHROPIC_BASE_URL = os.environ.get("ANTHROPIC_BASE_URL", "https://api.anthropic.com").rstrip("/")
@@ -77,6 +84,23 @@ def _require_key(env_name):
             f"{env_name} is not set, but AUTONOVEL_PROVIDER={PROVIDER!r} requires it."
         )
     return key
+
+
+def _post_json(url, *, headers=None, json=None, timeout):
+    """POST and return parsed JSON, surfacing the server's error body on
+    failure. httpx's raise_for_status() discards the body, but providers put
+    the actual reason there (e.g. Ollama returns {"error": "..."} with a 500),
+    so we include it in the raised message."""
+    resp = httpx.post(url, headers=headers, json=json, timeout=timeout)
+    if resp.is_error:
+        detail = (resp.text or "").strip()
+        if len(detail) > 800:
+            detail = detail[:800] + " …"
+        raise RuntimeError(
+            f"{PROVIDER} API error: HTTP {resp.status_code} from {url}"
+            + (f"\n{detail}" if detail else "")
+        )
+    return resp.json()
 
 
 def chat(
@@ -141,6 +165,8 @@ def _chat_ollama(prompt, system, model, max_tokens, temperature, json_mode, time
         options["num_predict"] = max_tokens
     if temperature is not None:
         options["temperature"] = temperature
+    if OLLAMA_NUM_CTX is not None:
+        options["num_ctx"] = OLLAMA_NUM_CTX
 
     payload = {"model": model, "messages": messages, "stream": False}
     if options:
@@ -148,9 +174,8 @@ def _chat_ollama(prompt, system, model, max_tokens, temperature, json_mode, time
     if json_mode:
         payload["format"] = "json"
 
-    resp = httpx.post(f"{OLLAMA_BASE_URL}/api/chat", json=payload, timeout=timeout)
-    resp.raise_for_status()
-    return resp.json()["message"]["content"]
+    data = _post_json(f"{OLLAMA_BASE_URL}/api/chat", json=payload, timeout=timeout)
+    return data["message"]["content"]
 
 
 def _chat_openai_compatible(base_url, api_key, extra_headers,
@@ -172,10 +197,9 @@ def _chat_openai_compatible(base_url, api_key, extra_headers,
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     headers.update(extra_headers)
 
-    resp = httpx.post(f"{base_url}/chat/completions", headers=headers,
+    data = _post_json(f"{base_url}/chat/completions", headers=headers,
                       json=payload, timeout=timeout)
-    resp.raise_for_status()
-    return resp.json()["choices"][0]["message"]["content"]
+    return data["choices"][0]["message"]["content"]
 
 
 def _chat_anthropic(prompt, system, model, max_tokens, temperature, json_mode, timeout):
@@ -196,7 +220,6 @@ def _chat_anthropic(prompt, system, model, max_tokens, temperature, json_mode, t
     # Anthropic has no JSON-mode flag; the caller's prompt asks for JSON and its
     # parse safeguards handle it. json_mode is intentionally a no-op here.
 
-    resp = httpx.post(f"{ANTHROPIC_BASE_URL}/v1/messages", headers=headers,
+    data = _post_json(f"{ANTHROPIC_BASE_URL}/v1/messages", headers=headers,
                       json=payload, timeout=timeout)
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return data["content"][0]["text"]
