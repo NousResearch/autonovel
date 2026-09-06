@@ -17,6 +17,7 @@ from dotenv import load_dotenv
 from llm_client import chat, DEFAULT_MODEL
 
 BASE_DIR = Path(__file__).parent
+CHAPTERS_DIR = BASE_DIR / "chapters"
 load_dotenv(BASE_DIR / ".env")
 
 JUDGE_MODEL = os.environ.get("AUTONOVEL_JUDGE_MODEL", DEFAULT_MODEL)
@@ -176,9 +177,30 @@ def find_disagreements(results):
     
     return disagreements
 
+def ensure_arc_summary():
+    """The panel evaluates a whole-arc summary. It's produced by
+    build_arc_summary.py (an export step), but the panel also runs during
+    revision -- so build it on demand if it's missing."""
+    import subprocess
+    arc_path = BASE_DIR / "arc_summary.md"
+    if arc_path.exists():
+        return arc_path
+    if not any(CHAPTERS_DIR.glob("ch_*.md")):
+        return None  # no chapters yet -- nothing to summarize
+    print("arc_summary.md missing -- building it first...", file=sys.stderr)
+    subprocess.run([sys.executable, str(BASE_DIR / "build_arc_summary.py")],
+                   cwd=str(BASE_DIR))
+    return arc_path if arc_path.exists() else None
+
+
 def main():
-    arc_summary = (BASE_DIR / "arc_summary.md").read_text()
-    
+    arc_path = ensure_arc_summary()
+    if arc_path is None:
+        print("No arc summary available (no chapters, or build failed); "
+              "skipping reader panel.", file=sys.stderr)
+        return
+    arc_summary = arc_path.read_text()
+
     results = {}
     for reader_key, reader_info in READERS.items():
         print(f"\n{'='*50}")
