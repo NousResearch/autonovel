@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "builder_version": "author-os-cli/0.2",
+  "project_id": "smoke-test-salt-meridian",
+  "target_chapter": "chapters/ch01/scene-01-draft.md",
+  "files": [
+    {
+      "path": "chapters/ch01/scene-01-draft.md",
+      "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435"
+    },
+    {
+      "path": "author/author-profile.md",
+      "sha256": "005b26a975d207b46cfd7d2410c6a88ab526f45c052a85ebbb9e87c8eb0a3025"
+    },
+    {
+      "path": "project/brief.md",
+      "sha256": "f46b62223f51b8461e10a46429ffe48cd5e0a2eae04dd266c325cb36f464c755"
+    },
+    {
+      "path": "project/voice-profile.md",
+      "sha256": "cb1361c89de30093648253eb1ff17e34531ac95c7b3ef20b45ec13e2f96f2d64"
+    },
+    {
+      "path": "project/canon.md",
+      "sha256": "bf5b7ccbf45aa28ccc999684307040b9ab99b5b66e3905b6cc33f8411d77ed2d"
+    },
+    {
+      "path": "project/state.md",
+      "sha256": "c1f39d7bd9d63068151a973645c5bbb662aef11b6b6f10de711eb6050e10b211"
+    },
+    {
+      "path": "project/outline.md",
+      "sha256": "86cdcf36f37ad2f200037f35a4b4c415c1916b593bc05cb43cae28c53a669f05"
+    },
+    {
+      "path": "project/mystery-ledger.md",
+      "sha256": "c571b80013b4b529d71c1e13917f22c7a6d3dc5d172f3da21c8a4c228ead8c33"
+    },
+    {
+      "path": "project/culture-and-sensitivity.md",
+      "sha256": "c86fb40e34c8d1ae11858afc8f8ac6e8c3632127435600f4ce4cdc466d2c4d59"
+    },
+    {
+      "path": "project/failure-modes.md",
+      "sha256": "6a157ce3ec15457188907fae59b2455435271ef09ee67bb24ada601ed9a4ad6b"
+    }
+  ],
+  "excluded_by_default": [
+    "future_chapter_prose",
+    "unresolved_proposals",
+    "full_worldbuilding_dump"
+  ]
+}

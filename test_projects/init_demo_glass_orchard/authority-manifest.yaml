@@ -1,0 +1,94 @@
+schema_version: 1
+project_id: glass-orchard
+roles:
+  canon:
+    description: Authoritative story truths. Drafts cannot silently override them.
+  control:
+    description: Workflow and quality rules. Changes require an explicit control decision.
+  working:
+    description: Proposals, diagnostics, state projections, and handovers.
+  source:
+    description: Imported author files and external references. Provenance required.
+  release:
+    description: Outputs built from an approved chapter manifest.
+supersession_rules:
+- newer: author-approved
+  older: proposed
+- newer: explicit-authority-decision
+  older: inherited-or-uncertain
+- newer: none
+  older: locked
+  note: locked material is never superseded implicitly
+sources:
+- id: author-profile
+  path: author/author-profile.md
+  role: control
+  status: author-approved
+  supersedes: []
+- id: series-bible
+  path: series/series-bible.md
+  role: canon
+  status: proposed
+  supersedes: []
+- id: series-continuity
+  path: series/continuity-bible.md
+  role: working
+  status: proposed
+  supersedes: []
+- id: brief
+  path: project/brief.md
+  role: canon
+  status: author-approved
+  supersedes: []
+- id: voice-profile
+  path: project/voice-profile.md
+  role: control
+  status: proposed
+  supersedes: []
+- id: world
+  path: project/world.md
+  role: canon
+  status: proposed
+  supersedes: []
+- id: characters
+  path: project/characters.md
+  role: canon
+  status: proposed
+  supersedes: []
+- id: outline
+  path: project/outline.md
+  role: working
+  status: proposed
+  supersedes: []
+- id: canon
+  path: project/canon.md
+  role: canon
+  status: proposed
+  supersedes: []
+- id: mystery-ledger
+  path: project/mystery-ledger.md
+  role: working
+  status: proposed
+  supersedes: []
+- id: state
+  path: project/state.md
+  role: working
+  status: proposed
+  supersedes: []
+- id: culture
+  path: project/culture-and-sensitivity.md
+  role: control
+  status: proposed
+  supersedes: []
+- id: agent-lanes
+  path: agent-lanes.yaml
+  role: control
+  status: proposed
+  supersedes: []
+ideas:
+  path: catalog/idea-inbox.md
+  role: working
+  status: proposed
+genre_packs: []
+chapters: []
+open_decisions: []

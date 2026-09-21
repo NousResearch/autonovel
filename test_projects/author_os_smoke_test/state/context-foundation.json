@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "project_id": "smoke-test-salt-meridian",
+  "pack": "foundation",
+  "files": [
+    {
+      "path": "author/author-profile.md",
+      "sha256": "005b26a975d207b46cfd7d2410c6a88ab526f45c052a85ebbb9e87c8eb0a3025"
+    },
+    {
+      "path": "project/brief.md",
+      "sha256": "f46b62223f51b8461e10a46429ffe48cd5e0a2eae04dd266c325cb36f464c755"
+    },
+    {
+      "path": "project/world.md",
+      "sha256": "356a2e7f4f3f75c795c230db159c1617b0347cf4e865386ae35576d9804aafc3"
+    },
+    {
+      "path": "project/characters.md",
+      "sha256": "5d4acd7d1a2ee48efb27a35a9e53d2d11bea3b6b087641dd59bf9bf53fca739f"
+    },
+    {
+      "path": "project/outline.md",
+      "sha256": "86cdcf36f37ad2f200037f35a4b4c415c1916b593bc05cb43cae28c53a669f05"
+    },
+    {
+      "path": "project/voice-profile.md",
+      "sha256": "cb1361c89de30093648253eb1ff17e34531ac95c7b3ef20b45ec13e2f96f2d64"
+    },
+    {
+      "path": "project/culture-and-sensitivity.md",
+      "sha256": "c86fb40e34c8d1ae11858afc8f8ac6e8c3632127435600f4ce4cdc466d2c4d59"
+    },
+    {
+      "path": "project/mystery-ledger.md",
+      "sha256": "c571b80013b4b529d71c1e13917f22c7a6d3dc5d172f3da21c8a4c228ead8c33"
+    }
+  ],
+  "excluded_by_default": [
+    "chapters/",
+    "project/state.md"
+  ]
+}

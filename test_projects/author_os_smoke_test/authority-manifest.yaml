@@ -1,0 +1,94 @@
+schema_version: 1
+project_id: smoke-test-salt-meridian
+sources:
+- id: author-profile
+  path: author/author-profile.md
+  role: control
+  status: author-approved
+  supersedes: []
+  sha256: 005b26a975d207b46cfd7d2410c6a88ab526f45c052a85ebbb9e87c8eb0a3025
+- id: brief
+  path: project/brief.md
+  role: canon
+  status: author-approved
+  supersedes: []
+  sha256: f46b62223f51b8461e10a46429ffe48cd5e0a2eae04dd266c325cb36f464c755
+- id: voice-profile
+  path: project/voice-profile.md
+  role: control
+  status: proposed
+  supersedes: []
+  sha256: cb1361c89de30093648253eb1ff17e34531ac95c7b3ef20b45ec13e2f96f2d64
+- id: world
+  path: project/world.md
+  role: canon
+  status: proposed
+  supersedes: []
+  sha256: 356a2e7f4f3f75c795c230db159c1617b0347cf4e865386ae35576d9804aafc3
+- id: characters
+  path: project/characters.md
+  role: canon
+  status: proposed
+  supersedes: []
+  sha256: 5d4acd7d1a2ee48efb27a35a9e53d2d11bea3b6b087641dd59bf9bf53fca739f
+- id: outline
+  path: project/outline.md
+  role: working
+  status: proposed
+  supersedes: []
+  sha256: 86cdcf36f37ad2f200037f35a4b4c415c1916b593bc05cb43cae28c53a669f05
+- id: canon
+  path: project/canon.md
+  role: canon
+  status: proposed
+  supersedes: []
+  sha256: bf5b7ccbf45aa28ccc999684307040b9ab99b5b66e3905b6cc33f8411d77ed2d
+- id: mystery-ledger
+  path: project/mystery-ledger.md
+  role: working
+  status: proposed
+  supersedes: []
+  sha256: c571b80013b4b529d71c1e13917f22c7a6d3dc5d172f3da21c8a4c228ead8c33
+- id: state
+  path: project/state.md
+  role: working
+  status: proposed
+  supersedes: []
+  sha256: c1f39d7bd9d63068151a973645c5bbb662aef11b6b6f10de711eb6050e10b211
+- id: culture
+  path: project/culture-and-sensitivity.md
+  role: control
+  status: proposed
+  supersedes: []
+  sha256: c86fb40e34c8d1ae11858afc8f8ac6e8c3632127435600f4ce4cdc466d2c4d59
+- id: agent-lanes
+  path: agent-lanes.yaml
+  role: control
+  status: proposed
+  supersedes: []
+  sha256: 455aed30add201396bcfcd5c60e50e0003a844f49f391a6a1772ecb44e35f5b3
+chapters:
+- id: ch01-scene01-draft
+  path: chapters/ch01/scene-01-draft.md
+  revision: 1
+  sha256: cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435
+  status: draft
+  source: author-os-smoke-test
+  approval_id: null
+  canon_status: not-canon
+  exceptions: []
+  dependencies:
+  - brief
+  - voice-profile
+  - world
+  - characters
+  - outline
+open_decisions:
+- id: decision-001
+  question: Is the cause of the omission deliberate, accidental, or both?
+  options:
+  - deliberate
+  - accidental
+  - both
+  status: open
+  owner: Leon

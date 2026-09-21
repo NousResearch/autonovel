@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-release-rehearsal",
+  "factory_artifacts": [
+    {
+      "scope": "project",
+      "path": "factory.yaml",
+      "sha256": "2176cf3e48ceee0173eb834ef63ac38d387d8da6310e84e27dc4121b89961df6"
+    },
+    {
+      "scope": "repository",
+      "path": ".github/workflows/author-os.yml",
+      "sha256": "ff5883ece964b16baa4f174d02de1a37bccd642346d63ee064118bec886811b5"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os.py",
+      "sha256": "61a1a5adbe320cefb722f75c6b0df5d58ffb5781924b0db9b58be24856ebc6ae"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/README.md",
+      "sha256": "152adbff565c364e8d50b870631aac98a88baac76c8ccd0b270fea9c8836a517"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/agent-lanes.yaml",
+      "sha256": "455aed30add201396bcfcd5c60e50e0003a844f49f391a6a1772ecb44e35f5b3"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/authority-manifest.yaml",
+      "sha256": "17c9d5f51b6c6f3fb38a406e1fb7fa716e207231555802d3fae22a6442a5c10b"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/context-packs.yaml",
+      "sha256": "e3b155aa393064f946b7613542676d2b3740bb68cf80641aadac5d4458cccf6c"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/factory.yaml",
+      "sha256": "ac5414883f9082a52eb73833ed28c3126da9c5956572986a19671ed01536720e"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/project.yaml",
+      "sha256": "db8c5ac67544514ae9edacf1d0ed0c7e3ae2f03677c6cc2d807ff9c94cefc7c4"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/release/README.md",
+      "sha256": "4472115c8075219974e020c6d559f9014ca6afa9d622ca9f8a9ced587ca952b4"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/schemas/finding.schema.yaml",
+      "sha256": "0ee1929b1b02322f38e0f7b91cfa8309c1e7f38ff32b53c361c3a934275719b3"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/schemas/operation.schema.yaml",
+      "sha256": "53b34dae9556f01b634014177631c463555282e401d98f60ead8bc8e723f00bc"
+    },
+    {
+      "scope": "repository",
+      "path": "author_os_template/state/state.json",
+      "sha256": "8aeee70d2a2f1b849b89fae9d99e52d4aead81f473ca8c09b64ef1a167546fa8"
+    },
+    {
+      "scope": "repository",
+      "path": "pyproject.toml",
+      "sha256": "6e600b540c23c7f008842e772c85d02c423b29d3e16b920194af0ab02abc122f"
+    },
+    {
+      "scope": "repository",
+      "path": "tests/test_author_os_cli.py",
+      "sha256": "12240197739579e4e277b333e2941ef93e854163861701391075319878235032"
+    },
+    {
+      "scope": "repository",
+      "path": "uv.lock",
+      "sha256": "d6b714a2ee84011dfcb4b71e083737a94a70d1d5a237389a470c46c49d9c063c"
+    }
+  ],
+  "lifecycle": "foundation",
+  "foundation_status": "prepared_for_author_review",
+  "expected_chapters": 1,
+  "chapters": [
+    {
+      "id": "ch01-scene01-draft",
+      "path": "chapters/ch01/scene-01-draft.md",
+      "revision": 1,
+      "status": "locked",
+      "canon_status": "author-approved",
+      "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435",
+      "approval_reference": "decisions/approve-chapter.md",
+      "approval_reference_sha256": "cbc8a30c7f02de04412971adf25ea7ca95970ea4ab9bc4ebf7f091ef8651c250",
+      "lock_reference": "decisions/lock-chapter.md",
+      "lock_reference_sha256": "debfeca75204f679825216f4e67ffd533e9316b29856ef18ca11780d7095a8ca"
+    }
+  ],
+  "operations": [
+    {
+      "id": "operation-diag-ch01-scene01-editorial",
+      "kind": "diagnostic",
+      "lane": "editorial",
+      "provider": "delegated-subagent",
+      "model": "unspecified",
+      "parameters": {
+        "source": "delegation-batch"
+      },
+      "input_manifest": {
+        "path": "state/context-diagnostic.json",
+        "sha256": "ba25b6cbcec57d2a2a37058dcdc7f9cc3a4c7202554ad774c94bbc56102aed9f"
+      },
+      "target_artifact": {
+        "path": "chapters/ch01/scene-01-draft.md",
+        "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435"
+      },
+      "output_artifacts": [
+        {
+          "path": "diagnostics/editorial-diagnosis-ch01-scene01.md",
+          "sha256": "8bd4f6c51d9d444432ef5115807cd6cf0df7abcf2d2ca1f7fbcbee772d76763e"
+        }
+      ],
+      "completion_evidence": {
+        "verifier": "deterministic",
+        "checks": [
+          "required input and output artifacts exist",
+          "recorded artifact hashes match at registration"
+        ],
+        "observed_results": [
+          "all required artifacts existed",
+          "all recorded hashes matched at registration"
+        ]
+      },
+      "approval_reference": null,
+      "status": "completed"
+    },
+    {
+      "id": "operation-diag-ch01-scene01-adversarial",
+      "kind": "diagnostic",
+      "lane": "adversarial_reader",
+      "provider": "delegated-subagent",
+      "model": "unspecified",
+      "parameters": {
+        "source": "delegation-batch"
+      },
+      "input_manifest": {
+        "path": "state/context-diagnostic.json",
+        "sha256": "ba25b6cbcec57d2a2a37058dcdc7f9cc3a4c7202554ad774c94bbc56102aed9f"
+      },
+      "target_artifact": {
+        "path": "chapters/ch01/scene-01-draft.md",
+        "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435"
+      },
+      "output_artifacts": [
+        {
+          "path": "diagnostics/adversarial-reader-ch01-scene01.md",
+          "sha256": "516abe4886013d33be25996de4e25d955da6b63a1059479d4a0f88a18be2b162"
+        }
+      ],
+      "completion_evidence": {
+        "verifier": "deterministic",
+        "checks": [
+          "required input and output artifacts exist",
+          "recorded artifact hashes match at registration"
+        ],
+        "observed_results": [
+          "all required artifacts existed",
+          "all recorded hashes matched at registration"
+        ]
+      },
+      "approval_reference": null,
+      "status": "completed"
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "diag-ch01-scene01-editorial",
+      "lane": "editorial",
+      "target": "chapters/ch01/scene-01-draft.md",
+      "target_sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435",
+      "report": "diagnostics/editorial-diagnosis-ch01-scene01.md",
+      "report_sha256": "8bd4f6c51d9d444432ef5115807cd6cf0df7abcf2d2ca1f7fbcbee772d76763e",
+      "context_manifest": "state/context-diagnostic.json",
+      "context_sha256": "ba25b6cbcec57d2a2a37058dcdc7f9cc3a4c7202554ad774c94bbc56102aed9f",
+      "operation_id": "operation-diag-ch01-scene01-editorial",
+      "status": "proposed"
+    },
+    {
+      "id": "diag-ch01-scene01-adversarial",
+      "lane": "adversarial_reader",
+      "target": "chapters/ch01/scene-01-draft.md",
+      "target_sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435",
+      "report": "diagnostics/adversarial-reader-ch01-scene01.md",
+      "report_sha256": "516abe4886013d33be25996de4e25d955da6b63a1059479d4a0f88a18be2b162",
+      "context_manifest": "state/context-diagnostic.json",
+      "context_sha256": "ba25b6cbcec57d2a2a37058dcdc7f9cc3a4c7202554ad774c94bbc56102aed9f",
+      "operation_id": "operation-diag-ch01-scene01-adversarial",
+      "status": "proposed"
+    }
+  ],
+  "open_decisions": [
+    "decision-001"
+  ],
+  "last_verified": null,
+  "scene_indexes": [
+    {
+      "id": "scene-index-scene-01-draft",
+      "chapter": "chapters/ch01/scene-01-draft.md",
+      "chapter_sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435",
+      "index": "state/scene-index.json",
+      "index_sha256": "cdc42f77937e357f45b2e19a61d1ed501ef4d72bf2e954ea4949b5a41fd395c6",
+      "status": "proposed"
+    }
+  ],
+  "factory_baseline_version": 4,
+  "release_candidates": [
+    {
+      "id": "synthetic-release-001",
+      "manifest": "release/synthetic-release-001.json",
+      "manifest_sha256": "e5245284b9c3c0b636ad21b84c413674c4ff8591d4b7bc94d60f0a3a473c3532",
+      "expected_chapter_manifest": {
+        "path": "release/expected-chapters.json",
+        "sha256": "7fa231240c1c1ee0d726a112d179ed184be2f4d772f73c1a3e259b7fdaf57c40"
+      },
+      "chapters": [
+        {
+          "path": "chapters/ch01/scene-01-draft.md",
+          "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435"
+        }
+      ],
+      "status": "author-approved",
+      "approval_reference": "decisions/approve-release.md",
+      "approval_reference_sha256": "8fbd3224a07f5f4496b1da3a3ad4daac9dcff40c84d80c52a15467c7fe535931"
+    }
+  ]
+}

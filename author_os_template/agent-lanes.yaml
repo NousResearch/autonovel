@@ -1,0 +1,74 @@
+# Agent lane contracts
+schema_version: 1
+
+policy:
+  mode: bounded_specialists
+  author_approval_required_for_promotion: true
+  accepted_prose_immutable: true
+  scores_are_diagnostic_only: true
+  preserve_disagreement: true
+
+lanes:
+  librarian:
+    name: Intake and provenance librarian
+    purpose: Inventory sources, identify duplicates and snapshots, record hashes and authority conflicts.
+    output: provenance_report
+    may_modify: [working_reports]
+    may_not: [promote_canon, choose_authoritative_version, overwrite_source]
+    context_pack: foundation
+  editorial:
+    name: Editorial diagnosis lane
+    purpose: Examine structure, continuity, voice, and project-specific failure modes.
+    output: evidence_bearing_findings
+    may_modify: [diagnostic_reports, revision_candidates]
+    may_not: [promote_canon, lock_chapter, overwrite_accepted_prose]
+    context_pack: diagnostic
+  causality:
+    name: Structural causality review lane
+    purpose: Test whether events follow from prior choices, constraints, and disclosed information.
+    output: evidence_bearing_structural_review
+    may_modify: [diagnostic_reports]
+    may_not: [promote_canon, rewrite_prose, lock_chapter]
+    context_pack: diagnostic
+  emotional_payoff:
+    name: Emotional payoff review lane
+    purpose: Test whether emotional climaxes have sufficient on-page setup and consequence.
+    output: evidence_bearing_structural_review
+    may_modify: [diagnostic_reports]
+    may_not: [promote_canon, rewrite_prose, lock_chapter]
+    context_pack: diagnostic
+  relationship_arc:
+    name: Relationship arc review lane
+    purpose: Trace observable relationship changes and unearned reversals.
+    output: evidence_bearing_structural_review
+    may_modify: [diagnostic_reports]
+    may_not: [promote_canon, rewrite_prose, lock_chapter]
+    context_pack: diagnostic
+  revelation_foreshadowing:
+    name: Revelation and foreshadowing review lane
+    purpose: Inspect timing, setup, and mystery disclosure without resolving ambiguity by fiat.
+    output: evidence_bearing_structural_review
+    may_modify: [diagnostic_reports]
+    may_not: [promote_canon, rewrite_prose, lock_chapter]
+    context_pack: diagnostic
+  pacing_map:
+    name: Pacing map review lane
+    purpose: Describe tension, dread, intimacy, and pacing energy without using scores as authority.
+    output: evidence_bearing_structural_review
+    may_modify: [diagnostic_reports]
+    may_not: [promote_canon, rewrite_prose, lock_chapter]
+    context_pack: diagnostic
+  adversarial_reader:
+    name: Adversarial reader lane
+    purpose: Test comprehension, tension, predictability, emotional distance, and thematic legibility.
+    output: independent_reader_report
+    may_modify: [reader_reports]
+    may_not: [average_disagreement, declare_release_ready, rewrite_prose]
+    context_pack: diagnostic
+
+handoff:
+  - preserve_input_hashes
+  - cite_exact_locations
+  - state_uncertainty
+  - record_false_positive_risks
+  - route_to_author_decision
