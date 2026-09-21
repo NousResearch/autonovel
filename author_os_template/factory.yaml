@@ -1,0 +1,51 @@
+# Reusable factory scope. Keep story and author content out of this file.
+schema_version: 1
+factory_id: author-os
+lifecycle:
+  scopes: [idea, author, series, book, chapter, scene, passage, release]
+  statuses: [proposed, approved, candidate, diagnosed, revised, locked, superseded, uncertain]
+
+modules:
+  required:
+    - authority
+    - provenance
+    - context_packs
+    - diagnostics
+    - approvals
+    - locks
+    - release_validation
+  optional:
+    - series
+    - genre_packs
+    - research_intake
+    - reader_feedback
+    - audio
+    - illustration
+
+policy:
+  scores_are_diagnostic_only: true
+  author_approval_required_for_promotion: true
+  approved_sources_are_immutable: true
+  failed_operations_block_advancement: true
+  project_rules_must_not_modify_factory_defaults_silently: true
+  future_chapter_prose_excluded_by_default: true
+  factory_change_requires_approved_decision: true
+
+rereview_policy:
+  max_materially_similar_cycles: 3
+  escalation: author_decision_required
+
+operation_contract:
+  every_operation_records:
+    - operation_id
+    - scope
+    - task
+    - input_hashes
+    - context_manifest
+    - configuration_hash
+    - provider
+    - model
+    - output_artifacts
+    - completion_evidence
+    - status
+    - approval_reference

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-release-001",
+  "project_id": "synthetic-release-rehearsal",
+  "chapters": [
+    {
+      "path": "chapters/ch01/scene-01-draft.md",
+      "sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435"
+    }
+  ]
+}

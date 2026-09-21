@@ -6,4 +6,5 @@ requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.28.1",
     "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.2",
 ]

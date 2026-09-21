@@ -1,0 +1,32 @@
+name: Author OS verification
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: Verify production baseline
+        run: sha256sum --check release-baseline.sha256
+      - name: Run regression suite
+        run: uv run --with pytest --with pyyaml pytest tests/test_author_os_cli.py -q
+      - name: Compile command layer
+        run: uv run --with pyyaml python -m py_compile author_os.py
+      - name: Validate smoke fixture
+        run: uv run --with pyyaml python author_os.py validate test_projects/author_os_smoke_test
+      - name: Validate synthetic release rehearsal
+        run: uv run --with pyyaml python author_os.py validate test_projects/author_os_release_rehearsal
+      - name: Verify initialization is usable
+        run: |
+          uv run --with pyyaml python author_os.py init --title "CI Glass Orchard" --genre fantasy --author "CI" --destination /tmp/author-os-ci
+          uv run --with pyyaml python author_os.py validate /tmp/author-os-ci

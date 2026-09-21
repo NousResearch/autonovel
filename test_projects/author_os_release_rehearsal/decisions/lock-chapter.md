@@ -1,0 +1,4 @@
+# Lock synthetic chapter
+
+ch01-scene01-draft
+cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435

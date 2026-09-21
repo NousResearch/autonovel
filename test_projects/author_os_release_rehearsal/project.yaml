@@ -1,0 +1,65 @@
+schema_version: 1
+factory: factory.yaml
+author_profile: author/author-profile.md
+series_profile: null
+project_id: synthetic-release-rehearsal
+title: Synthetic Release Rehearsal
+author: Leon
+status: foundation
+genre:
+  primary: science-fiction
+  secondary:
+  - political-thriller
+  packs: []
+  expectations:
+    embrace:
+    - consequential institutions
+    - grounded material detail
+    - character choices under pressure
+    subvert:
+    - frictionless technological solutions
+    reject:
+    - exposition replacing dramatic action
+  reader_promise: A tense science-fiction story about memory, jurisdiction, and the
+    people excluded by a supposedly perfect map.
+  comparable_titles: []
+profiles:
+  voice: project/voice-profile.md
+  world: project/world.md
+  characters: project/characters.md
+  outline: project/outline.md
+  canon: project/canon.md
+  mystery: project/mystery-ledger.md
+  state: project/state.md
+  culture: project/culture-and-sensitivity.md
+  failure_modes: project/failure-modes.md
+manuscript:
+  chapter_pattern: chapters/ch{chapter:02d}/
+  expected_chapters: 1
+  source_mode: new_project
+  approved_manifest: authority-manifest.yaml
+workflow:
+  author_approval_required_for:
+  - foundation_promotion
+  - canon_promotion
+  - chapter_lock
+  - structural_change
+  - chapter_merge_or_split
+  - release
+  automatic_actions_allowed:
+  - inventory
+  - hashing
+  - read_only_diagnostics
+  - context_pack_build
+  - candidate_generation
+  - deterministic_validation
+  revision_scope_default: passage
+  max_unapproved_candidate_age_days: 30
+providers:
+  writer: null
+  diagnostic: null
+  reviewer: null
+  image: null
+  audio: null
+release:
+  expected_chapter_manifest: release/expected-chapters.json

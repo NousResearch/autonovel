@@ -1,0 +1,20 @@
+# Informal schema; validate in the engine before promotion.
+required:
+  - id
+  - source_revision
+  - location
+  - quote
+  - finding_type
+  - severity
+  - confidence
+  - applicable_authority
+  - counterargument
+  - proposed_scope
+  - disposition
+fields:
+  finding_type: [continuity, knowledge, canon, voice, structure, pacing, culture, prose, contamination, release]
+  severity: [info, low, medium, high, critical]
+  confidence: [low, medium, high]
+  disposition: [open, accepted, rejected, deferred, author-exception, implemented]
+  proposed_scope: [phrase, sentence, paragraph, scene, chapter, multi-chapter, canon, no-change]
+  action: [KEEP, CUT, REWRITE, AUTHOR_DECISION]

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "project_id": "replace-with-stable-project-id",
+  "lifecycle": "idea",
+  "current_task": null,
+  "expected_chapters": null,
+  "chapters": [],
+  "open_decisions": [],
+  "propagation_debts": [],
+  "operations": [],
+  "ai_writing_requests": [],
+  "ai_writing_candidates": [],
+  "factory_decisions": [],
+  "rereviews": [],
+  "locks": [],
+  "release_candidates": [],
+  "last_verified_at": null
+}

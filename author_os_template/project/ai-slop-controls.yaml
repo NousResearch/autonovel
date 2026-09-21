@@ -1,0 +1,13 @@
+# Project-specific mechanical prose lint controls.
+# Every hit is advisory and must be read in context. Do not add universal bans.
+schema_version: 1
+
+flag_phrases: []
+# Example:
+# - id: stock-image-example
+#   phrase: rich tapestry
+#   rationale: Explain why this texture is unwanted in this particular project.
+#   severity: advisory
+
+# Flag a run only when the same word opens this many consecutive nonblank lines.
+sentence_starter_repeat_threshold: 3

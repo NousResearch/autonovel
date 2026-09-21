@@ -1,0 +1,36 @@
+# Informal schema for deterministic operation receipts
+required:
+  - id
+  - kind
+  - lane
+  - provider
+  - model
+  - parameters
+  - input_manifest
+  - target_artifact
+  - output_artifacts
+  - completion_evidence
+  - approval_reference
+  - status
+fields:
+  id: unique-project-relative-operation-id
+  kind: [diagnostic]
+  lane: declared-agent-lane
+  provider: non-empty-string
+  model: non-empty-string
+  parameters: mapping
+  input_manifest: artifact-record
+  target_artifact: artifact-record
+  output_artifacts: list-of-artifact-records
+  completion_evidence: {verifier: [deterministic, independent-reviewer, author], checks: non-empty-list-of-strings, observed_results: non-empty-list-of-strings}
+  approval_reference: nullable-string
+  status: [completed, failed, proposed]
+rules:
+  - a completed operation must include explicit verifier, checks, and observed results
+  - a Factory change requires a complete, hash-bound decision brief and explicit author approval before implementation or promotion
+  - materially similar re-reviews stop at the configured maximum and route the unresolved issue to the author
+  - every artifact path is project-relative and must remain inside the project
+  - every artifact hash must match the current file before validation passes
+  - diagnostic operations must be linked to exactly one diagnostic record
+  - a report is a proposal and cannot replace prose or promote canon
+  - author approval is required before promotion, locking, or release

@@ -1,0 +1,90 @@
+# Minimal context loading. The engine should record the exact files and hashes used.
+schema_version: 1
+
+packs:
+  foundation:
+    required:
+      - author/author-profile.md
+      - project/brief.md
+      - project/world.md
+      - project/characters.md
+      - project/outline.md
+      - project/voice-profile.md
+    optional:
+      - project/culture-and-sensitivity.md
+      - project/mystery-ledger.md
+      - series/series-bible.md
+      - series/continuity-bible.md
+      - selected_genre_packs
+    exclude_by_default:
+      - chapters/
+      - project/state.md
+
+  chapter_brief:
+    required:
+      - project/brief.md
+      - project/outline.md
+      - project/state.md
+      - project/mystery-ledger.md
+    optional:
+      - project/characters.md
+      - project/world.md
+      - project/failure-modes.md
+
+  draft:
+    required:
+      - author/author-profile.md
+      - project/voice-profile.md
+      - project/characters.md
+      - project/state.md
+      - project/canon.md
+      - project/outline.md
+    optional:
+      - project/world.md
+      - project/mystery-ledger.md
+      - project/culture-and-sensitivity.md
+      - project/failure-modes.md
+      - previous_chapter_tail
+      - approved_chapter_brief
+    exclude_by_default:
+      - future_chapter_prose
+      - unresolved_proposals
+
+  diagnostic:
+    target: chapters/ch01/scene-01-draft.md
+    required:
+      - chapters/ch01/scene-01-draft.md
+      - applicable_control_profile
+      - project/canon.md
+      - project/state.md
+    optional:
+      - project/mystery-ledger.md
+      - project/failure-modes.md
+      - adjacent_chapter_tails
+      - relevant_author_notes
+
+  revision:
+    required:
+      - target_candidate
+      - approved_revision_scope
+      - diagnostic_findings
+      - project/voice-profile.md
+    optional:
+      - protected_passages
+      - project/canon.md
+      - project/state.md
+
+  release:
+    required:
+      - approved_chapter_manifest
+      - approved_metadata
+    optional:
+      - proofing_report
+      - accessibility_report
+      - pronunciation_guide
+
+rules:
+  - Never load a future chapter's prose merely because it exists.
+  - A summary is a cache; invalidate it when its source hash changes.
+  - Every context pack records included files, excluded files, hashes, and builder version.
+  - Missing required inputs block the operation rather than causing an approximate prompt.

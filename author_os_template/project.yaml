@@ -1,0 +1,66 @@
+# Story-neutral project configuration. Copy and fill per novel.
+schema_version: 1
+factory: factory.yaml
+author_profile: author/author-profile.md
+series_profile: null # series/series-bible.md for a series; null for standalone
+project_id: replace-with-stable-project-id
+title: replace-with-working-title
+author: replace-with-author-name
+status: idea # idea | foundation | drafting | revision | release | complete
+genre:
+  primary: fantasy # fantasy | science-fiction | other
+  secondary: []
+  packs: [] # optional files under genre-packs/
+  expectations:
+    embrace: []
+    subvert: []
+    reject: []
+  reader_promise: ""
+  comparable_titles: []
+
+# The project profile is authoritative for this novel only.
+profiles:
+  voice: project/voice-profile.md
+  world: project/world.md
+  characters: project/characters.md
+  outline: project/outline.md
+  canon: project/canon.md
+  mystery: project/mystery-ledger.md
+  state: project/state.md
+  culture: project/culture-and-sensitivity.md
+  failure_modes: project/failure-modes.md
+
+manuscript:
+  chapter_pattern: "chapters/ch{chapter:02d}/"
+  expected_chapters: null # set explicitly after foundation; never default silently
+  source_mode: new_project # new_project | existing_manuscript
+  approved_manifest: authority-manifest.yaml
+
+release:
+  expected_chapter_manifest: null # release/expected-chapters.json; author-approved ordered chapter paths and hashes
+
+workflow:
+  author_approval_required_for:
+    - foundation_promotion
+    - canon_promotion
+    - chapter_lock
+    - structural_change
+    - chapter_merge_or_split
+    - release
+  automatic_actions_allowed:
+    - inventory
+    - hashing
+    - read_only_diagnostics
+    - context_pack_build
+    - candidate_generation
+    - deterministic_validation
+  revision_scope_default: passage
+  max_unapproved_candidate_age_days: 30
+
+providers:
+  writer: null
+  diagnostic: null
+  reviewer: null
+  image: null
+  audio: null
+  # Credentials belong in the environment or a secret manager, never here.

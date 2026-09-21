@@ -1,0 +1,114 @@
+# Source-of-truth manifest. Every path has one role and one status.
+schema_version: 1
+project_id: replace-with-stable-project-id
+
+roles:
+  canon:
+    description: Authoritative story truths. Drafts cannot silently override them.
+  control:
+    description: Workflow and quality rules. Changes require an explicit control decision.
+  working:
+    description: Volatile drafts, proposals, diagnostics, and handovers.
+  derived_state:
+    description: Append-only, source-linked story snapshots. They never promote canon implicitly.
+  source:
+    description: Imported author files and external references. Provenance required.
+  release:
+    description: Outputs built from an approved chapter manifest.
+
+supersession_rules:
+  - newer: author-approved
+    older: proposed
+  - newer: explicit-authority-decision
+    older: inherited-or-uncertain
+  - newer: none
+    older: locked
+    note: locked material is never superseded implicitly
+
+sources:
+  - id: author-profile
+    path: author/author-profile.md
+    role: control
+    status: author-approved
+    supersedes: []
+  - id: series-bible
+    path: series/series-bible.md
+    role: canon
+    status: proposed
+    supersedes: []
+  - id: series-continuity
+    path: series/continuity-bible.md
+    role: working
+    status: proposed
+    supersedes: []
+  - id: brief
+    path: project/brief.md
+    role: canon
+    status: author-approved # proposed | author-approved | locked | superseded | uncertain
+    supersedes: []
+  - id: voice-profile
+    path: project/voice-profile.md
+    role: control
+    status: proposed
+    supersedes: []
+  - id: world
+    path: project/world.md
+    role: canon
+    status: proposed
+    supersedes: []
+  - id: characters
+    path: project/characters.md
+    role: canon
+    status: proposed
+    supersedes: []
+  - id: outline
+    path: project/outline.md
+    role: working
+    status: proposed
+    supersedes: []
+  - id: canon
+    path: project/canon.md
+    role: canon
+    status: proposed
+    supersedes: []
+  - id: mystery-ledger
+    path: project/mystery-ledger.md
+    role: working
+    status: proposed
+    supersedes: []
+  - id: state
+    path: project/state.md
+    role: working
+    status: proposed
+    supersedes: []
+  - id: culture
+    path: project/culture-and-sensitivity.md
+    role: control
+    status: proposed
+    supersedes: []
+
+  - id: agent-lanes
+    path: agent-lanes.yaml
+    role: control
+    status: proposed
+    supersedes: []
+
+ideas:
+  path: catalog/idea-inbox.md
+  role: working
+  status: proposed
+
+genre_packs: []
+# Optional advisory modules. They cannot override author, series, or book authority.
+
+chapters: []
+# Each imported or generated chapter must eventually have:
+# - id, path, revision, sha256, status, source, approval_id, exceptions, dependencies
+
+open_decisions: []
+# Example:
+# - id: decision-001
+#   question: Which of two imported Chapter 4 files is authoritative?
+#   options: [source-a, source-b]
+#   status: open
+#   owner: author

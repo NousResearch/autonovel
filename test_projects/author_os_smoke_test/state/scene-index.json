@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "builder_version": "author-os-cli/0.2",
+  "scenes": [
+    {
+      "id": "scene-01-draft-as-written",
+      "source": "chapters/ch01/scene-01-draft.md",
+      "source_sha256": "cc06452fc1020603d48303e7ff263e70e557a7268463ae1906c23dad0a168435",
+      "chapter": "1",
+      "scene": "1",
+      "pov": "Mara Venn",
+      "canon_status": "not-canon",
+      "evidence": {
+        "line_start": 1,
+        "line_end": 30
+      },
+      "status": "as_written_index"
+    }
+  ]
+}

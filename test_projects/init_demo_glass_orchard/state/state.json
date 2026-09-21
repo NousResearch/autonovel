@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project_id": "glass-orchard",
+  "lifecycle": "idea",
+  "current_task": null,
+  "expected_chapters": null,
+  "chapters": [],
+  "open_decisions": [],
+  "propagation_debts": [],
+  "operations": [],
+  "locks": [],
+  "release_candidates": [],
+  "last_verified_at": null
+}
