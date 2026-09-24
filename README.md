@@ -29,12 +29,14 @@ and previous/next navigation for focused editing.
 
 Local runs use **ad-hoc** codesigning only — Gatekeeper/`spctl` rejection is expected and
 is not a launch failure. Notarization is not required for ordinary debug.
-For a read-only shipping readiness report (bundle layout, signing class, identity /
-hardened-runtime gaps; **does not** re-sign or notarize):
+For a read-only shipping readiness report on an existing app bundle (bundle layout,
+signing, hardened runtime, Gatekeeper, and stapled ticket; **does not** build, re-sign,
+or notarize):
 
 ```bash
 ./script/build_and_run.sh --distribution-check
 # or: ./script/check_distribution_readiness.sh
+# to inspect another artifact: ./script/build_and_run.sh --distribution-check /path/to/AutoNovelStudio.app
 ```
 
 In the app:

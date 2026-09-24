@@ -2,6 +2,7 @@ import SwiftUI
 
 struct DashboardWorkbenchView: View {
     @Bindable var store: StudioStore
+    @Environment(StudioWindowState.self) private var windowState
 
     var body: some View {
         ViewThatFits(in: .horizontal) {
@@ -24,7 +25,7 @@ struct DashboardWorkbenchView: View {
             checklistRow("Book setup", "Premise, protagonist, conflict, and world hook", done: store.seedIsReady)
             checklistRow("Story foundation", "World, cast, voice, outline, canon, and secrets", done: store.state.foundationScore > 0)
             checklistRow("Drafted prose", done: store.actualDraftedChapters > 0)
-            Button("Open New Book Setup", systemImage: "arrow.right") { store.selection = .setup }
+            Button("Open New Book Setup", systemImage: "arrow.right") { windowState.selection = .setup }
                 .buttonStyle(.bordered)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

@@ -2,6 +2,7 @@ import SwiftUI
 
 struct BookSetupView: View {
     @Bindable var store: StudioStore
+    @Environment(StudioWindowState.self) private var windowState
     @State private var brief = BookBrief()
     @State private var lastSavedBrief = BookBrief()
     @State private var didLoad = false
@@ -44,7 +45,7 @@ struct BookSetupView: View {
             }
             ToolbarItem(placement: .confirmationAction) {
                 Button("Save and continue") {
-                    if save() { store.selection = .overview }
+                    if save() { windowState.selection = .overview }
                 }
                 .disabled(brief.requiredCompleted < 5)
             }

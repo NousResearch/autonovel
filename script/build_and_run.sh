@@ -19,8 +19,8 @@ APP_BINARY="$APP_MACOS/$APP_NAME"
 INFO_PLIST="$APP_CONTENTS/Info.plist"
 
 usage() {
-  echo "usage: $0 [run|--debug|--logs|--telemetry|--verify|--build-only|--distribution-check]" >&2
-  echo "  Local debug uses ad-hoc signing only. For shipping readiness (no notarize):" >&2
+  echo "usage: $0 [run|--debug|--logs|--telemetry|--verify|--build-only|--distribution-check [path/to/AutoNovelStudio.app]]" >&2
+  echo "  Local debug uses ad-hoc signing only. Inspect an existing artifact (no build or notarize):" >&2
   echo "    $0 --distribution-check" >&2
   echo "    or: ./script/check_distribution_readiness.sh" >&2
 }
@@ -56,6 +56,18 @@ case "$MODE" in
     exit 2
     ;;
 esac
+
+if [[ "$MODE" == "distribution-check" ]]; then
+  # Inspect the existing artifact before the kill/build/stage/sign path.
+  if [[ $# -gt 2 ]]; then usage; exit 2; fi
+  exec "$ROOT_DIR/script/check_distribution_readiness.sh" "${2:-$APP_BUNDLE}"
+fi
+if [[ $# -gt 1 ]]; then usage; exit 2; fi
+
+if [[ "$MODE" == "verify" ]]; then
+  cd "$ROOT_DIR"
+  swift test
+fi
 
 pkill -x "$APP_NAME" >/dev/null 2>&1 || true
 
@@ -192,12 +204,6 @@ case "$MODE" in
   build-only)
     report_local_signing_state
     echo "Built $APP_BUNDLE"
-    ;;
-  distribution-check)
-    report_local_signing_state
-    echo "Built $APP_BUNDLE (ad-hoc local; distribution check follows)"
-    # Read-only packaging/notarization readiness — does not Developer ID-sign or notarize.
-    exec "$ROOT_DIR/script/check_distribution_readiness.sh" "$APP_BUNDLE"
     ;;
   *)
     usage

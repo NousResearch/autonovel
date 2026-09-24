@@ -2,13 +2,14 @@ import SwiftUI
 
 struct DashboardRecentActivityView: View {
     @Bindable var store: StudioStore
+    @Environment(StudioWindowState.self) private var windowState
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .firstTextBaseline) {
                 SectionEyebrow(text: "Evaluations")
                 Spacer()
-                Button("Open activity", systemImage: "arrow.right") { store.selection = .activity }
+                Button("Open activity", systemImage: "arrow.right") { windowState.selection = .activity }
             }
 
             if store.activity.isEmpty {

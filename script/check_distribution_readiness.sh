@@ -93,16 +93,29 @@ fi
 echo
 echo "-- Gatekeeper probe (distribution trust ≠ local launch)"
 SPCTL_BIN="$(command -v spctl || true)"
+gatekeeper_ok=0
 if [[ -z "$SPCTL_BIN" ]]; then
   echo "spctl: not found on PATH (skip Gatekeeper probe)"
 else
-  spctl_out="$("$SPCTL_BIN" -a -vv "$APP_BUNDLE" 2>&1 || true)"
+  if spctl_out="$("$SPCTL_BIN" -a -vv "$APP_BUNDLE" 2>&1)"; then
+    gatekeeper_ok=1
+  fi
   printf '%s\n' "$spctl_out"
-  if printf '%s\n' "$spctl_out" | /usr/bin/grep -qi 'accepted'; then
+  if [[ "$gatekeeper_ok" -eq 1 ]]; then
     echo "spctl: accepted"
   else
     echo "spctl: rejected (expected for ad-hoc / unsigned-for-distribution; not a local debug failure)"
   fi
+fi
+
+echo
+echo "-- Stapled ticket"
+staple_ok=0
+if staple_out="$(/usr/bin/xcrun stapler validate "$APP_BUNDLE" 2>&1)"; then
+  staple_ok=1
+  echo "stapler validate: OK"
+else
+  echo "stapler validate: unavailable or no stapled ticket"
 fi
 
 echo
@@ -152,11 +165,13 @@ elif [[ "$adhoc" -eq 1 || "$runtime" -eq 0 ]]; then
   echo "  2. codesign --verify --deep --strict \"$APP_BUNDLE\""
   echo "  3. spctl -a -vv \"$APP_BUNDLE\""
   echo "  4. (distribution only) re-sign with Developer ID + hardened runtime, then notarytool submit + staple"
-else
-  # Non-adhoc + hardened runtime on disk — still may lack notarization/staple.
+elif [[ "$gatekeeper_ok" -eq 1 && "$staple_ok" -eq 1 ]]; then
   echo "Signing class: non-adhoc with hardened runtime."
-  echo "Distribution-ready: NO (notarization / staple not performed by this light helper)."
-  echo "Top missing prerequisite: notarytool submit + staple, then confirm spctl accepts."
+  echo "Distribution-ready: YES (Gatekeeper accepted; stapled ticket validated)."
+else
+  echo "Signing class: non-adhoc with hardened runtime."
+  echo "Distribution-ready: NO (Gatekeeper acceptance and a valid stapled ticket are required)."
+  echo "Top missing prerequisite: confirm notarization, staple the ticket, and confirm spctl accepts."
   echo "Next: xcrun notarytool submit … && xcrun stapler staple \"$APP_BUNDLE\" && spctl -a -vv \"$APP_BUNDLE\""
 fi
 

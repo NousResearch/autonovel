@@ -2,25 +2,28 @@ import SwiftUI
 
 struct ContentView: View {
     @Bindable var store: StudioStore
+    @State private var windowState = StudioWindowState()
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         NavigationSplitView {
-            SidebarView(store: store)
+            SidebarView(store: store, windowState: windowState)
                 .navigationSplitViewColumnWidth(min: 240, ideal: 240, max: 280)
         } detail: {
             detail
-                .id(store.selection)
+                .id(windowState.selection)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .toolbar {
             primaryToolbar
         }
         .overlay {
-            if store.showHelp {
+            if windowState.showHelp {
                 helpOverlay
             }
         }
+        .environment(windowState)
+        .focusedSceneValue(\.studioHelpAction, { windowState.showHelp = true })
     }
 
     @ToolbarContentBuilder
@@ -57,22 +60,22 @@ struct ContentView: View {
         ZStack {
             Color.black.opacity(reduceMotion ? 0.10 : 0.16)
                 .ignoresSafeArea()
-                .onTapGesture { store.showHelp = false }
-            StudioHelpView(onClose: { store.showHelp = false })
+                .onTapGesture { windowState.showHelp = false }
+            StudioHelpView(onClose: { windowState.showHelp = false })
                 .modifier(StudioGlassPanel(cornerRadius: 16))
                 .padding(36)
         }
         .accessibilityAddTraits(.isModal)
         .onKeyPress(.escape) {
-            store.showHelp = false
+            windowState.showHelp = false
             return .handled
         }
-        .onExitCommand { store.showHelp = false }
+        .onExitCommand { windowState.showHelp = false }
     }
 
     @ViewBuilder
     private var detail: some View {
-        switch store.selection {
+        switch windowState.selection {
         case .overview:
             DashboardView(store: store)
         case .setup:
@@ -84,7 +87,7 @@ struct ContentView: View {
         case .activity:
             ActivityView(store: store)
         case .seed, .world, .characters, .voice, .outline, .canon, .mystery:
-            if let document = BookDocument.forSection(store.selection) {
+            if let document = BookDocument.forSection(windowState.selection) {
                 DocumentEditorView(store: store, document: document)
                     .id(document.id)
             }

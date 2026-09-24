@@ -8,15 +8,6 @@ final class StudioStore {
     let runner: PipelineRunner
     private let environmentStore: EnvironmentFileStore
 
-    var selection: StudioSection = .overview {
-        didSet {
-            guard selection != oldValue else { return }
-            StudioLog.sidebar.info(
-                "Selected sidebar item: \(self.selection.rawValue, privacy: .public)"
-            )
-        }
-    }
-    var showHelp = false
     private(set) var state = PipelineState()
     private(set) var chapters: [ChapterInfo] = []
     private(set) var activity: [ActivityRecord] = []

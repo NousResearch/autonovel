@@ -2,6 +2,7 @@ import SwiftUI
 
 struct DashboardHeroView: View {
     @Bindable var store: StudioStore
+    @Environment(StudioWindowState.self) private var windowState
     @Binding var confirmFullRun: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -84,7 +85,7 @@ struct DashboardHeroView: View {
             .controlSize(.large)
         } else if !store.seedIsReady {
             Button("Complete New Book Setup", systemImage: "arrow.right") {
-                store.selection = .setup
+                windowState.selection = .setup
             }
             .buttonStyle(.borderedProminent)
             .tint(.white)
@@ -92,7 +93,7 @@ struct DashboardHeroView: View {
             .controlSize(.large)
         } else if store.completionIsVerified {
             Button("Inspect all chapters", systemImage: "books.vertical") {
-                store.selection = .chapters
+                windowState.selection = .chapters
             }
             .buttonStyle(.borderedProminent)
             .tint(.white)

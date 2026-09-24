@@ -371,6 +371,23 @@ final class AutoNovelStudioTests: XCTestCase {
         XCTAssertEqual(chapter.numberLabel, "12")
     }
 
+    @MainActor
+    func testWindowNavigationAndHelpAreIndependent() {
+        let first = StudioWindowState()
+        let second = StudioWindowState()
+
+        first.selection = .chapters
+        first.showHelp = true
+        XCTAssertEqual(first.selection, .chapters)
+        XCTAssertTrue(first.showHelp)
+        XCTAssertEqual(second.selection, .overview)
+        XCTAssertFalse(second.showHelp)
+
+        second.selection = .activity
+        XCTAssertEqual(first.selection, .chapters)
+        XCTAssertEqual(second.selection, .activity)
+    }
+
     func testProviderPresetInferenceSupportsLocalAndCustomEndpoints() {
         XCTAssertEqual(
             ProviderPreset.infer(apiProtocol: .openAICompatible, baseURL: "http://127.0.0.1:8081"),

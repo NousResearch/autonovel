@@ -2,9 +2,10 @@ import SwiftUI
 
 struct SidebarView: View {
     @Bindable var store: StudioStore
+    @Bindable var windowState: StudioWindowState
 
     var body: some View {
-        List(selection: $store.selection) {
+        List(selection: $windowState.selection) {
             Section("Start here") {
                 rows(StudioSection.startHere)
             }

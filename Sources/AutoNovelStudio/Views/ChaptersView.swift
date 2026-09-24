@@ -2,6 +2,7 @@ import SwiftUI
 
 struct ChaptersView: View {
     @Bindable var store: StudioStore
+    @Environment(StudioWindowState.self) private var windowState
     @State private var selectedChapter: Int?
     @State private var searchText = ""
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -14,7 +15,7 @@ struct ChaptersView: View {
                 } description: {
                     Text("Drafted chapters appear after Overview starts writing")
                 } actions: {
-                    Button("Open Overview") { store.selection = .overview }
+                    Button("Open Overview") { windowState.selection = .overview }
                         .buttonStyle(.borderedProminent)
                 }
             } else if filteredChapters.isEmpty {

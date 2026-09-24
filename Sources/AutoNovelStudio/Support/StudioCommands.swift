@@ -13,10 +13,18 @@ private struct StudioSaveActionKey: FocusedValueKey {
     typealias Value = () -> Void
 }
 
+private struct StudioHelpActionKey: FocusedValueKey {
+    typealias Value = () -> Void
+}
+
 extension FocusedValues {
     var studioSaveAction: (() -> Void)? {
         get { self[StudioSaveActionKey.self] }
         set { self[StudioSaveActionKey.self] = newValue }
+    }
+    var studioHelpAction: (() -> Void)? {
+        get { self[StudioHelpActionKey.self] }
+        set { self[StudioHelpActionKey.self] = newValue }
     }
 }
 
@@ -24,6 +32,7 @@ struct StudioCommands: Commands {
     @Bindable var store: StudioStore
     @Environment(\.openWindow) private var openWindow
     @FocusedValue(\.studioSaveAction) private var saveAction
+    @FocusedValue(\.studioHelpAction) private var helpAction
 
     var body: some Commands {
         CommandGroup(after: .newItem) {
@@ -58,7 +67,8 @@ struct StudioCommands: Commands {
         }
 
         CommandGroup(replacing: .help) {
-            Button("AutoNovel Studio Help") { store.showHelp = true }
+            Button("AutoNovel Studio Help") { helpAction?() }
+                .disabled(helpAction == nil)
         }
     }
 }
