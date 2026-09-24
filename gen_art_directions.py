@@ -8,34 +8,22 @@ import json
 import re
 from pathlib import Path
 from dotenv import load_dotenv
+from llm_client import call_llm
 
 BASE_DIR = Path(__file__).parent
 load_dotenv(BASE_DIR / ".env", override=True)
 
 WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6")
-ANTHROPIC_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-ANTHROPIC_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
 
 
-def call_claude(prompt, max_tokens=3000):
-    import httpx
-    resp = httpx.post(
-        f"{ANTHROPIC_BASE}/v1/messages",
-        headers={
-            "x-api-key": ANTHROPIC_KEY,
-            "anthropic-version": "2023-06-01",
-            "content-type": "application/json",
-        },
-        json={
-            "model": WRITER_MODEL,
-            "max_tokens": max_tokens,
-            "temperature": 0.9,
-            "messages": [{"role": "user", "content": prompt}],
-        },
+def call_model(prompt, max_tokens=3000):
+    return call_llm(
+        prompt,
+        model=WRITER_MODEL,
+        max_tokens=max_tokens,
+        temperature=0.9,
         timeout=120,
     )
-    resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
 
 
 def generate_directions(art_type, style, n=6, world_excerpt=""):
@@ -62,10 +50,10 @@ They should explore different:
 DO NOT just vary the same concept. Each should look like it came from a DIFFERENT designer.
 
 Examples of the range I want:
-  Direction 1: "Abstract — a single bronze bell cross-section rendered as a geological diagram, layers of metal shown like strata, the sound wave visible as concentric rings. Monochrome with one warm accent. Linocut style."
-  Direction 2: "Figurative — a boy's hands on a workbench, seen from above. Bronze filings, a pitch-gauge, a letter half-unfolded. Photorealistic, shallow depth of field. Warm lamplight."
-  Direction 3: "Typographic — the title constructed from overlapping sound waves, the letterforms vibrating. Pure geometry. Black on cream."
-  Direction 4: "Atmospheric — a limestone bowl city seen from the rim at dawn, tiny and detailed, the bell tower as the only vertical element. Watercolor. Pale gold and gray."
+  Direction 1: "Abstract — a single object rendered as a geological diagram, layers shown like strata, force made visible as concentric rings. Monochrome with one warm accent. Linocut style."
+  Direction 2: "Figurative — a pair of hands at a workbench, seen from above. Tools, filings, a letter half-unfolded. Photorealistic, shallow depth of field. Warm lamplight."
+  Direction 3: "Typographic — the title constructed from overlapping geometric forms, the letterforms vibrating. Pure geometry. Black on cream."
+  Direction 4: "Atmospheric — a distant city seen from a high ridge at dawn, tiny and detailed, one vertical landmark against the horizon. Watercolor. Pale gold and gray."
 
 Output a JSON array of {n} objects, each with:
   "direction": one-word label (e.g. "abstract", "figurative", "atmospheric")
@@ -132,7 +120,7 @@ JSON array only."""
     else:
         raise ValueError(f"Unknown art type: {art_type}")
 
-    result = call_claude(task)
+    result = call_model(task)
     text = result.strip()
     if text.startswith("```"):
         text = re.sub(r'^```\w*\n?', '', text)
