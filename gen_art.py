@@ -45,9 +45,11 @@ SVG_DIR = ART_DIR / "svg"
 STYLE_FILE = ART_DIR / "visual_style.json"
 PICKS_FILE = ART_DIR / "picks.json"
 
-WRITER_MODEL = os.environ.get("AUTONOVEL_WRITER_MODEL", "claude-sonnet-4-6")
-ANTHROPIC_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-ANTHROPIC_BASE = os.environ.get("AUTONOVEL_API_BASE_URL", "https://api.anthropic.com")
+from llm_config import resolve as _resolve_llm
+_LLM = _resolve_llm("writer", default="claude-sonnet-4-6")
+WRITER_MODEL = _LLM.model
+ANTHROPIC_KEY = _LLM.api_key
+ANTHROPIC_BASE = _LLM.api_base
 
 
 # ============================================================
@@ -130,7 +132,7 @@ def call_claude(prompt, max_tokens=1500):
         timeout=120,
     )
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 
 def load_style():
