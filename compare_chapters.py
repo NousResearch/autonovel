@@ -47,7 +47,7 @@ def call_judge(prompt, max_tokens=4000):
     }
     resp = httpx.post(f"{API_BASE}/v1/messages", headers=headers, json=payload, timeout=300)
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 def parse_json(text):
     text = text.strip()

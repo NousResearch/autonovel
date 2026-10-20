@@ -59,7 +59,7 @@ def call_opus(prompt, max_tokens=8000):
         headers=headers, json=payload, timeout=600,
     )
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 
 def get_title():

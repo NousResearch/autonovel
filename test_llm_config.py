@@ -40,7 +40,7 @@ def test_minimax_global():
     assert cfg.provider == "minimax"
     assert cfg.region == "global_en"
     assert cfg.api_base == "https://api.minimax.io/anthropic"
-    assert cfg.model == "MiniMax-M3"
+    assert cfg.model == "MiniMax-M3.1-Flash"
     assert cfg.api_key == "key-123"
     print("ok: minimax global")
 
@@ -50,7 +50,7 @@ def test_minimax_china():
     cfg = llm_config.resolve("judge", default="claude-opus-4-6")
     assert cfg.region == "cn_zh"
     assert cfg.api_base == "https://api.minimaxi.com/anthropic"
-    assert cfg.model == "MiniMax-M3"
+    assert cfg.model == "MiniMax-M3.1-Flash"
     print("ok: minimax china")
 
 
@@ -90,7 +90,7 @@ def test_messages_url_and_headers():
 
 
 def test_provider_model_ids():
-    assert llm_config.PROVIDER_MODEL_IDS["minimax"] == ["MiniMax-M3", "MiniMax-M2.7"]
+    assert llm_config.PROVIDER_MODEL_IDS["minimax"] == ["MiniMax-M3.1-Flash", "MiniMax-M3"]
     print("ok: provider model ids")
 
 

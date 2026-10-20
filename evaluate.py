@@ -303,7 +303,7 @@ def call_judge(prompt, max_tokens=2000):
         timeout=180,
     )
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 
 def parse_json_response(text):

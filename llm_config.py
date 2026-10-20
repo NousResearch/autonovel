@@ -47,16 +47,16 @@ PROVIDER_MODELS: dict[str, dict[str, str]] = {
         "review": "claude-opus-4-6",
     },
     "minimax": {
-        "writer": "MiniMax-M3",
-        "judge": "MiniMax-M3",
-        "review": "MiniMax-M3",
+        "writer": "MiniMax-M3.1-Flash",
+        "judge": "MiniMax-M3.1-Flash",
+        "review": "MiniMax-M3.1-Flash",
     },
 }
 
 # All current model ids supported by each provider (presets/listing).
 PROVIDER_MODEL_IDS: dict[str, list[str]] = {
     "anthropic": ["claude-sonnet-4-6", "claude-opus-4-6"],
-    "minimax": ["MiniMax-M3", "MiniMax-M2.7"],
+    "minimax": ["MiniMax-M3.1-Flash", "MiniMax-M3"],
 }
 
 _ROLE_ENV: dict[str, str] = {
@@ -75,6 +75,20 @@ class LLMConfig:
     api_base: str
     api_key: str
     model: str
+
+    def response_text(self, response: dict) -> str:
+        """Extract prose without assuming text precedes thinking blocks.
+
+        The pipeline consumes single-turn prose, not conversation history.
+        Keep the response intact so callers can retain all blocks if needed.
+        """
+        blocks = [block["text"] for block in response["content"]
+                  if block.get("type") == "text"]
+        if not blocks:
+            raise ValueError(
+                "The model returned no text blocks; check stop_reason and max_tokens"
+            )
+        return "".join(blocks)
 
 
 def _normalize_provider(value: str) -> str:

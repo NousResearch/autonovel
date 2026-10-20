@@ -37,7 +37,7 @@ def call_claude(prompt, max_tokens=3000):
         timeout=120,
     )
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 
 def generate_directions(art_type, style, n=6, world_excerpt=""):

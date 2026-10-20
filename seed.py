@@ -55,7 +55,7 @@ def call_writer(prompt, max_tokens=4000):
         timeout=120,
     )
     resp.raise_for_status()
-    return resp.json()["content"][0]["text"]
+    return _LLM.response_text(resp.json())
 
 
 GENERATE_PROMPT = """Generate {count} fantasy novel seed concepts. Each should be
